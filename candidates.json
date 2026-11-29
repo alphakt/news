@@ -471,18 +471,20 @@
   {
    "name": "Claude Code の権限規則（deny）の実効性",
    "kind": "governance",
-   "status": "candidate",
+   "status": "watching",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-11-29",
-   "mentions": 5,
+   "last_seen": "2026-11-30",
+   "mentions": 7,
    "sources": [
     "https://zenn.dev/emilk1225/articles/73356c9b0e156d",
     "https://zenn.dev/starken/articles/claude-code-hook-gate-bash-bypass",
     "https://zenn.dev/sutokei/articles/edit-deny-python-bypass",
     "https://arxiv.org/abs/2611.27112",
-    "https://zenn.dev/karamage/articles/506ee10c5fdc59"
+    "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+    "https://zenn.dev/usagit/articles/94fb79c404dfe6",
+    "https://qiita.com/yun0917/items/dccd170d915142fd52de"
    ],
-   "note": "相対パス ../ の deny が効かない実測（2.1.296）。絶対パス・Edit()・Bash 自動許可の扱い"
+   "note": "相対パス ../ の deny が効かない実測（2.1.296）。絶対パス・Edit()・Bash 自動許可の扱い / --allowedTools は可視性を絞らず --tools が必要（2.1.319）。Managed settings の deny/ask/disableBypassPermissionsMode"
   },
   {
    "name": "サブエージェントのトークン計測差",
@@ -927,8 +929,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-29",
-   "mentions": 11,
+   "last_seen": "2026-11-30",
+   "mentions": 12,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -2472,8 +2474,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
-   "mentions": 8,
+   "last_seen": "2026-11-30",
+   "mentions": 9,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2484,8 +2486,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-26",
-   "mentions": 7,
+   "last_seen": "2026-11-30",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2548,8 +2550,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
-   "mentions": 7,
+   "last_seen": "2026-11-30",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2560,8 +2562,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
-   "mentions": 7,
+   "last_seen": "2026-11-30",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2670,8 +2672,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
-   "mentions": 6,
+   "last_seen": "2026-11-30",
+   "mentions": 7,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2754,8 +2756,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-28",
-   "mentions": 5,
+   "last_seen": "2026-11-30",
+   "mentions": 6,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2766,8 +2768,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-26",
-   "mentions": 4,
+   "last_seen": "2026-11-30",
+   "mentions": 5,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2838,8 +2840,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
-   "mentions": 4,
+   "last_seen": "2026-11-30",
+   "mentions": 5,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2959,8 +2961,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "mentions": 1,
+   "last_seen": "2026-11-30",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3055,8 +3057,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
-   "mentions": 2,
+   "last_seen": "2026-11-30",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3282,6 +3284,55 @@
     "https://github.com/cathrynlavery/diagram-design"
    ],
    "note": "Simon Willison 11/28。diagram-design スキルが Trending 常連。"
+  },
+  {
+   "name": "Claude Team プラン 管理設定（Managed settings）",
+   "kind": "governance",
+   "status": "candidate",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/yun0917/items/dccd170d915142fd52de"
+   ],
+   "note": "全社展開時の最小設定：.env deny、sudo ask、disableBypassPermissionsMode=disable、language。グループ単位の出し分け不可"
+  },
+  {
+   "name": "参天製薬 Copilot 現場主導エージェント（約4,000個）",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "mentions": 1,
+   "sources": [
+    "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html"
+   ],
+   "note": "宣言型95%超（Agent Builder）、月間稼働約700、アンバサダー約180人、外部データ接続は承認制"
+  },
+  {
+   "name": "MCP 仕様の半年リリース周期",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "mentions": 1,
+   "sources": [
+    "https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/",
+    "https://www.publickey1.jp/blog/26/mcp39.html"
+   ],
+   "note": "3月・9月の最終火曜。次回 2027-03-30。一次は11/11で期限外のため未収録"
+  },
+  {
+   "name": "Antigravity カスタムエージェント課金（利用枠4倍）",
+   "kind": "pricing",
+   "status": "candidate",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+   ],
+   "note": "1.5.17 で --agent 指定時に4倍消費、メンテナは意図した仕様と回答（11/27）。期限外のため未収録"
   }
  ]
 }

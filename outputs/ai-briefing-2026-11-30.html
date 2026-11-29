@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年11月30日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年11月30日（月）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">週末明けで一次情報の動きは少なく、本日は3件。すぐ動けるのは2件で、どちらも Claude Code の権限設定の話だ。<code>claude -p</code> で道具を絞るには <code>--allowedTools</code> ではなく <code>--tools</code> を使う必要があるという実測と、Team プランの管理設定でまず入れるべき4項目の実例。もう1件は、参天製薬が Copilot 導入から約1年で約4,000のエージェントを現場主導で作った事例。MCP の半年ごとのリリース周期、Azure AI Gateway の単体 GA は一次情報の日付が48時間を超えるため見送った（末尾参照）。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2><code>claude -p --allowedTools Read</code> では Bash を止められない——道具そのものを絞るフラグは <code>--tools</code>、<code>--allowedTools</code> は「確認なしで使ってよい」の指定にすぎない</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Claude Code を子プロセスとして動かすエージェント基盤を作っている開発者が、11月29日に Zenn で実測を公開した。読むだけの仕事のつもりで <code>--allowedTools Read</code> を付けたところ、モデルは Bash で <code>date</code> を実行した。<code>--allowedTools</code> は確認なしで実行してよい道具の列挙で、道具の一覧からは消えない。<code>--permission-mode dontAsk</code> では読み取り系のコマンドは確認不要のため、そのまま動いた。<code>--tools Read</code> を付けるとモデルから Bash が見えなくなり、「使えない」と答えた。推奨は <code>--tools Read --allowedTools Read</code> の併用。また、信頼されていない作業フォルダでは <code>.claude/settings.json</code> の <code>permissions.allow</code> が警告付きで無視されたため、権限は CLI 引数で渡したという。検証は 2.1.308 と 2.1.319 で、再現スクリプトも公開されている。</p>
+      <ul class="sowhat"><li><b>DEV</b>CI やバッチで <code>claude -p</code> を回すスクリプトは、<code>--allowedTools</code> だけで道具を絞ったつもりになっていないか見直す。</li><li><b>PM</b>「読み取り専用のエージェント」と説明している工程があれば、実際に書き込み・実行ができないことを実行して確かめた記録を残すよう求める。</li></ul>
+      <div class="howto"><b>どう試す／どう対応する：</b>リポジトリ内で <code>grep -rn "allowedTools" </code> を実行し、該当する呼び出しに <code>--tools</code> を足したうえで、「date を実行して」と頼んで拒否されるかを確認する。</div>
+      <div class="source">出典：<a href="https://zenn.dev/usagit/articles/94fb79c404dfe6" target="_blank" rel="noopener">Zenn「--allowedTools Read だけでは Bash を止められなかった：claude -p の道具を絞るフラグは --tools」（2026-11-29）</a></div>
+      <div class="note">検証は haiku・Max プランでのログイン環境。筆者はフラグ名から挙動を推測せず、実行して確かめるよう勧めている。</div>
+      <div class="comment"><b>コメント：</b>「許可」と「可視」の取り違えは、この数週間続く deny 規則の抜け穴報告と同じ構図で、権限は設定したら必ず否定テストを書くべきだ。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Claude Team プランを全社展開する前に入れた管理設定は4項目——.env の読み取り禁止、sudo は都度確認、確認の省略モードを無効化、回答は日本語</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span></div>
+      <p class="detail">Claude を Team プランで契約し、AI に詳しくない社員にも展開した企業の担当者が、11月30日に Qiita で組織設定（Claude Code の Managed settings）を公開した。入れたのは4項目。<code>permissions.deny</code> で <code>Read(//**/.env)</code> と <code>Read(//**/.env.*)</code> を禁じ、<code>permissions.ask</code> で <code>Bash(sudo *)</code> を実行前の確認対象にした。組織設定ではグループやユーザー単位の出し分けができないため、全面禁止ではなく確認にしたという。さらに <code>disableBypassPermissionsMode</code> に <code>"disable"</code> を指定し、利用者が確認を省くモードを使えないようにした（<code>false</code> ではない点に注意とある）。<code>language</code> は <code>"japanese"</code>。<code>.secrets</code>・<code>.ssh</code>・<code>.aws</code> も拒否対象に加えるよう勧める一方、<code>allowManagedPermissionRulesOnly</code> は副作用が大きく見送った。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>Claude の法人導入を支援する際、「最初の管理設定」の雛形としてそのまま提示でき、グループ単位で出し分けられないという制約も事前に説明できる。</li><li><b>DEV</b>管理設定の deny も、上の記事のとおり実際に読めないかを確かめるまでは効いていると見なさない。</li></ul>
+      <div class="howto"><b>どう試す／どう対応する：</b>自社の Claude 管理コンソールの Managed settings に上記4項目と <code>.ssh</code>・<code>.aws</code> の deny を入れ、テスト用の .env を読ませて拒否されることを確認する。</div>
+      <div class="source">出典：<a href="https://qiita.com/yun0917/items/dccd170d915142fd52de" target="_blank" rel="noopener">Qiita「ClaudeのTeamプランで出来るガバナンス」（2026-11-30）</a></div>
+      <div class="note">チャット機能向けの「組織の指示」は今回扱っておらず、筆者は次回以降に調べるとしている。</div>
+      <div class="comment"><b>コメント：</b>ガバナンスを「最小限・確認寄り」から始める判断は、非エンジニアへの展開で利用感を損なわない現実的な落としどころだ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>参天製薬、Copilot 導入から約1年で約4,000のエージェント——95%超は現場が Agent Builder で作った宣言型、約180人のアンバサダーが部門ごとに支える</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">MONOist が11月30日に報じた。眼科薬の参天製薬は2025年11月からグローバルの全社員に Microsoft Copilot を展開した。Microsoft 365 を既に使っておりデータ連携と信頼の面で有利なこと、全社で1つの汎用 AI ツールにそろえることを重視して選んだ。2026年11月時点でエージェントは約4,000個、直近1カ月に動いたのは約700個。95%超は事業部門の社員が Agent Builder で作る宣言型で、システムやデータの連携が要るカスタムエージェントは IT 部門が作り、使われないものを削除するライフサイクル管理も含め一元管理する。ワークショップで集めた30の業務課題の9割超は Agent Builder で対応できたという。各部門に1人以上、計約180人の「アンバサダー」を置いて定例で知見を共有し、外部データの接続は承認制とした。投資は1年以内に回収できる見込みとしている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「エージェントを誰が作るか」を聞かれたら、現場が作る宣言型と IT が作る連携型の2層に分け、外部データ接続だけを承認制にする設計を国内実例として示せる。</li><li><b>PM</b>約4,000個のうち月に動くのは約700個（2割弱）という比率は、エージェントの棚卸しと廃止ルールを最初から計画に入れる根拠になる。</li></ul>
+      <div class="source">出典：<a href="https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html" target="_blank" rel="noopener">MONOist「参天製薬がCopilot導入1年で4000のAIエージェントを生んだ『現場主導』の仕組み」（2026-11-30）</a></div>
+      <div class="note">記事は2ページ構成で、本簡報では1ページ目を確認した。ROI の詳しい内訳は2ページ目にあるとされ、ここでは扱っていない。</div>
+      <div class="comment"><b>コメント：</b>エージェントの数より「稼働率2割弱をどう管理するか」のほうが、導入1年目の顧客にとって実用的な論点だ。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>昇格：「Claude Code の権限規則（deny）の実効性」を watching に。28日の karamage 氏、29日の usagit 氏、30日の Qiita と、7日以内に独立した3出典で言及。新規：Claude Team プランの管理設定、参天製薬の現場主導エージェント。</li>
+      <li>見送り：MCP 仕様の半年ごとのリリース周期（Publickey が30日に報道、一次情報の公式ブログは11月11日）、Azure AI Gateway 単体 GA（Microsoft 発表は11月17日）、Antigravity CLI のカスタムエージェント利用枠4倍消費（GitHub Issue の起票は11月26日）、X-Law Agent の有料化（プレスリリースは11月26日）。いずれも一次情報が48時間を超える。イトーキ CAIO、日本ペイントの実験報告書検索（日経クロステック）は本文が有料で確認できず見送り。</li>
+      <li>継続：GitHub Trending は Claude-BugHunter（1日1,219スター）、obra/superpowers、firecrawl、CLI-Anything が上位で、スキル集の優勢が続く。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

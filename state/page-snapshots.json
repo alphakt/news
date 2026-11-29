@@ -31,7 +31,7 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-11-28T23:06:15.712352+00:00"
+  "checked": "2026-11-29T23:06:04.574509+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
@@ -63,7 +63,7 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-11-28T23:06:15.970036+00:00"
+  "checked": "2026-11-29T23:06:04.789010+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
@@ -207,7 +207,7 @@
    "https://docs.anthropic.com/docs/en/build-with-claude/token-counting",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/parallel-tool-use"
   ],
-  "checked": "2026-11-28T23:06:16.533797+00:00"
+  "checked": "2026-11-29T23:06:05.340672+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -652,7 +652,7 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-11-28T23:06:17.004317+00:00"
+  "checked": "2026-11-29T23:06:05.714011+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
@@ -680,11 +680,11 @@
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-11-28T23:06:17.245000+00:00"
+  "checked": "2026-11-29T23:06:05.973062+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-11-28T23:06:18.011668+00:00"
+  "checked": "2026-11-29T23:06:06.501470+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -899,7 +899,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-11-28T23:06:18.343659+00:00"
+  "checked": "2026-11-29T23:06:06.861522+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -989,7 +989,7 @@
    "https://www.ppc.go.jp/application/kisei_kaikaku/",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-11-28T23:06:19.339526+00:00"
+  "checked": "2026-11-29T23:06:08.421073+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
@@ -1066,7 +1066,7 @@
    "https://www.soumu.go.jp/menu_news/s-news/01kougai01_20261101.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-11-28T23:06:20.244250+00:00"
+  "checked": "2026-11-29T23:06:09.382888+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1130,7 +1130,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-11-28T23:06:20.869555+00:00"
+  "checked": "2026-11-29T23:06:10.039255+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1395,7 +1395,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-11-28T23:06:21.323189+00:00"
+  "checked": "2026-11-29T23:06:10.543429+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1469,7 +1469,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-11-28T23:06:21.614271+00:00"
+  "checked": "2026-11-29T23:06:10.920589+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1483,7 +1483,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-11-28T23:06:22.468147+00:00"
+  "checked": "2026-11-29T23:06:11.160407+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1569,7 +1569,7 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-11-28T23:06:22.811247+00:00"
+  "checked": "2026-11-29T23:06:11.526820+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
@@ -2114,7 +2114,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-11-28T23:06:24.297430+00:00"
+  "checked": "2026-11-29T23:06:12.765955+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2223,11 +2223,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-11-28T23:06:24.936077+00:00"
+  "checked": "2026-11-29T23:06:13.092285+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-11-28T23:06:25.103895+00:00"
+  "checked": "2026-11-29T23:06:13.276527+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2308,11 +2308,11 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-11-28T23:06:25.349019+00:00"
+  "checked": "2026-11-29T23:06:13.560476+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-11-28T23:06:25.556273+00:00"
+  "checked": "2026-11-29T23:06:13.784908+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
@@ -2342,7 +2342,7 @@
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-11-28T23:06:25.926444+00:00"
+  "checked": "2026-11-29T23:06:14.105272+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2362,7 +2362,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-11-28T23:06:26.562270+00:00"
+  "checked": "2026-11-29T23:06:14.353010+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2388,6 +2388,6 @@
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-11-28T23:06:26.945266+00:00"
+  "checked": "2026-11-29T23:06:14.636370+00:00"
  }
 }
