@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月1日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月1日（火）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。すぐ対応が要るのは2件で、Cursor が「Grok Build」に改称し12月7日から Slack や GitHub での呼び出し名が <code>@Build</code> に変わる件と、GitHub が Copilot コードレビューの「複数モデルで並列レビュー」の実測を公開した件。ほかに Anthropic の次期モデル事前学習の延期と立法提案、AWS の AI ネイティブな文書・表計算・スライド製品、Google 検索履歴の AI 学習利用を個別に拒否できる新設定を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Cursor が「Grok Build」デスクトップアプリに改称——IDE・エージェントセッション・他社モデルはそのまま、12月7日から Slack・GitHub 等での呼び出しは <code>@Cursor</code> から <code>@Build</code> へ</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">Grok が11月30日に発表した。8月に SpaceX が Cursor の買収を完了しており、両社の AI コーディング製品を「Grok Build」の名前に統一する。Cursor は Grok Build のデスクトップアプリになり、既存の Grok Build TUI は端末版の位置づけとなる。発表は「IDE、エージェントセッション、他社モデルはこれまでどおり動く」としている。エージェント画面は VS Code の内部実装を使わずに書き直され、応答性3倍をうたってオープンベータとなった。TUI には Cursor のエージェント基盤が入り、<code>/import-claude</code> で Claude Code の設定を取り込める。12月7日から Slack・GitHub・Linear・Jira などでのメンションは <code>@Build</code> に変わる。CLI や API から <code>agent</code> を呼ぶ自動化は変更不要という。料金、データの扱い、法人契約の条件については記載がない。</p>
+      <ul class="sowhat"><li><b>DEV</b>Slack や GitHub で <code>@Cursor</code> を呼んでいる運用手順・テンプレート・ボット連携を12月7日までに洗い出す。</li><li><b>CONSULT</b>Cursor を導入済みの顧客からは、提供元の変更でデータの扱いや契約がどうなるかを必ず聞かれる。現時点で一次情報に記載がないことを明確に伝え、法人契約の更新前に確認するよう勧める。</li><li><b>PM</b>ツール名の変更は社内ドキュメントや教育資料の更新作業を生むため、移行タスクとして計画に入れる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>社内の Slack ワークフロー、GitHub の Issue/PR テンプレート、Linear・Jira の自動化を <code>@Cursor</code> で検索し、12月7日以降の <code>@Build</code> への切り替え担当を決める。12月3日の説明会も確認する。</div>
+      <div class="source">出典：<a href="https://grok.com/news/cursor-is-now-grok-build" target="_blank" rel="noopener">Grok「Cursor is now Grok Build」（2026-11-30）</a></div>
+      <div class="note">発表文は SpaceX による買収とし、xAI の関与には触れていない。料金・データ方針・法人条件は未記載。</div>
+      <div class="comment"><b>コメント：</b>「中身は変わらない」と書かれていても、提供元が変わった以上、データの扱いの確認は顧客側の義務になる。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>GitHub が Copilot コードレビューの内部を公開——小さめのレビュアーを複数モデルで並列に走らせるほうが、強いモデル1つより重大バグを多く拾う。Max は1PR約7.9ドル・12分で再現率67%</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">GitHub が11月30日に公式ブログで公開した。1回のレビューでバグを見つける確率が60%なら、独立に2回で84%、3回で94%になる。ただし同じモデルを繰り返すと3回程度で頭打ちになり、提供元の異なるモデルを混ぜると死角を補える。1PR約3ドルの条件では、重大バグの再現率が単一モデルの61.3%から、GPT-6.1 Sol と Claude Opus 5.5 の混成で66.2%に上がった。指摘をまとめる方法は、多数決（安く速い）と、エージェントが各指摘をコードと照合する方式（高品質）の2つ。提供中の3段階は、Lite（4レビュアー・多数決、中央値0.19ドル・4分）、Balanced（1.18ドル・4分）、Max（8レビュアー、7.90ドル・12分）。適合率／再現率は Lite 69%/57%、Balanced 75%/61%、Max 73%/67%で、開発者が重大な指摘に対応した割合は59.9%、70.0%、76.3%だった。</p>
+      <ul class="sowhat"><li><b>DEV</b>反復中は Lite、マージ前の重要な PR だけ Max と、段階を使い分ける運用が推奨されている。自前のレビューボットでも「異なるモデルを複数走らせて照合する」構成が有効という根拠になる。</li><li><b>PM</b>1PR あたりの費用と時間の実測（0.19〜7.90ドル、4〜12分）が出たので、AI レビューの予算をPR数から見積もれる。</li></ul>
+      <div class="howto"><b>どう試す：</b>リスクの高いリポジトリで1週間、マージ前だけ Max 段階を使い、指摘数と対応率を Balanced と比べる。</div>
+      <div class="source">出典：<a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener">GitHub Blog「More agents, fewer blind spots: Inside GitHub Copilot code review」（2026-11-30）</a></div>
+      <div class="note">3段階は10月28日に提供開始済み。今回の記事は設計と実測値の公開で、各段階が使えるプランについては記載がない。</div>
+      <div class="comment"><b>コメント：</b>「1つの強いモデルより、異なるモデルの合議」という結論は、レビューに限らずエージェントの検証工程全般に応用できる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Anthropic、次期モデルの事前学習を少なくとも6週間延期し2027年1月へ——アモデイ CEO はフロンティアの「歩調を合わせる」ための立法5原則を提案</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">Anthropic のダリオ・アモデイ CEO がエッセイ「We Must Pace the Frontier, Part 2」で明らかにした。次期モデルの事前学習開始を11月から1月へ少なくとも6週間延ばす。理由はモデルの重みの保護とアライメントの質を高めるためで、安全上の事故がきっかけではないとしている。1月時点で進捗に満足できなければ延期を延長する。また、悪用検知の分類器が基準に達するまで新しいフロンティアモデルの一般公開を止めていること、学習後14日間はそのモデルを能力研究に使わない待機期間を設けることも示した。立法提案は、リスク評価の義務化、政府または認定第三者による試験、独立評価者の常駐、再帰的な自己改良への60〜90日の待機期間、一定の能力に達したモデルの学習・展開の制限の5原則。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「次の Claude はいつ出るのか」と聞かれたら、事前学習の開始自体が1月以降であり、新モデルを前提にした提案は避けるよう伝える。</li><li><b>PM</b>次期モデルの登場を前提にした計画は見直し、現行モデルで成り立つ範囲で見積もる。</li></ul>
+      <div class="source">出典：<a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">Dario Amodei「We Must Pace the Frontier, Part 2」（2026年11月）</a></div>
+      <div class="note">エッセイ本文の日付表記は「2026年11月」のみ。各社の報道は11月30日。立法は提案段階で、政策の収録基準には当たらないため企業の動きとして扱った。</div>
+      <div class="comment"><b>コメント：</b>主要ベンダーが自ら新モデルの開発速度を落とすと表明したことは、モデル更新の頻度を前提にした導入計画を見直すきっかけになる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AWS が AI ネイティブな文書・表計算・スライド「Quick Docs／Sheets／Slides」を発表——エージェントが変更履歴付きで編集し、Docs は12月、Sheets と Slides は2027年1月にプレビュー</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Amazon が11月30日に発表した。企業向け AI エージェント「AWS Quick」の新機能として、人とエージェントが同じファイルで共同作業する文書・表計算・スライドを提供する。エージェントはデータの更新、コメントへの返信、変更履歴付きの編集を行い、作業中の位置を専用のカーソルで示す。Quick Sheets は500以上の関数とピボットテーブルに対応し、Amazon S3 や Aurora とライブ接続して数値を最新に保てる。Quick Docs の基盤技術は Amazon 社内で月15万人以上が使っているという。同時に、業種別のコネクタ・エージェント・スキルのカタログ、業務の文脈をまとめて Kiro にコード作成を渡す連携、メールやチャットの変化を見て資料を先回りして更新する機能（いずれもプレビュー）も発表した。料金、提供地域、Office 形式との互換性は記載がない。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>Microsoft 365 Copilot・Google Workspace に AWS が加わり、「オフィス製品ごと乗り換えるか」という選択肢が顧客との議論に入る。比較時には、Office 形式の互換性と日本語対応がまだ公表されていない点を押さえておく。</li></ul>
+      <div class="source">出典：<a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work" target="_blank" rel="noopener">About Amazon「AWS Quick: AI for work」（2026-11-30）</a></div>
+      <div class="note">re:Invent 期間中の発表。プレビューの申込条件は記事にない。</div>
+      <div class="comment"><b>コメント：</b>AWS の狙いは文書そのものより「S3 や Aurora の業務データと直結する表計算」にあり、データ基盤が AWS の顧客から検討が始まるだろう。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>Google、検索・マップ・ショッピングの利用履歴を残したまま、生成 AI の学習への利用だけを拒否できる設定を追加——今後数カ月で全世界に展開</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Google が11月30日に発表した。「検索サービスの履歴」をオンにしたまま、今後の Google 検索・マップ・ショッピングでの行動を生成 AI モデルの学習に使わせない選択ができるようになる。設定は myactivity.google.com の検索サービスの履歴ページから管理する。今後数カ月かけて全世界に展開する。既定でオンかオフか、Workspace などの法人アカウントが対象かは、発表に記載がない。履歴の保存と学習への利用を、利用者が別々に選べるようにした形だ。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「従業員の検索行動が AI 学習に使われないか」と聞かれた際、個人アカウントには新しい拒否設定があることを伝えられる。法人アカウントの扱いは未公表のため、別途確認が必要と説明する。</li></ul>
+      <div class="source">出典：<a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">Google「We're rolling out a new model training control for Search Services History」（2026-11-30）</a></div>
+      <div class="comment"><b>コメント：</b>履歴の保存と学習への利用を分けて選べるようにする流れは、他社の消費者向け AI サービスにも広がるだろう。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>IPA が「システムズエンジニアリング動向調査報告書2026」を公開（11月30日）。国際会議の議論を8テーマに整理し、AI 支援の要求工学と人間による監督を含む。<a href="https://www.ipa.go.jp/digital/software-survey/systems_engineering_report2026.html" target="_blank" rel="noopener">IPA</a></li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Grok Build（旧 Cursor）、Copilot コードレビューの複数モデル合議、AWS Quick Docs/Sheets/Slides、Obsidian 公式コネクター（Claude・ChatGPT 向けスキル同梱）。Obsidian は公式発表が11月25日で48時間を超えるため見送り。LLM wiki の文脈で追跡する。</li>
+      <li>継続：GitHub Trending は Claude-BugHunter（1日1,514スター）、obra/superpowers、CLI-Anything、cursor/plugins が上位。図解スキルの diagram-design、Google Stitch 向けの stitch-skills も伸びている。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

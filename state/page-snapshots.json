@@ -31,23 +31,23 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-11-29T23:06:04.574509+00:00"
+  "checked": "2026-11-30T23:06:15.707112+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
+   "https://www.anthropic.com/research/migrating-api-to-rust",
    "https://www.anthropic.com/research/components-of-agent-memory",
    "https://www.anthropic.com/research/redesigning-source-control",
-   "https://www.anthropic.com/research/harness-design-long-running-apps",
-   "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
-   "https://www.anthropic.com/research/migrating-api-to-rust",
    "https://www.anthropic.com/research/building-strong-safety-evaluations",
    "https://www.anthropic.com/research/how-we-contain-claude",
    "https://www.anthropic.com/research/april-23-postmortem",
    "https://www.anthropic.com/research/managed-agents",
    "https://www.anthropic.com/research/claude-code-auto-mode",
+   "https://www.anthropic.com/research/harness-design-long-running-apps",
    "https://www.anthropic.com/research/eval-awareness-browsecomp",
    "https://www.anthropic.com/research/building-c-compiler",
    "https://www.anthropic.com/research/infrastructure-noise",
+   "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
    "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
    "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
    "https://www.anthropic.com/research/advanced-tool-use",
@@ -63,7 +63,7 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-11-29T23:06:04.789010+00:00"
+  "checked": "2026-11-30T23:06:15.936007+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
@@ -77,17 +77,19 @@
    "https://docs.anthropic.com/docs/en/api/overview",
    "https://docs.anthropic.com/docs/en/managed-agents/migration",
    "https://docs.anthropic.com/docs/en/api/migration-2026-10-21",
-   "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/users/list",
    "https://docs.anthropic.com/docs/en/manage-claude/analytics-api",
+   "https://docs.anthropic.com/docs/en/about-claude/model-deprecations",
+   "https://docs.anthropic.com/docs/en/manage-claude/compliance-api",
+   "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/users/list",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/connectors/list",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/apps/chat/projects/list",
-   "https://docs.anthropic.com/docs/en/about-claude/model-deprecations",
    "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview",
    "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/skills/list",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/plugins/list",
    "https://docs.anthropic.com/docs/en/manage-claude/oauth-apps/linked-billing",
    "https://docs.anthropic.com/docs/en/build-with-claude/text-watermark",
+   "https://docs.anthropic.com/docs/en/manage-claude/compliance-activity-feed",
    "https://docs.anthropic.com/docs/en/managed-agents/self-hosted",
    "https://docs.anthropic.com/docs/en/managed-agents/self-hosted-sandboxes",
    "https://docs.anthropic.com/docs/en/build-with-claude/context-windows",
@@ -100,8 +102,6 @@
    "https://docs.anthropic.com/docs/en/models/fable-5-2/whats-new-fable-5-2",
    "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/advisor-tool",
-   "https://docs.anthropic.com/docs/en/manage-claude/compliance-api",
-   "https://docs.anthropic.com/docs/en/manage-claude/compliance-activity-feed",
    "https://docs.anthropic.com/docs/en/manage-claude/compliance-security-posture/overview",
    "https://docs.anthropic.com/docs/en/manage-claude/ip-allowlist",
    "https://docs.anthropic.com/docs/en/api/beta/organization",
@@ -160,6 +160,7 @@
    "https://docs.anthropic.com/docs/en/managed-agents/event-deltas",
    "https://docs.anthropic.com/docs/en/build-with-claude/mid-conversation-system-messages",
    "https://docs.anthropic.com/docs/en/manage-claude/access-transparency",
+   "https://docs.anthropic.com/docs/en/api/beta/organization/api_keys/list",
    "https://docs.anthropic.com/docs/en/models/sonnet-5/overview",
    "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5",
    "https://docs.anthropic.com/docs/en/models/opus-4-8/overview",
@@ -205,9 +206,10 @@
    "https://docs.anthropic.com/docs/en/about-claude/models/model-ids-and-versions",
    "https://docs.anthropic.com/docs/en/build-with-claude/batch-processing",
    "https://docs.anthropic.com/docs/en/build-with-claude/token-counting",
+   "https://docs.anthropic.com/",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/parallel-tool-use"
   ],
-  "checked": "2026-11-29T23:06:05.340672+00:00"
+  "checked": "2026-11-30T23:06:16.422419+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -245,12 +247,7 @@
    "https://developers.openai.com/api/docs/supported-countries",
    "https://developers.openai.com/api/docs/bots",
    "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder",
-   "https://developers.openai.com/api/docs/guides/node-reference",
-   "https://developers.openai.com/api/docs/guides/agent-builder-safety",
-   "https://developers.openai.com/api/docs/guides/evaluation-getting-started",
    "https://developers.openai.com/api/docs/guides/evals",
-   "https://developers.openai.com/api/docs/guides/prompt-optimizer",
-   "https://developers.openai.com/api/docs/guides/external-models",
    "https://developers.openai.com/api/docs/guides/model-optimization",
    "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
    "https://developers.openai.com/api/docs/guides/vision-fine-tuning",
@@ -652,7 +649,7 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-11-29T23:06:05.714011+00:00"
+  "checked": "2026-11-30T23:06:16.815101+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
@@ -673,18 +670,15 @@
    "https://cursor.com/docs/api/origin",
    "https://cursor.com/changelog/page/2",
    "https://cursor.com/agents",
-   "https://cursor.com/en-US/terms-of-service",
-   "https://cursor.com/en-US/acceptable-use-policy",
-   "https://cursor.com/en-US/terms/grok-bot",
    "https://cursor.com/en-US/privacy",
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-11-29T23:06:05.973062+00:00"
+  "checked": "2026-11-30T23:06:17.017277+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-11-29T23:06:06.501470+00:00"
+  "checked": "2026-11-30T23:06:17.585837+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -866,6 +860,7 @@
    "https://www.ipa.go.jp/digital/kaihatsu/cloud-edge-iot-continuum.html",
    "https://www.ipa.go.jp/digital/kaihatsu/system-youkyu.html",
    "https://www.ipa.go.jp/digital/kaihatsu/system-youkyu-tebiki.html",
+   "https://www.ipa.go.jp/digital/software-survey/systems_engineering_report2026.html",
    "https://www.ipa.go.jp/digital/software-survey/software-engineering/index.html",
    "https://www.ipa.go.jp/digital/software-survey/software-engineering/software2025.html",
    "https://www.ipa.go.jp/digital/software-survey/software-engineering/result-software2024.html",
@@ -899,7 +894,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-11-29T23:06:06.861522+00:00"
+  "checked": "2026-11-30T23:06:17.944969+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -989,84 +984,14 @@
    "https://www.ppc.go.jp/application/kisei_kaikaku/",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-11-29T23:06:08.421073+00:00"
+  "checked": "2026-11-30T23:06:19.037214+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
    "https://www.soumu.go.jp/english/index.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000277.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000488.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000606.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000467.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000466.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000465.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001315.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000463.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000462.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000358.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000307.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01ryutsu09_02000403.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban16_02000393.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin08_02000216.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin08_02000215.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000349.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000350.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00312.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001316.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban15_02000339.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban11_02000074.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban08_03000461.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban13_02000140.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000357.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000306.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban02_02000615.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000138.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001031.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001314.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zeimu02_02000478.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001311.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zeimu02_02000479.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01gyosei03_02000116.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000363.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001313.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000362.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000361.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000424.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000366.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000336.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban17_02000078.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban14_02000814.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban05_02000410.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01zaisei03_02000026.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001309.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin03_02000477.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000308.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01toukei09_01000109.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000296.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00310.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001294.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban14_02000812.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000300.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban04_02000288.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001302.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban04_02000287.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001293.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001304.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban14_02000811.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001303.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01ryutsu09_02000401.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001295.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000364.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001298.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000299.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001280.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001028.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01tsushin03_02000476.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001279.html",
-   "https://www.soumu.go.jp/menu_news/s-news/01kougai01_20261101.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-11-29T23:06:09.382888+00:00"
+  "checked": "2026-11-30T23:06:20.107593+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1130,7 +1055,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-11-29T23:06:10.039255+00:00"
+  "checked": "2026-11-30T23:06:20.739708+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1395,7 +1320,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-11-29T23:06:10.543429+00:00"
+  "checked": "2026-11-30T23:06:21.270370+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1469,7 +1394,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-11-29T23:06:10.920589+00:00"
+  "checked": "2026-11-30T23:06:21.678216+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1483,7 +1408,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-11-29T23:06:11.160407+00:00"
+  "checked": "2026-11-30T23:06:22.487067+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1569,11 +1494,12 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-11-29T23:06:11.526820+00:00"
+  "checked": "2026-11-30T23:06:22.801132+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
    "https://www.kpmg.com/jp/ja/misc/generic-contact-page.html",
+   "https://www.kpmg.com/jp/ja/media/press-releases/2026/11/idc-securityconsulting-leader.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/11/ai-agent-management.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/11/pride.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/11/japan-our-impact-plan2026.html",
@@ -2114,7 +2040,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-11-29T23:06:12.765955+00:00"
+  "checked": "2026-11-30T23:06:24.124172+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2202,6 +2128,7 @@
    "https://www.ey.com/ja_jp/about-us/corporate-responsibility/ey-japan-ripples",
    "https://www.ey.com/ja_jp/shape-the-future-with-confidence",
    "https://www.ey.com/ja_jp/integrated-report/top-message",
+   "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-30",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-26-02",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-26",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-20",
@@ -2209,7 +2136,6 @@
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-18",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-16",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-12",
-   "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-09",
    "https://www.ey.com/ja_jp/industries/government-public-sector/public-projects/2026/ey-japan-pp-2026-10-15",
    "https://www.ey.com/ja_jp/industries/government-public-sector/public-projects/2026/ey-japan-pp-2026-10-08",
    "https://www.ey.com/ja_jp/newsroom/2026/09/ey-japan-news-release-2026-09-16",
@@ -2223,11 +2149,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-11-29T23:06:13.092285+00:00"
+  "checked": "2026-11-30T23:06:24.576428+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-11-29T23:06:13.276527+00:00"
+  "checked": "2026-11-30T23:06:24.778323+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2308,11 +2234,11 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-11-29T23:06:13.560476+00:00"
+  "checked": "2026-11-30T23:06:25.041084+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-11-29T23:06:13.784908+00:00"
+  "checked": "2026-11-30T23:06:25.296642+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
@@ -2342,7 +2268,7 @@
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-11-29T23:06:14.105272+00:00"
+  "checked": "2026-11-30T23:06:25.639936+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2362,7 +2288,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-11-29T23:06:14.353010+00:00"
+  "checked": "2026-11-30T23:06:25.975650+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2372,22 +2298,22 @@
    "https://digital-strategy.ec.europa.eu/sk/news",
    "https://digital-strategy.ec.europa.eu/sl/news",
    "https://digital-strategy.ec.europa.eu/en/consultations",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
    "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
    "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
-   "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal",
+   "https://digital-strategy.ec.europa.eu/en/news/european-cinema-nights-returns-2026-edition-celebrating-35-years-media",
    "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
    "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
-   "https://digital-strategy.ec.europa.eu/en/news/eu-and-kenya-hold-successful-digital-dialogue",
    "https://digital-strategy.ec.europa.eu/en/news/commission-funds-four-news-media-projects-eur166-million-foster-pan-european-reporting",
    "https://digital-strategy.ec.europa.eu/en/news/results-2026-call-proposals-pan-european-reporting",
+   "https://digital-strategy.ec.europa.eu/en/news/eu-and-kenya-hold-successful-digital-dialogue",
    "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-european-citizens-panel-recommendations-democratic-resilience",
    "https://digital-strategy.ec.europa.eu/en/news/games-awards-2026-three-media-supported-games-are-top-honours",
-   "https://digital-strategy.ec.europa.eu/en/news/ai-act-advisory-forum-holds-its-second-meeting",
-   "https://digital-strategy.ec.europa.eu/en/news/ai-board-holds-its-tenth-meeting",
    "https://digital-strategy.ec.europa.eu/en/news/member-states-join-forces-develop-sovereign-digital-infrastructure-education",
+   "https://digital-strategy.ec.europa.eu/en/news/ai-board-holds-its-tenth-meeting",
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-11-29T23:06:14.636370+00:00"
+  "checked": "2026-11-30T23:06:26.475921+00:00"
  }
 }

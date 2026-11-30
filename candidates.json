@@ -929,8 +929,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-30",
-   "mentions": 12,
+   "last_seen": "2026-12-01",
+   "mentions": 13,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -1456,11 +1456,12 @@
    "kind": "concept",
    "status": "candidate",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-23",
-   "mentions": 2,
+   "last_seen": "2026-12-01",
+   "mentions": 3,
    "sources": [
     "https://www.thoughtworks.com/insights/blog/generative-ai/harness-is-a-product",
-    "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962"
+    "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
+    "https://zenn.dev/aoken/articles/d4b13cef6f458c"
    ],
    "note": "ハーネスを責任者・評価セット・バージョン管理を持つプロダクトとして扱う"
   },
@@ -2486,8 +2487,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
-   "mentions": 8,
+   "last_seen": "2026-12-01",
+   "mentions": 9,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2550,8 +2551,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
-   "mentions": 8,
+   "last_seen": "2026-12-01",
+   "mentions": 9,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2672,8 +2673,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-30",
-   "mentions": 7,
+   "last_seen": "2026-12-01",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3333,6 +3334,54 @@
     "https://github.com/google-antigravity/antigravity-cli/issues/1890"
    ],
    "note": "1.5.17 で --agent 指定時に4倍消費、メンテナは意図した仕様と回答（11/27）。期限外のため未収録"
+  },
+  {
+   "name": "Grok Build（旧 Cursor）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "mentions": 1,
+   "sources": [
+    "https://grok.com/news/cursor-is-now-grok-build"
+   ],
+   "note": "11/30 改称。12/7 から @Cursor→@Build。料金・データ方針未記載。12/1 収録"
+  },
+  {
+   "name": "Copilot コードレビュー複数モデル合議",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "mentions": 1,
+   "sources": [
+    "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+   ],
+   "note": "Lite/Balanced/Max の実測公開。12/1 収録"
+  },
+  {
+   "name": "AWS Quick Docs/Sheets/Slides",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "mentions": 1,
+   "sources": [
+    "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+   ],
+   "note": "Docs 12月、Sheets/Slides 2027-01 プレビュー。12/1 収録"
+  },
+  {
+   "name": "Obsidian 公式コネクター（obsidian-skills）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "mentions": 1,
+   "sources": [
+    "https://forest.watch.impress.co.jp/docs/news/2160294.html"
+   ],
+   "note": "公式発表 11/25（期限外）。LLM wiki 文脈で追跡"
   }
  ]
 }

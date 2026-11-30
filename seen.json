@@ -1325,6 +1325,36 @@
    "date": "2026-11-30",
    "key": "monoist-santen-copilot-4000-agents",
    "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html"
+  },
+  {
+   "date": "2026-12-01",
+   "key": "cursor-renamed-grok-build",
+   "url": "https://grok.com/news/cursor-is-now-grok-build"
+  },
+  {
+   "date": "2026-12-01",
+   "key": "github-copilot-code-review-multi-model",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+  },
+  {
+   "date": "2026-12-01",
+   "key": "anthropic-pace-frontier-pretraining-delay",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
+  {
+   "date": "2026-12-01",
+   "key": "aws-quick-docs-sheets-slides",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+  },
+  {
+   "date": "2026-12-01",
+   "key": "google-search-history-ai-training-optout",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+   "date": "2026-12-01",
+   "key": "ipa-se-trend-report-2026",
+   "url": "https://www.ipa.go.jp/digital/software-survey/systems_engineering_report2026.html"
   }
  ]
 }
