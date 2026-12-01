@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月2日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月2日（水）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は7件。AWS re:Invent 2026 の発表が中心。すぐ試せる・対応が要るのは2件で、AWS 初のオープンウェイトモデル「Amazon Ergo」と、Kiro のエンタープライズ管理（ポリシーを YAML のコードで書く KGL）の一般提供。ほかにチームで共有する Kiro Crew、AWS の OSS「Strands Factory」、自動推論でまれなバグを探す Project C2、コンプライアンス証跡を自動で集める AWS Assurance、清水建設のエージェント内製を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>AWS が初の自社開発オープンウェイトモデル「Amazon Ergo」を公開——Bedrock で入力100万トークン1ドル・出力3ドル、重みは商用利用可で Hugging Face から入手でき、Claude Code や Kiro からも使える</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">Amazon が12月1日に発表した。企業向けエージェントとソフトウェア開発を想定した推論モデルで、Amazon Bedrock では Trainium3 上で毎秒400出力トークン超、料金は100万トークンあたり入力1ドル・出力3ドル。Bedrock ではプロンプトと出力を保存せず学習にも使わないとしている。重みは無償の独自ライセンス「Amazon Ergo Open-Weights License」で公開され、利用規定を守れば改変・再配布・商用組み込みができる。SGLang・vLLM で自社運用でき、SageMaker AI で微調整もできる。自社評価の FMR-Bench AI SWE は65.4で、Opus 5.5 の85.3、GPT-6 Astra の80.8には届かない。1タスクの平均は14.3分・1.41ドルだった。</p>
+      <ul class="sowhat"><li><b>DEV</b>定型的なエージェント処理を Ergo に回し、難しい判断だけを上位モデルに渡す使い分けを、手元のタスクで試せる。</li><li><b>CONSULT</b>「データを外に出したくない」顧客に対して、米国製の重みを自社環境で動かすという新しい選択肢を示せる。ただし独自ライセンスの条件確認が前提になる。</li><li><b>PM</b>フロンティアモデルとの差は自社評価でも約20ポイントあるため、置き換えるのではなく安い層として見積もる。</li></ul>
+      <div class="howto"><b>どう試す：</b>Bedrock で Ergo を有効にし、既存のエージェント処理（分類・文書チェックなど）を10件ほど流して、現在のモデルと品質・単価を比べる。自社運用を考える場合は先にライセンスの利用規定を読む。</div>
+      <div class="source">出典：<a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Amazon「Amazon Ergo」（2026-12-01）</a></div>
+      <div class="note">パラメータ数とコンテキスト長はページに記載がない。ベンチマークはすべて Amazon の自社発表値。</div>
+      <div class="comment"><b>コメント：</b>Bedrock の安い既定モデルの座を狙った価格で、マルチモデル構成の「下の層」を見直すきっかけになる。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Kiro のエンタープライズ管理が一般提供に——モデル・MCP・シェル・ファイル・費用の許可を YAML の「KGL」でコードとして書き、deny が常に優先、OpenTelemetry で利用と費用を可視化</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span></div>
+      <p class="detail">Kiro が12月1日に発表した。Kiro の IDE・CLI・Web・Kiro Crew に対し、モデル、MCP サーバー、Web 検索、シェル、ファイル読み書き、サブエージェント、メモリ、サンドボックス、API キー作成、超過利用の上限を、プロファイル・グループ・ユーザー単位で allow／ask／deny に設定できる。ポリシーは YAML ベースの Kiro Governance Language（KGL）で書き、リポジトリに置いてプルリクエストでレビューできる。deny は常に優先され、ローカル設定でポリシーを緩めることはできない。適用はサーバー側で行う。プロンプトのログは S3 に、利用状況は OpenTelemetry に送れる。新規顧客は既定で有効、既存顧客はコンソールでオプトインする。</p>
+      <ul class="sowhat"><li><b>PM</b>「誰がどのモデルをいくら使ったか」を OpenTelemetry で取れるようになり、エージェント費用の予算管理を計画に組み込める。</li><li><b>CONSULT</b>AI コーディングの統制を提案するときの具体例になる。認証情報の読み取り禁止、<code>rm -rf</code> の拒否、通信先の限定といった設定例を、そのまま顧客向けのたたき台に使える。</li><li><b>DEV</b>許可されていない選択肢はクライアントに表示されなくなるため、使えない理由の分からないエラーに悩まされることが減る。</li></ul>
+      <div class="howto"><b>どう対応する：</b>Kiro を使っているなら、公式の例にあるポリシー（ワークスペース外への書き込みは確認、<code>~/.ssh</code>・<code>~/.aws</code> は拒否）を試験用グループに適用してから全社に広げる。他のツールを使っている場合も、同じ項目を自社の統制チェックリストとして流用する。</div>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/enterprise-management/" target="_blank" rel="noopener">AWS ブログ「Kiro のエンタープライズ管理が、Policy as Code によるガバナンスと OpenTelemetry に対応」（2026-12-02、原文 Kiro ブログ 12-01）</a></div>
+      <div class="comment"><b>コメント：</b>エージェントの権限設定が「管理画面のトグル」から「レビューされるコード」に移り始めた。他社ツールも追随するだろう。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Kiro Crew をチームで共有できるように——メモリ・スキル・スケジュール・セッションを共有し、レビューでの指摘をクルーが自動でスキルに書き残す。依頼・修正・承認はすべて本人名で記録</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Kiro が12月1日に発表した。共有クルーでは、メンバー全員が同じメモリ、スキル、スケジュール、Webhook、接続ツールとその権限、推論の予算を使う。セッションも共有されるため、オンコールの交代時に前任者の調査の続きから始められる。公式の例では、決済クライアントのリトライについてレビュアーが指摘すると、クルーがその内容を「タイムアウト時だけリトライし、毎回残り時間を計算し、同じ冪等キーを送る」というスキルとして書き残した。1週間後、別のメンバーの依頼にも頼まれずに適用している。個人用のエージェントは別に持ち続けられ、私的な会話は共有されない。</p>
+      <ul class="sowhat"><li><b>DEV</b>「同じレビューコメントを何度も書く」問題を、ルールファイルの手書きではなく、レビュー時に自動でスキル化する方向で解く例になる。</li><li><b>PM</b>依頼・修正・承認が個人名で残るため、エージェントへの作業割り当ても通常のタスクと同じように追跡できる。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/crew-for-teams/" target="_blank" rel="noopener">AWS ブログ「共有 Kiro Crew：チーム全体で使う 1 つの AI エージェントのワークスペース」（2026-12-02、原文 Kiro ブログ 12-01）</a></div>
+      <div class="comment"><b>コメント：</b>自動で作られたスキルが誤りを含んだときに誰が直すのか、レビューの手順はまだ見えない。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AWS の Strands チームが「Strands Factory」を OSS 公開——課題の切り分けから修正 PR・レビュー・定期保守まで自走するが、エージェントは外部協力者扱いで、マージには必ず人間の承認が要る</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Strands が11月30日に公開した、ソフトウェア工場の参照実装（実験段階）。自社の AWS アカウント上の Bedrock AgentCore Runtime で動き、GitHub・Slack・Web・CLI・エディタから呼べる。設計の要点は権限の分離にある。認証情報を持つ実行環境にはシェルがなく、モデルが書いたコマンドは GitHub トークンを持たない別のサンドボックス（40GiB）で実行される。サンドボックスがなければ起動しない。GitHub 上のエージェントは組織メンバーではなく外部協力者として扱われ、フォークからしか PR を出せない。同チームはこの仕組みで Rust 製ハーネスを開発し、291件の判断のうちレビュアーが修正したのは24件（約8％）だった。</p>
+      <ul class="sowhat"><li><b>DEV</b>「エージェントは外部協力者、マージは人間が承認する」という権限設計は、自社の自動 PR 運用にそのまま使える参照例になる。</li><li><b>PM</b>人が判断を修正した割合（約8％）という指標は、エージェント開発のレビュー工数を見積もる目安になる。</li></ul>
+      <div class="source">出典：<a href="https://strandsagents.com/blog/introducing-strands-factory/" target="_blank" rel="noopener">Strands「Introducing Strands Factory」（2026-11-30）</a></div>
+      <div class="note">Factory 本体のライセンスは記事に明記がない（リポジトリで要確認）。</div>
+      <div class="comment"><b>コメント：</b>「エージェントを社員ではなく外部の協力者として扱う」という整理は、権限設計の説明として顧客にも伝わりやすい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AWS「Project C2」——LLM と自動推論を組み合わせ、最先端モデルでも見逃す「100万分の1」のまれなバグを検出。OSS 22件で800件超を発見し、一部顧客に提供開始</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">AWS が12月1日に発表した。Project Code Confidence（C2）は、エージェント型 AI と、数理論理でシステムの動作を証明・反証する自動推論を組み合わせ、競合状態やスレッドセーフティの欠陥など、テストではまず再現しないバグを探す。人気の OSS 22件で800件を超えるバグを見つけ、修正内容はメンテナーと共有した。社内では Aurora、DynamoDB、EBS にも適用している。AWS によると、この種のバグはエラーや障害を処理するコードに集中する。利用に AI や自動推論の専門知識は要らないとしている。まず限られた顧客に提供し、申込制で順次広げる。</p>
+      <ul class="sowhat"><li><b>DEV</b>エージェントが書いた並行処理や障害時の処理は、テストが通っても安心できない。形式的な検証を組み合わせる流れの具体例になる。</li><li><b>CONSULT</b>金融や社会インフラなど、まれな障害が許されない顧客に「AI 生成コードの品質保証」を提案するときの材料になる。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/" target="_blank" rel="noopener">AWS ブログ「Project C2: 最先端の AI モデルでも見逃すまれなバグを自動推論で検出する AWS の新しい手法」（2026-12-02、原文 12-01）</a></div>
+      <div class="note">料金と対応言語は記事に記載がない。</div>
+      <div class="comment"><b>コメント：</b>「AI が書き、数学で確かめる」という検証の層は、レビュー人員の不足を補う現実的な方向の一つだ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AWS Assurance が一般提供に——複数アカウント・リージョンのリソースを常時検出し、証跡を15超の規制フレームワークに自動で対応付け。まず AgentCore 上のエージェントを検出対象に</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">AWS が12月1日に一般提供を発表した、AI を使うコンプライアンスサービス。複数のアカウントとリージョンにまたがるリソースを継続的に検出し、証跡を集めて SOC 2、PCI DSS、NIST 800-53 など15を超える組み込みフレームワークに対応付ける。独自の基準もカスタムフレームワークとして取り込める。見つかったギャップには、優先度を付けた修正の推奨を示す。ポリシー文書や研修記録のような非技術的な統制についても、必要な証跡を案内し、要件を満たすかを評価する。新規リソースの検出は、まず Amazon Bedrock AgentCore 上に作られたエージェントから始まる。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>監査対応の「スクリーンショット集め」を常時監視に置き換える提案材料になる。ISMAP や FISC など日本の基準が組み込まれているかは未確認のため、カスタムフレームワークでの対応を前提に説明する。</li><li><b>PM</b>エージェントを本番に出すプロジェクトでは、監査の証跡集めを後工程の作業にせず、最初から自動収集する前提で計画できる。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/announcing-the-general-availability-of-aws-assurance/" target="_blank" rel="noopener">AWS ブログ「AI を活用したコンプライアンスサービス AWS Assurance の一般提供開始」（2026-12-02、原文 12-01）</a></div>
+      <div class="note">対応リージョンと料金は今回確認した範囲に記載がない。</div>
+      <div class="comment"><b>コメント：</b>エージェントを最初の検出対象にしたのは、「エージェントの棚卸し」が監査の新しい論点になったことを示している。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>清水建設、Copilot Studio で業務エージェント5つを2カ月で内製——外部ベンダーへの開発委託を伴走支援に切り替え、現場申請の事前処理は月200分から10分に短縮する見込み</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">キーマンズネットが12月2日に報じた事例。清水建設は2026年6月下旬から8月下旬にかけて、3つの AI 推進組織から14人・5チームが参加し、Microsoft Copilot Studio で運用管理、問い合わせ対応、研究データ活用、現場申請、社内稟議の5つのエージェントを作った。支援会社のビヨンドは当初、開発の受託を提案したが、社内に知見を残すため伴走支援の形に切り替えた。現場申請では月10回、1回20分の事前処理が1分になると見込む（実測ではなく試算）。課題としては、Copilot Studio の設定に事前学習が要ること、社内システムとの接続時のセキュリティ、現場に作らせるより専門人材が聞き取りをして作る体制が必要なことを挙げている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「開発の受託ではなく伴走支援」「現場ではなく専門人材が作る」という形は、日本の大企業に内製化を提案するときにそのまま使える。</li><li><b>PM</b>効果は試算段階であり、本番化には共通基盤・インフラ投資・社内方針の3つが残っている。見積もりではこの後工程を忘れないようにする。</li></ul>
+      <div class="source">出典：<a href="https://kn.itmedia.co.jp/kn/article/2612/02/2000003595/" target="_blank" rel="noopener">キーマンズネット「清水建設は『月200分の作業を10分に短縮』するAIエージェントをどう内製開発した？」（2026-12-02）</a></div>
+      <div class="comment"><b>コメント：</b>2カ月で作れても本番に出せない、という「研修環境の壁」は、多くの国内企業で共通の課題になりそうだ。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>AWS と OpenAI が提携を拡大（12月1日）。Bedrock で OpenAI のサイバーセキュリティ向けモデル「GPT-6 Cyber」を提供し、対象顧客に総額最大2,500万ドルの AWS クレジットを用意する。両社のエンジニアが顧客の環境で本番導入を支援する共同のフォワードデプロイドエンジニアリングも始める。<a href="https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/" target="_blank" rel="noopener">AWS ブログ</a></li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Amazon Ergo、Kiro Governance Language（KGL）、共有 Kiro Crew、Strands Factory、AWS Project C2、AWS Assurance、清水建設 Copilot Studio 内製。Kiro は Crew Bot・credit pooling に続いて統制機能が出そろい、「Kiro credit pooling」は今回一般提供として再言及された。</li>
+      <li>見送り：arXiv「Do Vibe-Coded Projects Contain Tests?」（テストを含むのは52.8％）は投稿日が11月27日で48時間を超えるため収録しない。</li>
+      <li>継続：GitHub Trending は Claude-BugHunter（1日1,590スター）、obra/superpowers、diagram-design、firecrawl が上位。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

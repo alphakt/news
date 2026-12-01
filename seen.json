@@ -1355,6 +1355,46 @@
    "date": "2026-12-01",
    "key": "ipa-se-trend-report-2026",
    "url": "https://www.ipa.go.jp/digital/software-survey/systems_engineering_report2026.html"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "amazon-ergo-open-weights",
+   "url": "https://www.aboutamazon.com/amazon-ergo"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "kiro-enterprise-mgmt-kgl",
+   "url": "https://aws.amazon.com/jp/blogs/news/enterprise-management/"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "kiro-crew-shared-teams",
+   "url": "https://aws.amazon.com/jp/blogs/news/crew-for-teams/"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "strands-factory-oss",
+   "url": "https://strandsagents.com/blog/introducing-strands-factory/"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "aws-project-c2",
+   "url": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "aws-assurance-ga",
+   "url": "https://aws.amazon.com/jp/blogs/news/announcing-the-general-availability-of-aws-assurance/"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "shimizu-copilot-studio-agents",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/02/2000003595/"
+  },
+  {
+   "date": "2026-12-02",
+   "key": "aws-openai-partnership-reinvent2026",
+   "url": "https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/"
   }
  ]
 }
