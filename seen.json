@@ -1395,6 +1395,51 @@
    "date": "2026-12-02",
    "key": "aws-openai-partnership-reinvent2026",
    "url": "https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "aws-ai-factories-claude-onprem-managed-agents-bedrock",
+   "url": "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "aws-greenlight-preview",
+   "url": "https://aws.amazon.com/jp/blogs/news/aws-greenlight-automated-reasoning-ai-agents/"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "arxiv-green-ci-swallowed-errors",
+   "url": "https://arxiv.org/abs/2612.02421"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "arxiv-issue-to-merge-pipeline-cost",
+   "url": "https://arxiv.org/abs/2612.01448"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "github-secure-ai-written-code-layers",
+   "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "aws-continuum-for-agents",
+   "url": "https://aws.amazon.com/jp/blogs/news/aws-continuum-end-to-end-security-ai-agents/"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "arxiv-context-clash-cross-tool",
+   "url": "https://arxiv.org/abs/2612.00485"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "mizuho-kong-ai-gateway-dify",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html"
+  },
+  {
+   "date": "2026-12-03",
+   "key": "thoughtworks-hitl-not-enough",
+   "url": "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems"
   }
  ]
 }

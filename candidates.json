@@ -75,8 +75,8 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-29",
-   "mentions": 16,
+   "last_seen": "2026-12-03",
+   "mentions": 17,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -93,7 +93,8 @@
     "https://www.infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents/",
     "https://arxiv.org/abs/2611.27112",
     "https://arxiv.org/abs/2611.29916",
-    "https://zenn.dev/karamage/articles/506ee10c5fdc59"
+    "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+    "https://arxiv.org/abs/2612.00485"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -102,8 +103,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-27",
-   "mentions": 27,
+   "last_seen": "2026-12-03",
+   "mentions": 28,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -131,14 +132,15 @@
     "https://arxiv.org/abs/2611.31316",
     "https://arxiv.org/abs/2611.33639",
     "https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/",
-    "https://arxiv.org/abs/2611.34875"
+    "https://arxiv.org/abs/2611.34875",
+    "https://arxiv.org/abs/2612.01448"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
   {
    "name": "ReviewBench (GitHub)",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-06",
    "last_seen": "2026-10-29",
    "mentions": 2,
@@ -310,7 +312,7 @@
   {
    "name": "Mistral Large 4",
    "kind": "model",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-07",
    "last_seen": "2026-10-31",
    "mentions": 2,
@@ -1119,7 +1121,7 @@
   {
    "name": "Kiro レビュー重大度ティア（PR Readiness）",
    "kind": "review",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-29",
    "last_seen": "2026-10-29",
    "mentions": 1,
@@ -1131,7 +1133,7 @@
   {
    "name": "PLaMo 3.1 Prime",
    "kind": "model-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-29",
    "last_seen": "2026-10-29",
    "mentions": 1,
@@ -1159,7 +1161,7 @@
   {
    "name": "Claude Smart reports／共有予算",
    "kind": "cost-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-29",
    "last_seen": "2026-10-29",
    "mentions": 1,
@@ -1171,7 +1173,7 @@
   {
    "name": "GitHub Copilot app／Fusion／Code review Max",
    "kind": "dev-platform",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-29",
    "last_seen": "2026-10-29",
    "mentions": 1,
@@ -1183,7 +1185,7 @@
   {
    "name": "ダウンロードフォルダ経由の AGENTS.md 攻撃（Forever）",
    "kind": "agent-security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-29",
    "last_seen": "2026-10-29",
    "mentions": 1,
@@ -1195,7 +1197,7 @@
   {
    "name": "みずほ Cowork 3万人展開",
    "kind": "enterprise-case",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-29",
    "last_seen": "2026-10-29",
    "mentions": 1,
@@ -1221,7 +1223,7 @@
   {
    "name": "impeccable (pbakaus)",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-31",
    "last_seen": "2026-10-31",
    "mentions": 1,
@@ -1245,7 +1247,7 @@
   {
    "name": "ガバメントAI 源内 利用状況アンケート",
    "kind": "gov-adoption",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-31",
    "last_seen": "2026-10-31",
    "mentions": 1,
@@ -1270,7 +1272,7 @@
   {
    "name": "仕様のハードニング（Kiro harden-spec）",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-01",
    "mentions": 1,
@@ -1282,7 +1284,7 @@
   {
    "name": "VOLTA（LLMで被害者を評価するinfostealer）",
    "kind": "security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-01",
    "mentions": 1,
@@ -1294,7 +1296,7 @@
   {
    "name": "源内 答弁支援AI",
    "kind": "japan-gov",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-01",
    "mentions": 1,
@@ -1306,7 +1308,7 @@
   {
    "name": "監督のパラドックス（若手の下積みとAI）",
    "kind": "pm-research",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-01",
    "mentions": 1,
@@ -1318,7 +1320,7 @@
   {
    "name": "Orkas",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-01",
    "mentions": 1,
@@ -1330,7 +1332,7 @@
   {
    "name": "Copilot Fusion",
    "kind": "agent-product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
    "mentions": 1,
@@ -1342,7 +1344,7 @@
   {
    "name": "AI学習可否の共通 robots.txt トークン",
    "kind": "policy-standard",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
    "mentions": 1,
@@ -1354,7 +1356,7 @@
   {
    "name": "外部PR受付停止（Hono）",
    "kind": "oss-practice",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-02",
    "mentions": 1,
@@ -2321,10 +2323,11 @@
    "kind": "security",
    "status": "candidate",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
-   "mentions": 1,
+   "last_seen": "2026-12-03",
+   "mentions": 2,
    "sources": [
-    "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
+    "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
    ],
    "note": "GitHub×Microsoft の試行。候補9,791件→報告99件→修正55件。MAI Cyber モデルを使用"
   },
@@ -2478,8 +2481,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-02",
-   "mentions": 10,
+   "last_seen": "2026-12-03",
+   "mentions": 11,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2490,8 +2493,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-02",
-   "mentions": 10,
+   "last_seen": "2026-12-03",
+   "mentions": 11,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2554,8 +2557,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
-   "mentions": 10,
+   "last_seen": "2026-12-03",
+   "mentions": 11,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2566,8 +2569,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-02",
-   "mentions": 9,
+   "last_seen": "2026-12-03",
+   "mentions": 10,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2676,8 +2679,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-02",
-   "mentions": 9,
+   "last_seen": "2026-12-03",
+   "mentions": 10,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2760,8 +2763,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-02",
-   "mentions": 7,
+   "last_seen": "2026-12-03",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2772,8 +2775,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-02",
-   "mentions": 6,
+   "last_seen": "2026-12-03",
+   "mentions": 7,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2844,8 +2847,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-02",
-   "mentions": 6,
+   "last_seen": "2026-12-03",
+   "mentions": 7,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2965,8 +2968,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
-   "mentions": 2,
+   "last_seen": "2026-12-03",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3013,10 +3016,11 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-26",
-   "mentions": 1,
+   "last_seen": "2026-12-03",
+   "mentions": 2,
    "sources": [
-    "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+    "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice"
    ],
    "note": "MCP サーバーがスキルを配布（SEP-2640）。Claude/Claude Code でベータ、VS Code も対応。Tasks/Elicitation は GA。"
   },
@@ -3061,8 +3065,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-02",
-   "mentions": 4,
+   "last_seen": "2026-12-03",
+   "mentions": 5,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3493,6 +3497,90 @@
     "https://aws.amazon.com/jp/blogs/news/aws-openai-partnership-enterprise-ai/"
    ],
    "note": "短信で収録"
+  },
+  {
+   "name": "Claude on AWS AI Factories（オンプレミス）",
+   "kind": "availability",
+   "status": "candidate",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/"
+   ],
+   "note": ""
+  },
+  {
+   "name": "Claude Managed Agents for Amazon Bedrock",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/"
+   ],
+   "note": ""
+  },
+  {
+   "name": "AWS Greenlight",
+   "kind": "agent-governance",
+   "status": "candidate",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/aws-greenlight-automated-reasoning-ai-agents/"
+   ],
+   "note": ""
+  },
+  {
+   "name": "AWS Continuum for agents",
+   "kind": "agent-governance",
+   "status": "candidate",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/aws-continuum-end-to-end-security-ai-agents/"
+   ],
+   "note": ""
+  },
+  {
+   "name": "異常系を握りつぶす CI 修正（Green CI, arXiv 2612.02421）",
+   "kind": "review",
+   "status": "candidate",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.02421"
+   ],
+   "note": ""
+  },
+  {
+   "name": "レビュー費と実装費の実測（Issue-to-Merge, arXiv 2612.01448）",
+   "kind": "cost",
+   "status": "candidate",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.01448"
+   ],
+   "note": ""
+  },
+  {
+   "name": "ツール間の指示ファイル矛盾（Context Clash, arXiv 2612.00485）",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.00485"
+   ],
+   "note": ""
   }
  ]
 }
