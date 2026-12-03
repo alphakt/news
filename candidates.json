@@ -103,8 +103,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-03",
-   "mentions": 28,
+   "last_seen": "2026-12-04",
+   "mentions": 29,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -133,7 +133,8 @@
     "https://arxiv.org/abs/2611.33639",
     "https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/",
     "https://arxiv.org/abs/2611.34875",
-    "https://arxiv.org/abs/2612.01448"
+    "https://arxiv.org/abs/2612.01448",
+    "https://arxiv.org/abs/2612.02506"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -1147,14 +1148,15 @@
    "kind": "model",
    "status": "watching",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-20",
-   "mentions": 5,
+   "last_seen": "2026-12-04",
+   "mentions": 6,
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
     "https://www.itmedia.co.jp/news/article/2611/11/2000003083/",
     "https://www.itmedia.co.jp/aiplus/article/2611/11/2000003093/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "https://ai.google.dev/gemini-api/docs/changelog"
    ],
    "note": "限定提供、導入期間後に価格2倍"
   },
@@ -1259,7 +1261,7 @@
   {
    "name": "Claude Code 書き込み範囲の強制（blockWritesOutsideWorkingDirectories）",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-01",
    "last_seen": "2026-11-03",
    "mentions": 2,
@@ -1368,7 +1370,7 @@
   {
    "name": "ChatGPT Chat/Work 統合・Codex 利用枠共通化",
    "kind": "pricing",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-03",
    "mentions": 1,
@@ -1382,17 +1384,18 @@
    "kind": "case",
    "status": "candidate",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-03",
-   "mentions": 1,
+   "last_seen": "2026-12-04",
+   "mentions": 2,
    "sources": [
-    "https://aws.amazon.com/jp/blogs/news/ai-dlc-unicorn-gym-nissay-it-202611/"
+    "https://aws.amazon.com/jp/blogs/news/ai-dlc-unicorn-gym-nissay-it-202611/",
+    "https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/"
    ],
    "note": "基幹系保守、承認ゲート"
   },
   {
    "name": "設計レビュー先行の PR 運用",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-03",
    "mentions": 1,
@@ -2481,8 +2484,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-03",
-   "mentions": 11,
+   "last_seen": "2026-12-04",
+   "mentions": 12,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2493,8 +2496,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-03",
-   "mentions": 11,
+   "last_seen": "2026-12-04",
+   "mentions": 12,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2505,14 +2508,15 @@
    "kind": "model",
    "status": "watching",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
-   "mentions": 4,
+   "last_seen": "2026-12-04",
+   "mentions": 5,
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
     "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
     "https://zenn.dev/myura_jp/articles/3d641dfbca3784",
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "https://ai.google.dev/gemini-api/docs/changelog"
    ],
    "note": "Gemini 4 中位。$3/$15、キャッシュ入力95%引き。Hydrogen サブエージェントの司令役。対照: Carbon, GPT-6.2 Sol"
   },
@@ -2557,8 +2561,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
-   "mentions": 11,
+   "last_seen": "2026-12-04",
+   "mentions": 12,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2569,8 +2573,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
-   "mentions": 10,
+   "last_seen": "2026-12-04",
+   "mentions": 11,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2679,8 +2683,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-03",
-   "mentions": 10,
+   "last_seen": "2026-12-04",
+   "mentions": 11,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2763,8 +2767,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-03",
-   "mentions": 8,
+   "last_seen": "2026-12-04",
+   "mentions": 9,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2775,8 +2779,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-03",
-   "mentions": 7,
+   "last_seen": "2026-12-04",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2847,8 +2851,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-03",
-   "mentions": 7,
+   "last_seen": "2026-12-04",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2968,8 +2972,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-03",
-   "mentions": 3,
+   "last_seen": "2026-12-04",
+   "mentions": 4,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3065,8 +3069,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-03",
-   "mentions": 5,
+   "last_seen": "2026-12-04",
+   "mentions": 6,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3515,10 +3519,11 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "mentions": 1,
+   "last_seen": "2026-12-04",
+   "mentions": 2,
    "sources": [
-    "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/"
+    "https://aws.amazon.com/jp/blogs/news/aws-anthropic-claude-on-premises-managed-agents/",
+    "https://docs.anthropic.com/en/release-notes/overview"
    ],
    "note": ""
   },
@@ -3581,6 +3586,86 @@
     "https://arxiv.org/abs/2612.00485"
    ],
    "note": ""
+  },
+  {
+   "name": "AI 起点の耐量子暗号移行（ONCD/NSA/CISA 声明）",
+   "kind": "policy",
+   "status": "watching",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "mentions": 1,
+   "sources": [
+    "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/",
+    "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic"
+   ]
+  },
+  {
+   "name": "Gemini 会話途中のシステム指示（system_input）",
+   "kind": "api",
+   "status": "candidate",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "mentions": 1,
+   "sources": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "name": "Anthropic Terraform プロバイダー",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "mentions": 1,
+   "sources": [
+    "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform"
+   ]
+  },
+  {
+   "name": "KDDI AI-DLC（Ponta パス）",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/"
+   ]
+  },
+  {
+   "name": "MergeReady-Bench（arXiv 2612.02506）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.02506"
+   ]
+  },
+  {
+   "name": "エージェント構築システムの欠陥調査（arXiv 2612.04234）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.04234"
+   ]
+  },
+  {
+   "name": "ChatGPT Salesforce プラグイン",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/index/expanding-our-salesforce-partnership"
+   ]
   }
  ]
 }

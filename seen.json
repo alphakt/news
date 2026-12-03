@@ -1440,6 +1440,51 @@
    "date": "2026-12-03",
    "key": "thoughtworks-hitl-not-enough",
    "url": "https://www.thoughtworks.com/insights/blog/technology-strategy/human-in-the-loop-is-not-enough-securing-ai-native-systems"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "us-pqc-joint-statement-ai-crypto",
+   "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "tech8-pqc-joint-statement",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "gemini-api-mid-conversation-system-input",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "gemini-4-argon-deprecation-dec15",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "anthropic-terraform-provider-beta",
+   "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "kddi-ponta-ai-dlc",
+   "url": "https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "arxiv-mergeready-bench",
+   "url": "https://arxiv.org/abs/2612.02506"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "arxiv-locally-correct-globally-wrong",
+   "url": "https://arxiv.org/abs/2612.04234"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "openai-salesforce-expansion",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership"
   }
  ]
 }

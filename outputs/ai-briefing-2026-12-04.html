@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月4日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月4日（金）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。対応が要る・すぐ試せるのは3件で、米政府3機関と大手8社による耐量子暗号への移行の呼びかけ、Gemini API の会話途中でのシステム指示・ツール更新、Claude Platform の Terraform プロバイダー（ベータ）。ほかに KDDI の AI-DLC 商用開発の実測と、「テスト合格」と「マージ可能」の差を測った研究2本を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>米国の ONCD・NSA・CISA が「最先端 AI が一部の暗号の安全性に影響する発見を開示した」と共同声明——Amazon・Anthropic・Apple・Google・Microsoft・OpenAI など8社が耐量子暗号（PQC）への早期移行を支持</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">12月2日、米国家サイバー長官室（ONCD）、NSA、CISA が共同声明を出した。米国企業の最先端モデルが数学の未解決問題を解けるようになり、開発企業から「現在使われている一部の暗号の安全性に影響する発見」の開示を受けたという。現時点では「差し迫った広範な脅威ではない」と評価しつつ、6月の大統領令14412に基づく PQC 移行をさらに加速するとし、重要インフラ事業者には必要な情報と能力を提供するとした。同日、Amazon・Anthropic・Apple・Cloudflare・Google・Microsoft・OpenAI・Oracle の8社が、NIST の PQC 標準への移行を「できるだけ早く」進めるよう求める共同声明を公表した。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>日本企業から「今の暗号は大丈夫か」と必ず聞かれる。差し迫った脅威ではないが移行は前倒し、という公式見解をそのまま伝え、暗号資産の棚卸しを提案の入口にできる。</li><li><b>PM</b>長期案件の非機能要件に PQC 対応（TLS・署名・鍵管理のライブラリ更新）を加える根拠になる。</li><li><b>DEV</b>自社コードとクラウド設定で RSA・ECC に依存する箇所を洗い出しておくと、ライブラリ更新時の影響範囲がすぐ分かる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>担当案件で使っている TLS 終端・証明書・署名・鍵交換の一覧を作り、利用中のクラウドやライブラリの PQC（ML-KEM など）対応状況を確認する。顧客には今回の声明2本を一次資料として共有する。</div>
+      <div class="source">出典：<a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener">CISA「Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities」（2026-12-02）</a><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener">OpenAI ほか8社「Joint statement on transition to post-quantum cryptography」（2026-12-02）</a></div>
+      <div class="note">声明は「発見」の中身、影響する暗号方式、移行の期限を明らかにしていない。</div>
+      <div class="comment"><b>コメント：</b>AI の能力向上が、モデルの外側にある社会基盤の更新期限を直接早めた初めての公式な事例だ。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Gemini API、会話の途中でシステム指示と関数ツールを更新してもプロンプトキャッシュが切れない <code>system_input</code> をプレビュー公開——Gemini 4 Argon は12月15日に Carbon へ自動転送</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Google が12月3日に公開した。Interactions API（v1beta）で、前のターンの ID を <code>previous_interaction_id</code> に渡し、ユーザー入力の直前に <code>system_input</code> を置くと、指示文の追加や <code>added_tools</code>／<code>removed_tools</code> による関数ツールの入れ替えができる。先頭の指示とツールは変えないため、それまでの部分はキャッシュ料金のまま使える。追加料金はなく、<code>system_input</code> は通常の入力料金。対象は Gemini 4 の Carbon・Neon・Hydrogen で、MCP サーバーのツールは対象外。新しい指示が古い指示と食い違うときは新しい方が優先される。なお12月1日付の変更履歴によると、<code>gemini-4-argon</code> は12月15日以降 <code>gemini-4-carbon</code> に自動転送され、Carbon の料金がかかる。</p>
+      <ul class="sowhat"><li><b>DEV</b>長いエージェント会話で、段階ごとにツールや規則を切り替えてもキャッシュを捨てずに済む。Claude API の会話途中ツール定義（ベータ）と同じ方向の機能。</li><li><b>PM</b>Argon を使う案件は12月15日から料金が Carbon 基準に変わる。モデル名の更新と費用見積もりの見直しが要る。</li></ul>
+      <div class="howto"><b>どう試す／対応する：</b>コード中の <code>gemini-4-argon</code> を検索して <code>gemini-4-carbon</code>（速さ重視なら <code>gemini-4-neon</code>）に置き換える。段階でツールが変わるエージェントがあれば、<code>system_input</code> でツールを差し替え、キャッシュ済みトークン数が保たれるかを確かめる。</div>
+      <div class="source">出典：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">Google「Introducing mid-conversation instructions in the Gemini API」（2026-12-03）</a><a href="https://ai.google.dev/gemini-api/docs/changelog" target="_blank" rel="noopener">Gemini API 変更履歴（12-03・12-01）</a></div>
+      <div class="note">Gemini Enterprise Agent Platform での対応は「近日」とされている。</div>
+      <div class="comment"><b>コメント：</b>「途中で指示を変えるとキャッシュが無駄になる」という長時間エージェントの費用問題に、各社が同じ答えを出し始めた。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Anthropic、Claude Platform の Terraform プロバイダーをベータ公開——ワークスペース・サービスアカウント・Workload Identity Federation から Managed Agents のエージェント・環境・vault・スキルまでをコードで管理</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Anthropic が12月3日のリリースノートで公開した。組織のワークスペース、サービスアカウント、Workload Identity Federation の発行元とフェデレーション規則に加え、Claude Managed Agents のエージェント、実行環境、vault、スキルを Terraform で管理できる。変更は他のインフラと同じくレビュー・plan・apply の流れを通る。Bedrock 上の Managed Agents ではエージェントとメモリを扱える。要件は Terraform 1.11 以上と ant CLI。プロバイダーは認証情報に触れるため、公式の配布元は <code>anthropics/anthropic</code> だけだと明記している。エージェントは変更のたびにサーバー側で新しい版が作られ、版を固定できる。ベータ中は引数が変わりうるため、ロックファイルのコミットを求めている。</p>
+      <ul class="sowhat"><li><b>DEV</b>エージェントのモデル・システムプロンプト・ツール・ネットワーク制限を、PR でレビューできる設定ファイルとして持てる。</li><li><b>PM</b>「誰がいつエージェントの権限を変えたか」が Git の履歴に残り、変更管理と監査の手順を既存の IaC 運用にそのまま乗せられる。</li><li><b>CONSULT</b>エージェント統制の提案で、管理画面の手作業ではなく IaC での変更管理を標準構成として示せる。</li></ul>
+      <div class="howto"><b>どう試す：</b>検証用の組織で <code>source = "anthropics/anthropic"</code> を指定し、公式の quickstart 例（ネットワーク制限付き環境＋web 検索を切ったエージェント）を <code>terraform plan</code> まで流して、既存のワークスペース設定を取り込めるか確かめる。</div>
+      <div class="source">出典：<a href="https://docs.anthropic.com/en/release-notes/overview" target="_blank" rel="noopener">Claude Platform リリースノート（2026-12-03）</a><a href="https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform" target="_blank" rel="noopener">Claude Platform Docs「Terraform provider」</a></div>
+      <div class="note">ベータのため、リソース種別と引数は変更される可能性がある。</div>
+      <div class="comment"><b>コメント：</b>エージェントの設定が「プロンプト」から「レビュー対象のインフラ」へ扱いが変わってきた。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>KDDI、Ponta パスの商用開発で AI-DLC を実践——3名と AI で API 17本を5営業日、工数は従来見積もり比で約8割減。人の判断は「API 契約」「AI が止まった時」「最後のマージ」に集約</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">AWS ジャパンと KDDI が12月3日に公開した。Bedrock 経由の Claude Code と aidlc-workflows（v2）を使い、仕様確定後の API 17本を開発。コミット535、Issue 196件、コード約2.7万行、単体テスト1,123件。工数はファンクションポイント法の見積もり比で約8割減（デプロイ以降は含まない）。標準の流れでは承認回数と成果物（8,733ファイル）が多すぎたため、core は変えずに API 用スコープを追加し、コードの前に OpenAPI 契約を人が確認する形にした。15分ごとに Issue を1件取り PR まで AI が進め、別の AI がレビューする。仕様の欠落、データ削除、本番影響、認証が絡むと AI は止まり、Issue に未決事項を残す。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>国内大手の商用案件で、前提条件つきの工数削減率と体制が公開された。顧客への提案で「どこまでを AI に任せ、どこで人が止めるか」の具体例として使える。</li><li><b>PM</b>人の承認を全工程に置くと速度が人の待ち時間で決まる。承認点を3つに絞り、止まる条件を明文化する設計は計画にそのまま流用できる。</li><li><b>DEV</b>レビューを「コードを読む」から「契約やモックで確かめる」に前倒しすると、読むコード量と認知負荷が下がる。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/kddi-ponta-pass-ai-dlc/" target="_blank" rel="noopener">AWS ブログ「KDDI が Ponta パスの商用開発で AI-DLC を実践、API 17 本を 5 営業日で開発」（2026-12-03）</a></div>
+      <div class="note">8割減は仕様・基本設計確定後からローカル動作確認までの比較で、ベンダー共著の記事である点に注意。</div>
+      <div class="comment"><b>コメント：</b>数字より、承認点と停止条件の決め方が公開されたことの方が価値が高い。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>「テストに通る」と「マージできる」は別物——コーディングエージェントの解決900件中マージ水準は172件、レビュー役のサブエージェント追加で23％→49％。実運用の調査でも人が直した欠陥の多くは関数単位の誤りではなかった</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月2日に arXiv で公開された2本。MergeReady-Bench は20の OSS から50課題を作り、Claude Code と Codex の計6構成を3回ずつ走らせた。900回中400回は解決したが、静的検査と LLM レビューに通る「マージ水準」は172回。費用は構成間で13倍違ったのにマージ水準率は11〜26％にとどまり、リポジトリによる差（3〜40％）の方が大きかった。不具合修正の手順ファイルと読み取り専用のレビュー用サブエージェントを足すと、Vue の7課題で23％から49％に上がった。もう1本は稼働中のシステムで、エージェントのコミット57件から人が後で直した欠陥95件を追った。多くは既存の分類に当てはまらず、「正の情報源の不一致」と「変更の波及漏れ」が目立ち、自動テストで見つかったのは少数だった。</p>
+      <ul class="sowhat"><li><b>DEV</b>モデルを替えるより、手順ファイルとレビュー役のサブエージェントを足す方が安く効く。人のレビューは「同じ値を持つ別の場所も直したか」に重点を置く。</li><li><b>PM</b>エージェントの評価を「テスト合格率」で行うと品質を過大評価する。高いモデルが良い PR を書くとは限らないので、費用対効果はリポジトリ単位で測る。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.02506" target="_blank" rel="noopener">arXiv「MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing」（2026-12-02 公開、投稿 11-30）</a><a href="https://arxiv.org/abs/2612.04234" target="_blank" rel="noopener">arXiv「Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System」（2026-12-02）</a></div>
+      <div class="note">後者は3ページのポスター論文で、分類ごとの件数は抄録に記載がない。</div>
+      <div class="comment"><b>コメント：</b>昨日の「CI が緑でもバグは残る」と合わせ、合格の指標を1つに頼らない検証が標準になりつつある。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>OpenAI と Salesforce が提携を拡大。ChatGPT の Salesforce プラグイン（ベータ）で商談準備や見積もり作成を行い、書き込みは管理者が有効化、Salesforce 側の権限と承認フローが適用され、記録の更新は利用者が画面で承認する。<a href="https://openai.com/index/expanding-our-salesforce-partnership" target="_blank" rel="noopener">OpenAI（12-02）</a></li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：AI 起点の耐量子暗号移行（ONCD/NSA/CISA 声明）、Gemini 会話途中のシステム指示（system_input）、Anthropic Terraform プロバイダー、KDDI AI-DLC（Ponta パス）、MergeReady-Bench、エージェント構築システムの欠陥調査（arXiv 2612.04234）、ChatGPT Salesforce プラグイン。</li>
+      <li>再言及：Gemini 4 Carbon／Neon（Argon の転送先）、Claude Managed Agents for Amazon Bedrock（Terraform 対象）、AI 生成 PR の人間レビュー枠組み（本日2本）、AI-DLC v2（KDDI が v2 で実践）。</li>
+      <li>退出：30日間言及のなかった3件（blockWritesOutsideWorkingDirectories、ChatGPT Chat/Work 統合、設計レビュー先行の PR 運用）を retired に変更。</li>
+      <li>継続：GitHub Trending は Claude-BugHunter（1日1,418スター）、obra/superpowers、firecrawl、diagram-design が引き続き上位。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
