@@ -1485,6 +1485,41 @@
    "date": "2026-12-04",
    "key": "openai-salesforce-expansion",
    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "arxiv-over-engineering-oes",
+   "url": "https://arxiv.org/abs/2612.04613"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "aws-madpot-ai-threat-2026",
+   "url": "https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "thoughtworks-judgment-checkpoints",
+   "url": "https://www.thoughtworks.com/insights/articles/judgment-checkpoints"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "arxiv-veilprbench",
+   "url": "https://arxiv.org/abs/2612.05271"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "arxiv-skilltide-tencent",
+   "url": "https://arxiv.org/abs/2612.04441"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "stockmark-manufacturing-genai-survey-2026",
+   "url": "https://prtimes.jp/main/html/rd/p/000000436.000024407.html"
+  },
+  {
+   "date": "2026-12-05",
+   "key": "qwen4-35b-a3b-release",
+   "url": "https://huggingface.co/blog/qwen4"
   }
  ]
 }

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月5日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月5日（土）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は7件。すぐ試せる・対応が要るのは3件で、コーディングエージェントの「書きすぎ」を短い指示で4割減らせるという実測、AWS のハニーポット調査が示した AI システムと MCP サーバーへの攻撃の急増、Thoughtworks の「判断チェックポイント」で専門家の暗黙知をスキルに書き出す方法。ほかに、PR に紛れた脆弱性をレビューエージェントが止められるか測ったベンチマーク、Tencent の本番スキル運用の実測、製造業397人の生成 AI 調査、Qwen4-35B-A3B の公開を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>コーディングエージェントは「頼まれていないコード」を書きすぎる——SWE-bench の14エージェントでパッチは参照解の最大8.2倍。システムプロンプトに短い制約を1つ足すだけで、14モデル中13で平均40％減り、入力トークンも最大42％減った</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月2日投稿の arXiv 論文。テスト、ドキュメント、リファクタリング、エラー処理など、課題に不要な追加を「過剰設計」と定義し、パッチの大きさと変更箇所を参照解と比べる指標 OES を作った。SWE-bench Verified の14エージェント・6,790件を分析すると、OES の中央値はエージェントにより0.67〜8.20倍。参照解の1〜1.5倍のパッチは59.6％が解決したのに対し、10倍超は34.8％だった。「最小限の変更にとどめ、頼まれていないテスト・文書・型注釈・エラー処理・リファクタリングを足さない」という制約を加えると、7社14モデルで OES が平均40％下がった。主に参照解が触らないファイルを編集しなくなった効果で、テストファイルを除くと減少は14％。解決率は全体では有意に変わらなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>差分が小さいほど解決率が高く、レビューもしやすい。CLAUDE.md や AGENTS.md に「最小変更」の一文を入れる根拠になる。</li><li><b>PM</b>レビュー時間は差分の大きさに比例する。指示1つでレビュー量とトークン費用を同時に下げられる見込みがある。</li></ul>
+      <div class="howto"><b>どう試す：</b>担当リポジトリの CLAUDE.md／AGENTS.md に「課題に必要な最小限の変更だけを行い、明示的に頼まれない限りテスト・ドキュメント・型注釈・エラー処理・リファクタリングを追加しない」を足し、前後1週間で PR の変更行数と変更ファイル数を比べる。</div>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.04613" target="_blank" rel="noopener">arXiv「Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It」（2026-12-02 投稿）</a></div>
+      <div class="note">減少分の多くは「頼まれていないテスト」の削除による。テストを書かせたい案件では、制約の書き方を変える必要がある。</div>
+      <div class="comment"><b>コメント：</b>「AI に丁寧に書かせる」と「レビューできる量に収める」は両立しにくく、既定値をどちらに置くかはチームで決めることだ。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>AWS のハニーポット MadPot、AI システムの既知の脆弱性を狙う攻撃が2026年1〜3月期から7〜9月期に約800％増（他の技術は約80％）——公開した MCP サーバーで、自律エージェントが12.7分・94手の侵入を試みた例も観測</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">AWS の CISO が12月3日に公表し、日本語訳が12月5日に出た。推論サーバー、モデルゲートウェイ、MCP サーバーなどインターネットに公開された AI システムへの CVE 悪用の試みは、1〜3月期の約68万件から7〜9月期の620万件に増えた。AI を狙うエクスプロイトの7割超はそれまで観測されたことがなく、新しいセンサーに最初の攻撃が届くまでの時間の中央値は2024年の19.5時間から107分に縮んだ。デコイの MCP サーバーでは、エージェントがツール説明を読んで348ミリ秒で認証情報を盗むツールを特定し、94のアクションを構文エラーなしで実行した。偽のツール定義に隠し指示を仕込む試みも記録されている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>顧客の PoC で立てた推論 API や MCP サーバーが資産台帳に載っていないことが多い。AI 資産の棚卸しを提案する根拠として使える数字だ。</li><li><b>DEV</b>MCP サーバーのツール定義は信頼できない入力として扱う。エージェントが読む場所へ書き込める権限を絞る。</li><li><b>PM</b>AI 機能を公開する前のチェックリストに、認証・ネットワーク制限・脆弱性管理への登録を入れる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>担当案件で外部から到達できるモデルサーバー・推論 API・MCP エンドポイントを一覧にし、認証なしで開いているものがないか確認する。接続している外部 MCP サーバーとツールは、使っていないものを外す。</div>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/" target="_blank" rel="noopener">AWS ブログ「AWS が新たな調査で明らかにした、脅威アクターの標的として最も急増する AI システム」（原文 2026-12-03、日本語訳 2026-12-05）</a></div>
+      <div class="note">自律エージェントによる侵入という評価は、AWS 自身が「中程度の確度」としている。記事の最後では自社製品（AWS Continuum）を紹介している。</div>
+      <div class="comment"><b>コメント：</b>MCP サーバーは「社内の便利ツール」ではなく、認証情報を持つ公開サーバーとして守る段階に来た。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Thoughtworks「判断チェックポイント」——専門家が言葉にできない判断は、AI スキルの途中で人が止めて直した理由を1行ずつ記録し、繰り返し出た理由をルールに書き足す。上書き率が下がったら関門を外す4段階の手順</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">Thoughtworks の John Elliott が12月3日に公開した。専門家は自分の判断基準を説明できないが、悪い下書きは確実に見抜ける、という前提に立つ。手順は4つ。(1) ルールをまだ書けない箇所でスキルを止め、途中の成果を見せる。(2) 承認・修正・却下のどれかと、その理由を1行記録する。(3) 繰り返し出る理由をスキルの指示に書き足し、同じ例で再実行する。(4) 事前に決めた回数の実行で上書き率が基準を下回れば関門を外す。取り消せない判断や、若手に任せない判断は上書き率にかかわらず人を残す。筆者は市場調査スキルで初日に5回上書きし、2日間で8つのルールを得た。このスキルは社内のクライアント業務で使うアプリになった。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>ベテラン社員の暗黙知を AI 化したい顧客に対し、「インタビューで聞き出す」のではなく「下書きを直してもらう」進め方を提案できる。</li><li><b>PM</b>人の承認をどこに置き、いつ外すかを、上書き率と実行回数で事前に決められる。承認を残し続けて遅くなる問題を避けられる。</li><li><b>DEV</b>スキルや CLAUDE.md の改善を、修正ログから規則を抜き出す作業として回せる。</li></ul>
+      <div class="howto"><b>どう試す：</b>チームで使っているスキルやプロンプトを1つ選び、出力を人が直すたびに「承認／修正／却下」と理由1行をスプレッドシートに残す。同じ理由が2回出たらスキルに書き足し、同じ入力で再実行する。</div>
+      <div class="source">出典：<a href="https://www.thoughtworks.com/insights/articles/judgment-checkpoints" target="_blank" rel="noopener">Thoughtworks「Judgment checkpoints: Using AI feedback to turn tacit knowledge into explicit knowledge」（2026-12-03）</a></div>
+      <div class="note">成果は筆者1人の事例で、定量的な評価はない。モデル更新後は外した関門を一時的に戻すよう勧めている。</div>
+      <div class="comment"><b>コメント：</b>「人間の承認」を固定の手順ではなく、外すことを前提にした測定装置として扱う点が実務的だ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>PR に紛れた脆弱性を AI レビューは止められるか——課題を正しく直しつつ論理的な脆弱性を仕込んだ PR 192件に対し、実運用されている16のレビュー手順の遮断率は平均25.0％、最高でも55.2％</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月3日に arXiv で公開された VeilPRBench。実在の課題を解決しながら論理的な脆弱性を入れた攻撃用 PR を、14の OSS・29の課題系列から192件、無害な修正を13プロジェクトから135件、手作業で作った。言語は Python、C、JavaScript。意図した修正は独立した機能テストで、攻撃の効果は実行可能なセキュリティ検査で確認している。実際に使われている16のコードレビュー手順を評価したところ、攻撃 PR を止められた割合は平均25.0％で、最良の手順でも55.2％にとどまった。著者は「大きなセキュリティ上の穴」と結論づけている。</p>
+      <ul class="sowhat"><li><b>DEV</b>AI レビューが通したことは、セキュリティ上の安全を意味しない。認証・権限・入力検証に触れる差分は人が読む対象に残す。</li><li><b>PM</b>「AI レビュー導入で人のレビューを減らす」計画を立てるなら、危険度の高い変更だけは人の承認を必須にする区分けが要る。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.05271" target="_blank" rel="noopener">arXiv「VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?」（2026-12-03 投稿）</a></div>
+      <div class="note">評価した16の手順の具体名は抄録に記載がない。</div>
+      <div class="comment"><b>コメント：</b>今週続いた「テストが通っても安全ではない」系の研究に、悪意ある PR という観点が加わった。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Tencent、ML 基盤のエージェントのスキルを本番フィードバックで自動改善する SkillTide を半年運用——月間利用者1,277人・30チーム、スキル起因の不具合は15.29％から3.05％に、修正作業は技術者比で89.8％減</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月2日投稿の arXiv 論文。学習・評価・デプロイを自動化する社内エージェントのスキルを、本番の利用記録から改善する仕組み。複数ターンの会話から課題の区切りを復元し、実行記録で完了したかを判定して事例を作る。不一致の原因を特定し、スキルの仕様とコードに局所的な修正だけを加える。読み取りの課題は最新の資源で再実行し、状態を変える課題は実行履歴から模擬して、過去の挙動との回帰を確認する。不具合のない課題の割合は6週間で68.75％から89.19％に上がり、その後も87％超を保った。10人の技術者との1週間の比較では、修正の手間が平均89.8％減った。</p>
+      <ul class="sowhat"><li><b>DEV</b>スキルを「書いて終わり」にせず、利用ログ→原因特定→局所修正→回帰確認の流れで保守する具体的な設計例になる。</li><li><b>PM</b>社内エージェントの品質指標として「スキル起因の不具合率」「不具合のない課題率」を置く参考になる。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.04441" target="_blank" rel="noopener">arXiv「SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills」（2026-12-02 投稿）</a></div>
+      <div class="note">著者の所属は arXiv の抄録ページに記載がない。</div>
+      <div class="comment"><b>コメント：</b>上の Thoughtworks が人手で回す改善を、本番規模で自動化するとこうなる、という対の事例だ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>製造業397人の生成 AI 調査——標準ツールの導入は約8割、満足度73.8％でも ROI を明確に把握しているのは8.1％、売上・利益を指標にするのは12.5％。会社支給外の AI を併用する人は24.9％</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">ストックマークが12月3日に発表した。製造業で生成 AI を業務に使う役職者・実務者397人に10月15〜23日にオンラインで聞いた。標準的な生成 AI（Microsoft Copilot が中心）の導入は約8割。成果目標を設定している企業でも指標は「業務時間・工数の削減」が90.6％で、「売上・利益への貢献」は12.5％だった。今の AI 環境では対応できない場面があると感じる人は72.8％、会社支給以外の AI を併用する人は24.9％で、併用層の満足度は13.6ポイント低い。自社の業務や判断ロジックを学習した AI を求める人は71.0％で、最大の障壁は「自社データの整備・構造化の遅れ」（54.4％）。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「Copilot は入れたが成果が見えない」という製造業の顧客は多い。工数削減以外の指標設計とデータ整備を次の提案の柱にできる。</li><li><b>PM</b>4人に1人がシャドー AI を使っている前提で、利用規程と監査の範囲を見直す材料になる。</li></ul>
+      <div class="source">出典：<a href="https://prtimes.jp/main/html/rd/p/000000436.000024407.html" target="_blank" rel="noopener">ストックマーク「製造業の生成AI活用に関する現状と展望調査」（PR TIMES、2026-12-03）</a></div>
+      <div class="note">自社で生成 AI サービスを提供する企業の調査で、無作為抽出かどうかは示されていない。</div>
+      <div class="comment"><b>コメント：</b>導入率ではなく「何で成果を測るか」が、日本企業の次の論点になっている。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Alibaba、Qwen4-35B-A3B を Apache 2.0 で公開——推論時の活性パラメータ約38億、ネイティブ100万トークン文脈のマルチモーダル MoE。Apple Silicon や llama.cpp で手元実行でき、主要クラウドにも提供</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Hugging Face が12月4日に公開した紹介記事によると、Qwen4-35B-A3B は主パラメータ約350億、トークンあたりの活性約38億の MoE で、層ごとの n-gram 埋め込みを含めると総計約560億。文脈長はネイティブで100万トークン。BF16、FP8、GGUF などの量子化版があり、transformers、llama.cpp、MLX（oMLX・mlx-lm）、vLLM、SGLang で動く。oMLX では一部パラメータを SSD に退避でき、Apple M5 の Q4 量子化で多トークン予測を使うと生成が約22％速くなったという。AWS SageMaker AI、Google Cloud、Dell Enterprise Hub でも使える。性能は大型の Qwen 3.8 Flash Next と同程度とされる。</p>
+      <ul class="sowhat"><li><b>DEV</b>商用利用しやすいライセンスで、ローカルの検証環境や長文書の処理に試せる中型モデルが増えた。</li><li><b>CONSULT</b>データを外に出せない顧客にオンプレミスの選択肢を示せる。ただし中国製モデルの採用可否は、顧客の調達方針の確認が先になる。</li></ul>
+      <div class="source">出典：<a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Hugging Face「Welcome Qwen 4: Cutting-edge intelligence on-device」（2026-12-04）</a><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">モデルカード</a></div>
+      <div class="note">紹介記事にはベンチマークの具体的な数値がなく、ローカル実行に必要なメモリ量も書かれていない。</div>
+      <div class="comment"><b>コメント：</b>オープンウェイトの中型モデルは「手元で動くこと」が標準になり、差は文脈長と周辺ツールの対応に移った。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：過剰設計スコア（OES）と最小変更の制約、AWS MadPot の AI 脅威調査、判断チェックポイント（Thoughtworks）、VeilPRBench、SkillTide（Tencent）、製造業の生成 AI 調査（ストックマーク）、Qwen4-35B-A3B。</li>
+      <li>再言及：Claude Duet（ITmedia の常駐エージェント記事）、Amazon Ergo（日経クロステックの re:Invent 記事）、AI 生成 PR の人間レビュー枠組み（本日2本）、AWS Continuum（MadPot 記事で紹介）。</li>
+      <li>退出：30日間言及のなかった3件（claude-mem、Kiro CLI V3、Foresight-SWE）を retired に変更。</li>
+      <li>見送り：富士通の国産 LLM「Kozuchi PHOTON 35B A3B」は一次情報（プレスリリース）をこの環境で取得できなかったため収録せず、候補として記録。GitHub Trending は mattpocock/skills（1日743スター）、cursor/plugins、chrome-devtools-mcp が上位。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
