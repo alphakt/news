@@ -1520,6 +1520,46 @@
    "date": "2026-12-05",
    "key": "qwen4-35b-a3b-release",
    "url": "https://huggingface.co/blog/qwen4"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "openai-anthropic-crypto-weakness-statement",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "openai-anthropic-crypto-weakness-statement-openai",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "genda-instruction-file-as-index",
+   "url": "https://zenn.dev/genda_jp/articles/8b0774f25f12a6"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "model-deprecation-calendar-platform-gap",
+   "url": "https://zenn.dev/decisionary/articles/62f0713f9aa404"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "openai-sierra-codex-rbac",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "claude-code-cache-ttl-usage-gap",
+   "url": "https://zenn.dev/xblacktea/articles/fb7ef219fcbe38"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "fowler-fragments-2026-12-05-harness",
+   "url": "https://martinfowler.com/fragments/2026-12-05.html"
+  },
+  {
+   "date": "2026-12-06",
+   "key": "openai-california-chatgpt-enterprise",
+   "url": "https://openai.com/index/expanding-ai-access-california-government"
   }
  ]
 }

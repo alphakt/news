@@ -75,8 +75,8 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-03",
-   "mentions": 17,
+   "last_seen": "2026-12-06",
+   "mentions": 18,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -94,7 +94,8 @@
     "https://arxiv.org/abs/2611.27112",
     "https://arxiv.org/abs/2611.29916",
     "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-    "https://arxiv.org/abs/2612.00485"
+    "https://arxiv.org/abs/2612.00485",
+    "https://zenn.dev/genda_jp/articles/8b0774f25f12a6"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -1449,7 +1450,7 @@
   {
    "name": "spec-gate",
    "kind": "dev-practice",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-05",
    "last_seen": "2026-11-05",
    "mentions": 1,
@@ -1463,19 +1464,20 @@
    "kind": "concept",
    "status": "candidate",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-01",
-   "mentions": 3,
+   "last_seen": "2026-12-06",
+   "mentions": 4,
    "sources": [
     "https://www.thoughtworks.com/insights/blog/generative-ai/harness-is-a-product",
     "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
-    "https://zenn.dev/aoken/articles/d4b13cef6f458c"
+    "https://zenn.dev/aoken/articles/d4b13cef6f458c",
+    "https://martinfowler.com/fragments/2026-12-05.html"
    ],
    "note": "ハーネスを責任者・評価セット・バージョン管理を持つプロダクトとして扱う"
   },
   {
    "name": "Copilot Code Review Max",
    "kind": "dev-tool",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-05",
    "last_seen": "2026-11-05",
    "mentions": 1,
@@ -1487,7 +1489,7 @@
   {
    "name": "Docker Sandboxes",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-05",
    "last_seen": "2026-11-05",
    "mentions": 1,
@@ -1499,7 +1501,7 @@
   {
    "name": "FlashProve",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-05",
    "last_seen": "2026-11-05",
    "mentions": 1,
@@ -2497,8 +2499,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04",
-   "mentions": 12,
+   "last_seen": "2026-12-06",
+   "mentions": 13,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3594,13 +3596,15 @@
    "kind": "policy",
    "status": "watching",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "mentions": 1,
+   "last_seen": "2026-12-06",
+   "mentions": 2,
    "sources": [
     "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
     "https://openai.com/index/joint-statement-post-quantum-cryptography/",
     "https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/",
-    "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic"
+    "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography"
    ]
   },
   {
@@ -3758,12 +3762,98 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "mentions": 1,
+   "last_seen": "2026-12-06",
+   "mentions": 3,
    "sources": [
-    "https://github.com/mattpocock/skills"
+    "https://github.com/mattpocock/skills",
+    "https://github.com/trending",
+    "https://martinfowler.com/fragments/2026-12-05.html"
    ],
    "note": "GitHub Trending 上位のエンジニア向けスキル集"
+  },
+  {
+   "name": "指示ファイルの目次化（GENDA）",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/genda_jp/articles/8b0774f25f12a6"
+   ],
+   "note": "CLAUDE.md/AGENTS.md に中身を書かず所在と読むタイミングだけを書く。入口394行→約10万行へ案内。"
+  },
+  {
+   "name": "モデル廃止日のクラウド間のずれ（aimodelcalendar）",
+   "kind": "pricing-availability",
+   "status": "candidate",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/decisionary/articles/62f0713f9aa404"
+   ],
+   "note": "同一モデルでも API/Azure/Bedrock/Vertex で廃止日が最大約4か月違う。8基盤の終了日を追跡するカレンダー。"
+  },
+  {
+   "name": "Sierra Pinecone（Codex app server 上の社内AI基盤）",
+   "kind": "enterprise-case",
+   "status": "candidate",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+   ],
+   "note": "既存ハーネスを流用し1週間でクラウドエージェント。RBAC刷新100+PR/5万行を2日。"
+  },
+  {
+   "name": "プロンプトキャッシュ保持時間と使用量（Claude Code）",
+   "kind": "cost",
+   "status": "candidate",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/xblacktea/articles/fb7ef219fcbe38"
+   ],
+   "note": "定額本体1時間・サブエージェント5分。1時間超の空白後の返事の98%が全体再書き込み。"
+  },
+  {
+   "name": "問題特化のハーネス（Chris Ford）",
+   "kind": "agent-practice",
+   "status": "candidate",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "mentions": 1,
+   "sources": [
+    "https://martinfowler.com/fragments/2026-12-05.html"
+   ],
+   "note": "汎用ソフトウェア工場より、品質をモデル化しエージェントが読めるフィードバックにした問題別ハーネスが成果を生む。"
+  },
+  {
+   "name": "VoltAgent/awesome-design-md",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "ブランドのデザインシステムを DESIGN.md 化した集合。Trending 1日1,682スター。"
+  },
+  {
+   "name": "openai/mcpfs",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/openai/mcpfs"
+   ],
+   "note": "MCP サーバーを読み取り専用FSとして FUSE/virtio-fs でマウントするデモ（Apache 2.0）。公開日未確認。"
   }
  ]
 }

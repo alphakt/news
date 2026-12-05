@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月6日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月6日（日）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は6件。すぐ試せる・対応が要るのは3件で、OpenAI と Anthropic が未公開モデルの試験中に見つけた暗号の弱点と耐量子暗号への移行前倒し、膨らむ CLAUDE.md／AGENTS.md を「目次」に変えて保つ GENDA の運用、同じモデルでもクラウドごとに廃止日が最大約4か月ずれる問題。ほかに、Sierra が Codex で権限管理の刷新を2日で終えた事例、Claude Code の使用量が1時間の空白で跳ねる理由の実測、Martin Fowler が紹介した「問題特化のハーネス」を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>OpenAI と Anthropic が共同声明——未公開モデルの試験中に、インターネットを守る暗号の一部に数学的な弱点を発見。両社は自社の耐量子暗号（PQC）移行を「数年先」から2027年上半期に前倒しする</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月5日に両社が同文で公表した。両社の研究者がそれぞれ未公開モデルを試験する中で、広く使われる暗号の一部に、数学そのものに由来する弱点を見つけた。NIST の耐量子暗号標準には影響せず、直ちに一般への脅威ではないとしている。両社は発見をすぐ米国政府に報告し、12月2日の政府発表はこの発見に言及したものだという。そのうえで、政府の呼びかけに沿って PQC への移行を急ぐこと、NSA が示す手順に従うことを勧めた。両社自身は移行を2027年上半期に完了させ、重要なシステムはそれより早く終える。最も能力の高いモデルには、暗号への新たな攻撃を手伝わない安全策を加える。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「AI が暗号を破れるのか」は顧客の経営層から必ず聞かれる。耐量子暗号への移行計画が、セキュリティ提案の具体的な入口になる。</li><li><b>DEV</b>自社システムで使う鍵交換・署名方式とライブラリを洗い出しておくと、移行の手間を見積もれる。</li><li><b>PM</b>2027年中の移行を求められる前提で、来年度の保守計画と予算に暗号の棚卸しを入れておく。</li></ul>
+      <div class="howto"><b>どう対応する：</b>担当システムの TLS 設定・証明書・署名に使う方式を一覧にし、PQC 対応のハイブリッド鍵交換を使えるか（ライブラリ・ロードバランサー・CDN の対応状況）を確認する。</div>
+      <div class="source">出典：<a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic「Joint statement from Anthropic and OpenAI on recent advances in cryptography」（2026-12-05）</a><a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">OpenAI 側の同声明</a></div>
+      <div class="note">12月4日号で扱った米政府の共同声明（耐量子暗号移行の加速）の背景にあたる発表。弱点の具体的な内容は公開されていない。</div>
+      <div class="comment"><b>コメント：</b>AI の能力向上が、セキュリティの「いつかやる」を「来年までにやる」に変えた最初の分かりやすい例だ。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>GENDA、膨らむ CLAUDE.md／AGENTS.md を「目次」にする設計を公開——入口394行から約10万行の知識・手順・スキルへ案内し、毎回読む量を全体の0.5％未満に抑える</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">GENDA のエンジニアが12月6日に公開した。指示ファイルには中身を書かず、「何がどこにあり、いつ読むか」を1行ずつ書く目次として使う。案内先はナレッジ約230ファイル・約8万行、業務フォルダ約1万1千行、専門指示書約2,300行、スキル約1,600行。ルールは1か所にだけ書き、Claude Code と他ツールの間は CLAUDE.md に <code>@AGENTS.md</code> と書いて一本化する。各ファイルの末尾に更新のきっかけと手順を持たせ、行数のような変わりやすい情報は目次に書かない。失敗例として、入口から判別ルールなど174行が消えたのに気づかず、Git の履歴から戻したことも記している。</p>
+      <ul class="sowhat"><li><b>DEV</b>「AI が間違えるたびに1行足す」で長くなった指示ファイルを、読み込み量を増やさずに整理する具体的な手順になる。</li><li><b>PM</b>ファイル追加と目次更新を同じ変更で行うなど、指示ファイルの保守をチームの作業規則に落とせる。</li></ul>
+      <div class="howto"><b>どう試す：</b>自分のリポジトリの CLAUDE.md／AGENTS.md の行数を数え、毎回必要な決まり以外を別ファイルに移して「場所・内容・読むタイミング」の1行に置き換える。あわせて、目次の各リンク先が実在するかを確かめる簡単なチェックを CI に入れる。</div>
+      <div class="source">出典：<a href="https://zenn.dev/genda_jp/articles/8b0774f25f12a6" target="_blank" rel="noopener">GENDA「AIへの指示ファイルを目次にする設計：膨らむCLAUDE.mdやAGENTS.mdを短く保つための運用」（Zenn、2026-12-06）</a></div>
+      <div class="note">効果は運用上の観察で、正答率などの定量比較は示されていない。</div>
+      <div class="comment"><b>コメント：</b>指示ファイルの問題は「何を書くか」から「どう保守するか」に移っており、目次化はその素直な答えの一つだ。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>同じ AI モデルでも廃止日はクラウドごとに違う——claude-opus-4-5 は Anthropic API／Vertex AI で2027年1月22日、Azure で2月22日、Bedrock で5月23日。8基盤の公式終了日を追うカレンダーが公開</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">12月5日に作者が Zenn で公開した。OpenAI、Anthropic、Gemini API、AWS Bedrock、Azure、Vertex AI、Mistral、DeepSeek の8基盤について、公式の廃止日、後継モデル、トークン単価をまとめ、各項目に一次ソースの URL と確認日時を付けている。例えば gpt-4o-mini-2024-07-18 は OpenAI API が2027年1月14日、Azure Foundry が4月14日で90日ずれる。ICS 購読、終了前のメール通知、MCP サーバーも用意し、「earliest（最短保証日）」を確定日と取り違えないよう促している。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>顧客が使うクラウド経由の終了日で移行計画を立てる必要がある。直接 API の日付だけで案内すると数か月ずれる。</li><li><b>PM</b>2027年1〜5月に旧モデルの終了が集中する。移行と回帰テストの工数を、今のうちに来期計画に載せられる。</li><li><b>DEV</b>コード内のモデル ID を棚卸しし、基盤ごとの終了日と突き合わせる作業が要る。</li></ul>
+      <div class="howto"><b>どう対応する：</b>担当案件で使っているモデル ID と利用基盤（直接 API／Bedrock／Azure／Vertex）の組を一覧にし、各基盤の公式の廃止ページで終了日を確認して、終了60日前を移行の期限として計画に入れる。</div>
+      <div class="source">出典：<a href="https://zenn.dev/decisionary/articles/62f0713f9aa404" target="_blank" rel="noopener">「同じAIモデルでも廃止日が90日ズレる：8プラットフォームの公式終了日を追跡するカレンダー」（Zenn、2026-12-05）</a></div>
+      <div class="note">カレンダーは個人が運営する第三者のサービス。計画に使う日付は、必ず各基盤の公式ページで確認すること。</div>
+      <div class="comment"><b>コメント：</b>マルチクラウドでモデルを使う時代には、「モデルの寿命」も基盤ごとに管理する資産台帳の項目になる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Sierra、Codex で80種類の権限を扱うアクセス制御の刷新を2日で完了——見積もり3か月の作業を、人が計画を承認し、サブエージェントが100件超の PR を並行で作り、ブラウザで検証した</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">OpenAI が12月4日に公開した顧客事例。顧客対応エージェントを作る Sierra は、社内 AI 基盤「Pinecone」を自前のハーネスを作らずに Codex の app server 上に構築し、1週間でクラウドエージェントを動かした。公開3か月で社員の9割超が使う。権限管理の刷新では、担当エンジニアが Codex に構成図と数百の作業手順を作らせ、計画を承認したうえでサブエージェントに PR を並行で作らせた。100件超の PR、約5万行を、各 PR ごとにブラウザ操作で検証し、確認したシナリオの一覧（テスト行列）を報告させた。Codex なしなら少なくとも四半期かかった見積もりという。</p>
+      <ul class="sowhat"><li><b>PM</b>「計画を人が承認→並行実装→エージェントによる検証と一覧報告」という分担は、見積もりとレビュー体制の組み方の参考になる。</li><li><b>DEV</b>ハーネスを自作せず既存の基盤を使い、差別化部分（データ分離・評価）に集中する判断の実例。</li><li><b>CONSULT</b>社内 AI 基盤の提案で「作るか、既存ハーネスに載せるか」を説明する材料になる。</li></ul>
+      <div class="source">出典：<a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener">OpenAI「Sierra completes 3 months of work in 2 days with Codex」（2026-12-04）</a></div>
+      <div class="note">ベンダー自身の顧客事例で、5万行のうち人がどこまで読んだかは書かれていない。</div>
+      <div class="comment"><b>コメント：</b>5万行を2日で「検証済み」とする根拠がエージェント自身のテスト行列である点は、レビューの責任をどこに置くかという問いを残す。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Claude Code の使用量は「1時間あけた次の返事」で跳ねる——8.2万回の返事を数えると、1時間超の空白の98％で会話全体のキャッシュを書き直しており、毎朝の再開だけで使用量の約12％</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月5日公開の個人の実測記事。手元に残る Claude Code の記録（会話435件、返事約8.2万回）を、時刻とトークン数だけで集計した。公式ドキュメントでは、定額プランの本体の会話のキャッシュ保持は1時間、サブエージェントや API キー利用は5分。1時間以上あいた返事984回のうち966回で会話全体を書き直していたのに対し、5分〜1時間のあきでは2,530回中25回だけだった。長い会話では文脈が約5倍に膨らむが、途中で新しい会話に替えても1日の使用量は2〜5％程度しか減らない推定。休止中の大きな会話に急ぎでない一言を送らず、まとめて送ることを勧めている。</p>
+      <ul class="sowhat"><li><b>DEV</b>「会話はこまめに替える」より「長く放置した会話に小分けで話しかけない」方が効く、という具体的な使い方の指針になる。</li><li><b>PM</b>チームの使用上限やトークン費用を見積もるときに、キャッシュの保持時間という見落としやすい要因を入れられる。</li></ul>
+      <div class="source">出典：<a href="https://zenn.dev/xblacktea/articles/fb7ef219fcbe38" target="_blank" rel="noopener">「Claude Code の使用量は、1時間あけた次の返事で増える」（Zenn、2026-12-05）</a></div>
+      <div class="note">1人の利用記録による分析で、提案した使い方の効果はまだ検証されていない（作者は1月に続報予定）。</div>
+      <div class="comment"><b>コメント：</b>エージェントの費用は「何を頼むか」だけでなく「いつ頼むか」でも変わる、という点は社内向け研修に入れてよい。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>Martin Fowler、自律的な開発の成果は汎用の「ソフトウェア工場」より「問題特化のハーネス」から生まれるという指摘を紹介——局所的には正しいが互いに矛盾するモデルが積み重なる「デコヒーレンス」への警告も</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">12月5日の Fragments で、Thoughtworks の Chris Ford の投稿を取り上げた。エージェント開発の拡大は汎用の仕組みばかり語られるが、実際に大きな自律開発を生んでいるのは問題ごとのハーネスで、重視する品質をモデル化してエージェントが読めるフィードバックに変えるべきだという。Fowler は、チームが汎用スキルのダウンロードより自前のハーネス作りを好むようになっていると述べ、中間としてハーネスのテンプレートを挙げた。また、AI による急速な複雑化が設計判断の劣化を覆い隠し、局所的に正しいが整合しない構造が積み重なる「デコヒーレンス」を論じる記事も紹介した。</p>
+      <ul class="sowhat"><li><b>PM</b>エージェント導入の投資先を「汎用ツールの配布」から「自プロジェクトの品質基準を機械が読める形にすること」へ移す根拠になる。</li><li><b>DEV</b>テストやリンターを「エージェントが読めるフィードバック」として設計し直す発想の整理に使える。</li></ul>
+      <div class="source">出典：<a href="https://martinfowler.com/fragments/2026-12-05.html" target="_blank" rel="noopener">Martin Fowler「Fragments: December 5」（2026-12-05）</a></div>
+      <div class="comment"><b>コメント：</b>スキルの共有が流行する一方で、効くのは自分の問題に合わせた検証の仕組みだという声が強まっている。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>OpenAI、カリフォルニア州の州・地方政府機関向けに ChatGPT Enterprise を提供。利用者ごとの月額料金なし、使用量は50％割引、最低席数・利用額の約束もなし——席課金から従量課金への動きの一例（<a href="https://openai.com/index/expanding-ai-access-california-government" target="_blank" rel="noopener">OpenAI、2026-12-04</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：OpenAI・Anthropic の暗号共同声明（既存の「AI 起点の耐量子暗号移行」に統合）、指示ファイルの目次化（GENDA）、モデル廃止日のクラウド間のずれ、Sierra Pinecone（Codex app server）、プロンプトキャッシュの保持時間と使用量、問題特化のハーネス（Chris Ford）、VoltAgent/awesome-design-md（GitHub Trending 1日1,682スター）。</li>
+      <li>再言及：mattpocock/skills（Trending 1日1,117スター、Fowler が動画を紹介）、cursor/plugins、SOUL.md / AGENTS.md / CLAUDE.md、Harness engineering。</li>
+      <li>見送り：AWS Ops Agent（DevOps Agent の後継）は原文の公開が12月2日で48時間を超えるため収録せず。openai/mcpfs（MCP サーバーを読み取り専用ファイルシステムとして見せるデモ）は公開日を確認できず候補として記録。</li>
+      <li>退出：30日間言及のなかった4件（spec-gate、Copilot Code Review Max、Docker Sandboxes、FlashProve）を retired に変更。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
