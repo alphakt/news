@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月7日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月7日（月）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">週末明けで大きな発表は少なく、本日は4件。すぐ試せる・対応が要るのは3件で、CLAUDE.md の <code>@</code> 参照が日本語パスだと最初から読まれない問題の検証、バイブコーディングの Anything がアプリ作成サービスを終了し12月11日に編集機能を止める件、受託案件で Claude Code に秘密情報を読ませない permissions／hooks の設定例と「今後確認しない」由来の認証情報漏えいの整理。ほかに、請求書の下書きを AI に任せるときの合格基準の決め方を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>CLAUDE.md の「<code>@共通/jp.md</code>」は最初から読まれていなかった——<code>@</code> の直後が日本語のパスは取り込まれず、「compact で忘れた」は誤解だったという検証</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月6日に Zenn で公開された検証（macOS、Claude Code 2.1.336）。CLAUDE.md から読み込む各ファイルに固有の目印を入れ、<code>/compact</code> の前後で見えている目印を確かめた。compact で消えた目印はなく、読まれなかったのは <code>@共通/jp.md</code> の1つだけで、最初から一度も読み込まれていなかった。<code>@</code> の直後が漢字・カタカナのパスは読まれず、<code>@./共通/b.md</code> のように <code>./</code> を付けるか、<code>@rules/日本語.md</code> のように途中に日本語がある場合は読まれた。読み込みは InstructionsLoaded フックで記録でき、compact 後に必要なルールは SessionStart（compact）フックで入れ直せる。ただしフック出力が1万字を超えると、コンテキストに入るのは先頭2,000字だけになる。</p>
+      <ul class="sowhat"><li><b>DEV</b>日本語フォルダ名を使う社内リポジトリでは、守られないルールの原因が「読まれていない」ことかもしれない。まず読み込み状況を確かめたい。</li><li><b>PM</b>「AI がルールを守らない」という報告は、モデルの問題と決めつける前に設定の不具合を疑う手順をチームに入れておく。</li></ul>
+      <div class="howto"><b>どう試す：</b>担当リポジトリの CLAUDE.md／AGENTS.md で <code>grep -n '@[^./a-zA-Z0-9~]' CLAUDE.md</code> を実行し、<code>@</code> の直後が日本語の参照を <code>@./</code> 付きに直す。Claude Code で <code>/memory</code> を開き、読み込まれたファイルの一覧と照らし合わせる。</div>
+      <div class="source">出典：<a href="https://zenn.dev/murzim/articles/66cdfb591618ef" target="_blank" rel="noopener">Zenn（FUJISAKI）「君のルールは。〜Claude Codeがcompactで忘れたと思ったルールは、最初から読まれていなかった〜」（2026-12-06）</a></div>
+      <div class="note">検証は小さなテストプロジェクト1つと単一バージョンによるもの。AGENTS.md を直接読む構成では InstructionsLoaded フックは動かないとしている。</div>
+      <div class="comment"><b>コメント：</b>日本語環境ならではの落とし穴で、日本のクライアントに Claude Code を展開するときの点検項目に加えておきたい。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>バイブコーディングの Anything がアプリ作成サービスを終了——12月11日に編集機能、2027年1月4日にホスティングを停止し、3月4日に未移行のデータを削除。移行先には Replit を推奨</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">Anything は利用者へのメールと終了案内で、AI アプリ作成サービスをやめて事業の方向を変えると伝えた。新規登録は既に締め切り、12月11日にエディターを止めて既存アプリの更新もできなくなる。2027年1月4日にホスティングを止め、公開中のアプリも停止する。3月4日には、移行・書き出しされていないコード、データベース、素材、秘密情報を完全に削除する。書き出しは1つの zip にまとめて受け取れ、Replit へは200MB までならそのまま取り込める。独自ドメインの移管は12月28日までに始める必要がある。決済に Stripe を使うアプリは、新しいアプリが動いてから接続を外すよう求めている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>ノーコード・AI アプリ作成サービスの導入提案では、終了時の書き出し形式と猶予期間を比較の観点に入れるべきだという実例になる。</li><li><b>PM</b>業務部門が AI アプリ作成サービスで作った「野良アプリ」が社内にないか、今週のうちに棚卸しする理由ができた。</li><li><b>DEV</b>書き出せるのはコードと DB 一式なので、移行先で動かす手間は残る。1件ずつ移すよう案内されている。</li></ul>
+      <div class="howto"><b>どう対応する：</b>社内や顧客に Anything（<code>.created.app</code> ドメイン）で作ったアプリがないか確認し、あれば12月11日までに anything.com/migrate から書き出しを済ませ、ドメインの付け替え先を決める。</div>
+      <div class="source">出典：<a href="https://www.anything.com/docs/closure" target="_blank" rel="noopener">Anything「Closure」（終了案内・移行手順）</a><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener">TechCrunch（2026-12-06）</a></div>
+      <div class="note">終了案内のページには掲載日の記載がない。告知メールが週末（12月5〜6日）に送られたことは TechCrunch（12月6日）の報道による。同社のエージェント基盤 Skydive も2027年1月4日に停止する（12月4日告知のため本号では詳述しない）。</div>
+      <div class="comment"><b>コメント：</b>AI で「誰でも作れる」ほど、作ったものの置き場所が消えるリスクを誰も見ていない、という構図がはっきりした。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>受託案件の Claude Code、CLAUDE.md の「読まないで」は止める仕組みではない——permissions の deny と PreToolUse フックで二重に守る設定例と、「今後確認しない」由来の認証情報漏えいの整理</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">12月6日の Zenn 記事は、受託の Web 案件で <code>.env</code> や <code>wp-config.php</code>、顧客から預かった認証情報を守る設定を示した。<code>.claude/settings.json</code> の deny に <code>Read(./.env)</code> や <code>Bash(ssh *)</code> などを、ask に <code>git push</code> を置き、さらに PreToolUse フックで秘密ファイル名を含むコマンドを終了コード2で止める。ただし <code>bash -c</code> 経由などですり抜けることがあり、最も確実なのは秘密情報を作業フォルダに置かないことだという。翌7日の @IT は、「Yes, and don't ask again」で許可したコマンドが認証情報ごと <code>.claude/settings.local.json</code> に残り、公開リポジトリ1,122件から1,379件の認証情報が見つかった調査（Apiiro）などを整理し、コミット前のシークレット検査を勧めた。</p>
+      <ul class="sowhat"><li><b>DEV</b>許可済みコマンドに API キーを直書きしていないか、<code>/permissions</code> と <code>settings.local.json</code> を今日見直す価値がある。</li><li><b>CONSULT</b>顧客の環境でエージェントを使う際の「触らせないもの」一覧と設定は、受託契約の情報管理条項に対応する説明材料になる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>担当リポジトリで <code>git ls-files .claude</code> を実行し、<code>settings.local.json</code> がコミットされていれば <code>git rm --cached</code> して <code>.gitignore</code> に追加、含まれていたキーは再発行する。pre-commit に gitleaks 等を入れる。</div>
+      <div class="source">出典：<a href="https://zenn.dev/columbus0370/articles/claude-code-permissions-hooks-client-projects" target="_blank" rel="noopener">Zenn「受託案件でClaude Codeに触らせたくないものを決める ― permissionsとhooksの設定例」（2026-12-06）</a><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html" target="_blank" rel="noopener">@IT「Claude Code『今後確認しない』の意外なワナ」（2026-12-07）</a></div>
+      <div class="note">@IT が引く Apiiro の調査は11月5日公開。Gitleaks・TruffleHog で検出できなかったファイルが約2割（215件）あったとしている。調査結果は第三者の検証を受けていない。</div>
+      <div class="comment"><b>コメント：</b>「便利な許可」がそのまま漏えい経路になる典型で、エージェント導入時のセキュリティ点検表の定番項目にすべきだ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>請求書の下書きを AI に任せるなら「元の行と並べて照合できる1枚」を合格基準に——勉強会で58人が挙げた繰り返し作業70件のうち、請求書・見積書・帳票が14人で最多</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">12月3日の Claude Code・Codex 勉強会で「繰り返している作業」を尋ねたところ、58人が70件を書き込み、請求書・見積書・帳票を挙げた人が14人いた。12月7日の Zenn 記事はこれを受け、AI に請求書の下書きを任せるときの合格基準を4点に整理した。入力は売上一覧の指定した1行に限って元の行に戻れるようにする、品名・数量・単価の3欄を元の行と横並びで返させる、宛先が空欄なら架空の宛先を補わず空欄のままにする、送付は人が確認してから行い AI の処理は下書きで終える。最初は1件で試し、間違いが参照の誤りか転記の誤りかを切り分けてから範囲を広げるよう勧めている。</p>
+      <ul class="sowhat"><li><b>PM</b>エージェントに渡す作業の受け入れ条件を「照合できる形で返す」と定義する考え方は、帳票以外の定型業務の委任にもそのまま使える。</li><li><b>CONSULT</b>バックオフィスの AI 化の初手として、顧客と合格基準を4点で合意する進め方は提案書の工程に組み込みやすい。</li></ul>
+      <div class="source">出典：<a href="https://zenn.dev/tmiyachi/articles/invoice-agent-acceptance" target="_blank" rel="noopener">Zenn「請求書の下書きをAIに任せるとき、合格基準をどう決めるか」（2026-12-07）</a></div>
+      <div class="comment"><b>コメント：</b>「全部任せる」より「照合しやすく返させる」ほうが現場に定着するという、地味だが再現性のある指摘だ。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：<code>@</code> 参照の日本語パス不読込（Claude Code）、Anything 終了（AI アプリ作成サービスの撤退リスク）、受託案件の permissions／hooks 設定、AI 委任の合格基準（請求書下書き）、Mistral Vibe（旧 Le Chat、CLI・ACP 対応のコーディングエージェント。公開日を確認できず候補のみ）、andrewyng/openworker（デスクトップ AI 同僚＋Harness SDK、MIT。GitHub Trending）、RinDig/icm-architect（Trending 1日2,810スター）。</li>
+      <li>再言及：Claude Code「Don't Ask Again」秘密混入（@IT が12月7日に整理）、agent memory / dreaming と LLM-maintained wiki（Hatchery の検証で「生ログ＋SQLite 全文検索」が低コストで高精度、wiki 化は弱いモデルでのみ有効。原文12月2日のため収録せず）、SOUL.md / AGENTS.md / CLAUDE.md、AX（Agent Experience）。</li>
+      <li>見送り：MAI Transcribe 2.5（12月3日）、アクセンチュア「Future of Work Trends 2026」（12月3日）、テュフ ラインランドの ISO/IEC 42001 研修（12月3日）は一次情報の公開が48時間を超えるため収録せず。</li>
+      <li>退出：30日間言及のなかった context rot を retired に変更。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

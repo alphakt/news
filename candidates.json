@@ -56,8 +56,8 @@
    "kind": "knowledge",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-02",
-   "mentions": 6,
+   "last_seen": "2026-12-07",
+   "mentions": 7,
    "sources": [
     "https://cognition.com/agent-memory-repo",
     "https://github.com/AgentMemoryRepo/agentmemoryrepo",
@@ -66,7 +66,8 @@
     "https://tech.layerx.co.jp/entry/haro-alert-loop",
     "https://www.thoughtworks.com/insights/blog/generative-ai/understanding-context-development-lifecycle",
     "https://www.langchain.com/blog/wiki-memory",
-    "https://aaif.io/blog/karpathys-llm-wiki-as-agent-memory"
+    "https://aaif.io/blog/karpathys-llm-wiki-as-agent-memory",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
    ],
    "note": "LLM が一次資料から wiki を継続的に編集・維持する知識蓄積の方式。対照: Obsidian+agent、各社 memory 機能"
   },
@@ -75,8 +76,8 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-06",
-   "mentions": 18,
+   "last_seen": "2026-12-07",
+   "mentions": 19,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -95,7 +96,8 @@
     "https://arxiv.org/abs/2611.29916",
     "https://zenn.dev/karamage/articles/506ee10c5fdc59",
     "https://arxiv.org/abs/2612.00485",
-    "https://zenn.dev/genda_jp/articles/8b0774f25f12a6"
+    "https://zenn.dev/genda_jp/articles/8b0774f25f12a6",
+    "https://zenn.dev/murzim/articles/66cdfb591618ef"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -1513,7 +1515,7 @@
   {
    "name": "context rot",
    "kind": "context-engineering",
-   "status": "watching",
+   "status": "retired",
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-06",
    "mentions": 1,
@@ -1540,12 +1542,13 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-15",
-   "mentions": 3,
+   "last_seen": "2026-12-07",
+   "mentions": 4,
    "sources": [
     "https://www.anthropic.com/research/components-of-agent-memory",
     "https://www.lorekit.io/blog/open-agent-memory-format",
-    "https://claude.com/resources/articles/building-always-on-agents"
+    "https://claude.com/resources/articles/building-always-on-agents",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
    ],
    "note": "記憶5層（記録・ノート・表現・注入文脈・dreaming）。注入層は小さく、定期見直しで誤りを訂正"
   },
@@ -2794,10 +2797,11 @@
    "kind": "security",
    "status": "candidate",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
-   "mentions": 1,
+   "last_seen": "2026-12-07",
+   "mentions": 2,
    "sources": [
-    "https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/"
+    "https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/",
+    "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
    ],
    "note": "承認したコマンドが .claude/settings.local.json に恒久ルールとして保存され、認証情報ごとリポジトリに入る問題。公開 GitHub で31,088件。対照: 一般の秘密スキャナ"
   },
@@ -3120,10 +3124,11 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
-   "mentions": 1,
+   "last_seen": "2026-12-07",
+   "mentions": 2,
    "sources": [
-    "https://arxiv.org/abs/2611.33480"
+    "https://arxiv.org/abs/2611.33480",
+    "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600009/112500237/"
    ],
    "note": "作業記録を Clarity/Actionability/Fidelity/Efficiency で採点。文脈欠陥でトークン+91%。探索的。"
   },
@@ -3854,6 +3859,90 @@
     "https://github.com/openai/mcpfs"
    ],
    "note": "MCP サーバーを読み取り専用FSとして FUSE/virtio-fs でマウントするデモ（Apache 2.0）。公開日未確認。"
+  },
+  {
+   "name": "@ 参照の日本語パス不読込（Claude Code）",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/murzim/articles/66cdfb591618ef"
+   ],
+   "note": "CLAUDE.md の @ 直後が日本語のパスは読み込まれない（2.1.336 で検証）。./ を付けると回避。"
+  },
+  {
+   "name": "Anything 終了（AI アプリ作成サービスの撤退）",
+   "kind": "vendor-risk",
+   "status": "candidate",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "mentions": 1,
+   "sources": [
+    "https://www.anything.com/docs/closure"
+   ],
+   "note": "12/11 編集停止、2027/1/4 ホスティング停止、3/4 削除。Replit へ移行推奨。"
+  },
+  {
+   "name": "受託案件の Claude Code permissions／hooks 設定",
+   "kind": "agent-governance",
+   "status": "candidate",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/columbus0370/articles/claude-code-permissions-hooks-client-projects"
+   ],
+   "note": "deny＋PreToolUse フックで秘密ファイルを二重に保護。秘密を作業フォルダに置かないのが最も確実。"
+  },
+  {
+   "name": "AI 委任の合格基準（請求書下書き）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/tmiyachi/articles/invoice-agent-acceptance"
+   ],
+   "note": "元の行と照合できる1枚を返させる4条件。勉強会58人70件中14人が帳票。"
+  },
+  {
+   "name": "Mistral Vibe",
+   "kind": "coding-agent",
+   "status": "candidate",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "mentions": 1,
+   "sources": [
+    "https://mistral.ai/products/vibe/"
+   ],
+   "note": "旧 Le Chat。CLI・VS Code・JetBrains/Zed(ACP)、オンプレ可。公開日未確認。"
+  },
+  {
+   "name": "andrewyng/openworker",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/andrewyng/openworker"
+   ],
+   "note": "デスクトップ AI 同僚アプリ＋Harness SDK（MIT）。GitHub Trending。"
+  },
+  {
+   "name": "RinDig/icm-architect",
+   "kind": "agent-skill",
+   "status": "candidate",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "業務プロセスを ICM ワークスペースに変えるスキル。Trending 1日2,810スター。"
   }
  ]
 }

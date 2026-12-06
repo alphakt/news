@@ -1560,6 +1560,31 @@
    "date": "2026-12-06",
    "key": "openai-california-chatgpt-enterprise",
    "url": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "claude-code-at-import-japanese-path",
+   "url": "https://zenn.dev/murzim/articles/66cdfb591618ef"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "anything-app-builder-shutdown",
+   "url": "https://www.anything.com/docs/closure"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "claude-code-client-project-permissions-hooks",
+   "url": "https://zenn.dev/columbus0370/articles/claude-code-permissions-hooks-client-projects"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "atmarkit-claude-code-dont-ask-again-secrets",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
+  },
+  {
+   "date": "2026-12-07",
+   "key": "invoice-agent-acceptance-criteria",
+   "url": "https://zenn.dev/tmiyachi/articles/invoice-agent-acceptance"
   }
  ]
 }
