@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月8日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月8日（火）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は4件。すぐ試せるのは2件で、AI で PR が3倍になったチームがリスク4段階で人間レビューの範囲を絞った1年の実データと、GitHub が Copilot Fusion を「コーディングエージェント1位・費用3分の1」とする自社計測を公表した件。ほかに、政府の AI・デジタル改革推進会議が「人が導き、責任を負う」原則と、AI エージェントの事故の「責任の空白」を2027年6月までに整理する工程を決定した件、Cursor のクラウドエージェントを Slack 等でチームで操作できるようになった件を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>AI で PR が月85件から280件に——レビュー待ちの詰まりを、変更のリスク4段階で「人が読まない PR」を決めて解いたチームの1年分の実データ</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">リブセンスのエンジニアが12月7日に公開した記録。約8人のチームで Claude Code、AGENTS.md、skills、git worktree の並行作業を整えた結果、月の PR は前年の約85件から約280件に増えた。10月末には未レビューが133件、最初のレビューまで中央値41時間となり、承認の約3分の2を3人が担っていた。そこで変更を Tier 0（テスト・文書・画像）〜Tier 3（データ書き換え・認証権限・課金）に分け、Tier 0 は Copilot の推奨でボットが承認する。AI に段階を直接答えさせると過去500件の41%を Tier 3 と判定したため、差分の行を根拠に答える6つの質問に変え、段階はコードで決めるようにした。40件の照合で36件が一致し、危険度を低く見誤った例はなかった。判定は1件約1円。</p>
+      <ul class="sowhat"><li><b>PM</b>AI 導入後の詰まりは「書く」ではなく「レビューを拾う人」に移る。中央値の待ち時間と承認者の偏りを測るところから始められる。</li><li><b>DEV</b>AI に分類させるときは結論を直接聞かず、根拠付きの質問に分けて最後をコードで決めるという設計は、他の判定にもそのまま使える。</li></ul>
+      <div class="howto"><b>どう試す：</b>自チームの直近3か月の PR を「最初のレビューまでの時間」と「承認者ごとの件数」で集計し、テスト・文書だけの PR が何割あるかを数える。その割合が大きければ Tier 0 相当の自動承認ルールを検討する。</div>
+      <div class="source">出典：<a href="https://zenn.dev/erefy/articles/4876da3fa15a80" target="_blank" rel="noopener">Zenn（リブセンス Advent Calendar 2026）「AIでPRが3倍になって、レビューのやり方を変えた1年」（2026-12-07）</a></div>
+      <div class="note">マージまでの中央値は Tier 0 が約4.9時間、Tier 1 が44時間。Tier 0 のボットマージは12月3日に始めたばかりで、長期の品質影響はまだ出ていない。AI のセキュリティ指摘116件のうち人間が独自に見つけたのは4件だったとしている。</div>
+      <div class="comment"><b>コメント：</b>「人間レビュー必須」を守りながら量を捌くには、人が読まない範囲を明文化するしかないという、数字付きの答えになっている。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>GitHub、Copilot Fusion Max がコーディングエージェント指標で17製品中1位と発表——比較対象の Claude Code（Opus 5.5 max）より1タスクあたり費用67%減としている</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">GitHub は12月7日、ターンごとにモデルと進め方を選ぶ Copilot Fusion の計測結果を公表した。Artificial Analysis の Coding Agent Index v2.1 で Fusion Max は60点で17製品中1位。Claude Code（Opus 5.5 max）は58点で1タスク12.61ドル・66分、Fusion Max は4.13ドル・30分、使用トークンは約半分だった。Terminal-Bench 4.1 でも71.2%と、比較対象より5.4ポイント高いとする。進め方は、1モデルで済ませる Single、安いモデルの結果を判定役が1〜5で採点し3未満なら強いモデルが直す Cascade、別系統のモデルが批評する Critique の3つ。全プランで一般提供中で、使ったモデルごとの通常料金で課金され、有料プランは12月31日まで30%引き。管理者は使えるモデルを制限でき、既定にもできる。</p>
+      <ul class="sowhat"><li><b>PM</b>エージェントの費用は「どのモデルか」より「どう組み合わせるか」で数倍変わる。予算見積もりの前提に入れておきたい。</li><li><b>DEV</b>Cascade の「安いモデル＋判定役＋失敗時だけ強いモデル」は、自前のエージェントにも取り入れられる構成だ。</li><li><b>CONSULT</b>Copilot 契約済みの顧客には、追加契約なしで試せる費用削減策として示せる。</li></ul>
+      <div class="howto"><b>どう試す：</b>Copilot クライアントを更新し、モデル選択で Copilot Fusion を選ぶ。普段の修正は Standard、機能開発は High で数日使い、同種タスクの請求額と所要時間をこれまでのモデル固定の場合と比べる。</div>
+      <div class="source">出典：<a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener">GitHub Blog「Copilot Fusion: #1 among coding agents, at one-third the cost」（2026-12-07）</a></div>
+      <div class="note">数値は GitHub 自身の発表で、指標のデータは12月4日時点。Fusion の一般提供は11月2日号で既報のため、本号は新たな計測結果のみを扱う。</div>
+      <div class="comment"><b>コメント：</b>自社発表の比較であることは割り引くべきだが、「ルーターで費用を3分の1」は社内で再現を確かめる価値がある主張だ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>政府、「人が導き、責任を負う」を含む AI・デジタル改革原則を決定——AI エージェントの事故・損害の「責任の空白」を民法等で2027年6月までに整理、「人」前提の規制は2027年3月までに取組方針</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月7日の第2回 AI・デジタル改革推進会議で、中間整理、AI・デジタル改革原則、「人」のみを前提とした規制・制度の基本的な考え方、AX 社会実装加速化プランの4点が決定された。原則は「人と同等水準以上なら AI を原則活用する」「人の最終責任を前提に、人が目的設定・監視を行い、停止できる設計を確保する」など5つ。「人が目で確認」「人が現場に常駐」や有資格者だけに認める業規制について、16,000以上の法令等を点検し2027年3月までに AI による補助・代替の取組方針を作る。AI エージェントが「2万円以内で」の指示に5万円の商品を注文するような場合の契約の有効性や責任分担は、民法等の課題を2027年6月までに中間整理し、必要なら立法する。エージェントの真正性確認や記録の技術水準は2028年3月までに整理する。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「停止できる設計」「人が監視」は今後の政府調達や業法見直しの前提になる。顧客のエージェント設計に人の承認点と停止手段を入れておく根拠として使える。</li><li><b>PM</b>エージェントの操作記録と本人確認は2028年に技術水準が示される予定で、今のうちから記録を残す設計にしておけば後から作り直さずに済む。</li></ul>
+      <div class="source">出典：<a href="https://www.digital.go.jp/councils/ai_digital" target="_blank" rel="noopener">デジタル庁「AI・デジタル改革推進会議」（第2回決定事項、2026-12-07）</a><a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03da50b9-b871-4a47-bfd3-0ac2fc9b21a3/1ad561b4/20261207_meeting_ai-digital_decision-doc_01.pdf" target="_blank" rel="noopener">中間整理（PDF）</a><a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/03da50b9-b871-4a47-bfd3-0ac2fc9b21a3/a54ba97a/20261207_meeting_ai-digital_decision-doc_03.pdf" target="_blank" rel="noopener">「人」のみを前提とした規制・制度の基本的な考え方（PDF）</a></div>
+      <div class="note">いずれも方針・工程の決定で、個別の法令改正はこれから。先行例として、住民検診の画像読影を「医師2名」から「医師1名＋AI」にする方向の見直し検討（厚労省）が挙げられている。</div>
+      <div class="comment"><b>コメント：</b>「どこまで AI に任せてよいか分からない」という日本企業の導入のためらいに、政府が期限付きで答えを出すと約束した点が大きい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Cursor のクラウドエージェントを Slack・Teams・Linear・GitHub・Jira のスレッドでチームで操作可能に——動作中のエージェントに誰でも追加指示でき、権限と課金は指示した本人に付く</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Cursor は12月7日、クラウドエージェントの「マルチプレイヤー」対応を公開した。Slack のチャンネルやスレッド、課題、PR で <code>@Build</code> と書くと誰でも作業に加われ、動作中のエージェントに文脈を足したり方向を変えたりできる。エージェントは受付を即座に返し、進捗をスレッドに流し、許可や確認が要るときは該当者にスレッドで尋ね、何を待っているかをチャンネルに示す。共有の場で起動したエージェントはチーム所有のサービスアカウントで動き、個人の秘密情報やファイル、skills は持ち込まない。一方で操作は指示した人として行い、その人の認証を使い、承認の確認は本人にだけ送り、コミットと課金もその人に付く。見られるのは同じチームでリポジトリに権限がある人だけ。</p>
+      <ul class="sowhat"><li><b>DEV</b>個人の秘密情報に頼るワークフローは動かなくなるため、チーム・環境単位の設定へ移す必要がある。</li><li><b>PM</b>「誰の指示で何をしたか」がコミットと課金に紐づくので、エージェント作業の責任と費用を人単位で追える。</li></ul>
+      <div class="source">出典：<a href="https://cursor.com/changelog/multiplayer-slack" target="_blank" rel="noopener">Cursor Changelog「Multiplayer Agents Everywhere you Work」（2026-12-07）</a></div>
+      <div class="note">有効化は Cloud Agents 設定の Team Followups から（管理者権限が必要な場合あり）。対象プランは明記されていない。</div>
+      <div class="comment"><b>コメント：</b>エージェントを「個人の道具」から「チームの同僚」に移すとき、権限と課金を誰に付けるかの一つの答え方として参考になる。</div>
+    </div>
+
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：リスク段階別 PR レビュー（Tier 0〜3、リブセンス）、AI・デジタル改革原則（人間主導原則・責任の空白）、Cursor マルチプレイヤーエージェント、Jinx（重複 PR 検出、arXiv 投稿12月4日のため収録せず）、chrome-devtools-mcp（GitHub Trending）。</li>
+      <li>再言及：Copilot Fusion（retired から再浮上、計測結果の公表で watching に戻す）、DESIGN.md（awesome-design-md を使った Zenn の比較検証）、Jev（Zenn で失敗事例の連載）、Fujitsu Kozuchi PHOTON、Qwen4-35B-A3B。</li>
+      <li>見送り：Salesforce×OpenAI「ChatGPTforce」（一次発表12月4日）、みんなの銀行の Kong AI Gateway 導入（一次発表10月28日）は一次情報が48時間を超えるため収録せず。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

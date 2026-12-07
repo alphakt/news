@@ -6,8 +6,8 @@
    "kind": "agent-infra",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-19",
-   "mentions": 17,
+   "last_seen": "2026-12-08",
+   "mentions": 18,
    "sources": [
     "https://arxiv.org/abs/2610.02267",
     "https://developers.openai.com/api/docs/guides/decisions",
@@ -25,7 +25,8 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
     "https://latent.space/p/jev-revolution/",
     "https://arxiv.org/abs/2611.19123",
-    "https://microsoft.ai/news/microsoft-ignite-2026/"
+    "https://microsoft.ai/news/microsoft-ignite-2026/",
+    "https://zenn.dev/everyinfra/articles/jev-failure-samples"
    ],
    "note": "テキストを生成せず型付きの判断だけ返す決定モデル。エージェントの小さな判断（ツール選択、安全性、停止判断）を主モデルから分離する発想。対照: 主モデル自前判断、他の router/guard モデル"
   },
@@ -1338,12 +1339,13 @@
   {
    "name": "Copilot Fusion",
    "kind": "agent-product",
-   "status": "retired",
+   "status": "watching",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-11-02",
-   "mentions": 1,
+   "last_seen": "2026-12-08",
+   "mentions": 2,
    "sources": [
-    "https://docs.github.com/ja/copilot/concepts/models/copilot-fusion"
+    "https://docs.github.com/ja/copilot/concepts/models/copilot-fusion",
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
    ],
    "note": "タスクごとにモデルと実行パターン（Single/Cascade/Critique）を選ぶルーター。対照: 手動モデル選択、他社 router"
   },
@@ -3743,10 +3745,11 @@
    "kind": "model",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "mentions": 1,
+   "last_seen": "2026-12-08",
+   "mentions": 2,
    "sources": [
-    "https://huggingface.co/blog/qwen4"
+    "https://huggingface.co/blog/qwen4",
+    "https://zenn.dev/bf16ai/articles/dab3d17e52e57b"
    ],
    "note": "Apache 2.0 の中型マルチモーダル MoE、100万トークン文脈"
   },
@@ -3755,10 +3758,11 @@
    "kind": "model",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "mentions": 1,
+   "last_seen": "2026-12-08",
+   "mentions": 2,
    "sources": [
-    "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/"
+    "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+    "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/"
    ],
    "note": "富士通のフルスクラッチ国産 LLM。プレスリリースは環境から取得不能（Vercel checkpoint 429）で未収録"
   },
@@ -3841,10 +3845,11 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
-   "mentions": 1,
+   "last_seen": "2026-12-08",
+   "mentions": 2,
    "sources": [
-    "https://github.com/trending"
+    "https://github.com/trending",
+    "https://zenn.dev/matsushima_a/articles/day-069-design-md-login-before-after"
    ],
    "note": "ブランドのデザインシステムを DESIGN.md 化した集合。Trending 1日1,682スター。"
   },
@@ -3937,12 +3942,72 @@
    "kind": "agent-skill",
    "status": "candidate",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "mentions": 1,
+   "last_seen": "2026-12-08",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
    "note": "業務プロセスを ICM ワークスペースに変えるスキル。Trending 1日2,810スター。"
+  },
+  {
+   "name": "リスク段階別 PR レビュー（Tier 0〜3）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/erefy/articles/4876da3fa15a80"
+   ],
+   "note": "AI 生成 PR を変更リスクで4段階に分け、Tier 0 はボット承認。段階判定は根拠付き質問＋コードで決定。対照: 全件人間レビュー"
+  },
+  {
+   "name": "AI・デジタル改革原則（人間主導原則／責任の空白）",
+   "kind": "policy-jp",
+   "status": "candidate",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "mentions": 1,
+   "sources": [
+    "https://www.digital.go.jp/councils/ai_digital"
+   ],
+   "note": "2026-12-07 決定。人の最終責任・停止可能な設計。業規制の取組方針 2027-03、民法等の整理 2027-06、エージェント真正性・記録の技術水準 2028-03"
+  },
+  {
+   "name": "Cursor マルチプレイヤーエージェント",
+   "kind": "agent-product",
+   "status": "candidate",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "mentions": 1,
+   "sources": [
+    "https://cursor.com/changelog/multiplayer-slack"
+   ],
+   "note": "Slack/Teams/Linear/GitHub/Jira のスレッドで @Build、チーム所有サービスアカウント＋指示者の認証・課金"
+  },
+  {
+   "name": "Jinx（重複 PR 検出）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.07624"
+   ],
+   "note": "エージェントの重複 PR を open PR と照合して警告する GitHub Action。arXiv 2612.07624"
+  },
+  {
+   "name": "ChromeDevTools/chrome-devtools-mcp",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "コーディングエージェント向け Chrome DevTools MCP。GitHub Trending"
   }
  ]
 }

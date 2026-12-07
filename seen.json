@@ -1585,6 +1585,36 @@
    "date": "2026-12-07",
    "key": "invoice-agent-acceptance-criteria",
    "url": "https://zenn.dev/tmiyachi/articles/invoice-agent-acceptance"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "livesense-pr-risk-tier-review",
+   "url": "https://zenn.dev/erefy/articles/4876da3fa15a80"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "copilot-fusion-benchmark-1st",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "jp-ai-digital-reform-principles-2026-12",
+   "url": "https://www.digital.go.jp/councils/ai_digital"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "cursor-multiplayer-agents-slack",
+   "url": "https://cursor.com/changelog/multiplayer-slack"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "salesforce-chatgptforce-skip",
+   "url": "https://www.salesforce.com/jp/news/press-releases/2026/12/04/chatgptforce-announcement/"
+  },
+  {
+   "date": "2026-12-08",
+   "key": "minna-bank-kong-ai-gateway-skip",
+   "url": "https://jp.konghq.com/news/minna-bank-kong-ai-gateway"
   }
  ]
 }

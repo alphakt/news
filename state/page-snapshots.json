@@ -30,7 +30,7 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-12-06T23:06:00.046593+00:00"
+  "checked": "2026-12-07T23:05:39.084716+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
@@ -62,7 +62,7 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-12-06T23:06:00.258954+00:00"
+  "checked": "2026-12-07T23:05:39.296850+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
@@ -212,7 +212,7 @@
    "https://docs.anthropic.com/",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/parallel-tool-use"
   ],
-  "checked": "2026-12-06T23:06:00.777558+00:00"
+  "checked": "2026-12-07T23:05:39.722588+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -660,36 +660,32 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-12-06T23:06:01.136291+00:00"
+  "checked": "2026-12-07T23:05:40.230210+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
    "https://cursor.com/marketplace",
    "https://cursor.com/contact-sales?source=navbar",
+   "https://cursor.com/changelog/multiplayer-slack",
+   "https://cursor.com/dashboard/cloud-agents",
+   "https://cursor.com/docs/cloud-agent",
+   "https://cursor.com/docs/integrations/slack",
    "https://cursor.com/changelog/voice-chat",
    "https://cursor.com/changelog/build-live-apps",
    "https://cursor.com/changelog/agent-sdk",
    "https://cursor.com/changelog/cloud-agent-canvases-and-environments",
-   "https://cursor.com/docs/cloud-agent",
    "https://cursor.com/docs/cloud-agent/setup",
-   "https://cursor.com/changelog/origin-app-marketplace",
-   "https://cursor.com/codebase/apps/public/artemis-security",
-   "https://cursor.com/codebase/apps/public/socket-security",
-   "https://cursor.com/codebase/settings/apps",
-   "https://cursor.com/codebase/apps",
-   "https://cursor.com/docs/origin/apps/publish",
-   "https://cursor.com/docs/api/origin",
    "https://cursor.com/changelog/page/2",
    "https://cursor.com/agents",
    "https://cursor.com/en-US/privacy",
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-12-06T23:06:01.317601+00:00"
+  "checked": "2026-12-07T23:05:40.443969+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-12-06T23:06:01.771956+00:00"
+  "checked": "2026-12-07T23:05:40.905053+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -900,7 +896,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-12-06T23:06:02.114938+00:00"
+  "checked": "2026-12-07T23:05:41.797851+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -990,11 +986,12 @@
    "https://www.ppc.go.jp/application/kisei_kaikaku/",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-12-06T23:06:03.569510+00:00"
+  "checked": "2026-12-07T23:05:42.804895+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
    "https://www.soumu.go.jp/english/index.html",
+   "https://www.soumu.go.jp/menu_news/s-news/01ryutsu08_02000336.html",
    "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001321.html",
    "https://www.soumu.go.jp/menu_news/s-news/01tsushin08_02000217.html",
    "https://www.soumu.go.jp/menu_news/s-news/01gyosei11_02000264.html",
@@ -1007,7 +1004,7 @@
    "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000309.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-12-06T23:06:04.467884+00:00"
+  "checked": "2026-12-07T23:05:43.612327+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1071,7 +1068,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-12-06T23:06:04.932614+00:00"
+  "checked": "2026-12-07T23:05:44.073163+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1082,6 +1079,9 @@
    "https://cloud.google.com/customers/shopify-compute",
    "https://cloud.google.com/customers/kraftheinz",
    "https://cloud.google.com/customers/ksneducation",
+   "https://cloud.google.com/customers/tmc-gc",
+   "https://cloud.google.com/customers/cakeequity",
+   "https://cloud.google.com/customers/smartling",
    "https://cloud.google.com/customers/terrapinn",
    "https://cloud.google.com/customers/sensire",
    "https://cloud.google.com/customers/sesame-gemini",
@@ -1090,9 +1090,6 @@
    "https://cloud.google.com/customers/radisson-ai",
    "https://cloud.google.com/customers/datadome",
    "https://cloud.google.com/customers/siamdigitallending",
-   "https://cloud.google.com/customers/datamatics",
-   "https://cloud.google.com/customers/ibantu",
-   "https://cloud.google.com/customers/aubuchonrealtycompany",
    "https://cloud.google.com/blog/products/ai-machine-learning/google-named-a-leader-in-the-gartner-magic-quadrant",
    "https://cloud.google.com/why-google-cloud",
    "https://cloud.google.com/ai",
@@ -1335,7 +1332,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-12-06T23:06:05.332194+00:00"
+  "checked": "2026-12-07T23:05:44.633775+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1409,7 +1406,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-12-06T23:06:05.794054+00:00"
+  "checked": "2026-12-07T23:05:44.996172+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1423,7 +1420,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-12-06T23:06:06.077835+00:00"
+  "checked": "2026-12-07T23:05:45.706392+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1509,11 +1506,12 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-12-06T23:06:06.319242+00:00"
+  "checked": "2026-12-07T23:05:45.996067+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
    "https://www.kpmg.com/jp/ja/misc/generic-contact-page.html",
+   "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/diversity-inclusion-award2026.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kc-datasecurity-check.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/11/idc-securityconsulting-leader.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/11/ai-agent-management.html",
@@ -2056,7 +2054,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-12-06T23:06:07.591271+00:00"
+  "checked": "2026-12-07T23:05:47.772758+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2079,7 +2077,6 @@
    "https://www.ey.com/ja_jp/services/strategy-transactions/connected-capital-technologies",
    "https://www.ey.com/ja_jp/industries/government-public-sector/public-infrastructure-advisory-services",
    "https://www.ey.com/ja_jp/services/strategy-transactions/valuation-modeling-economics",
-   "https://www.ey.com/ja_jp/services/strategy-transactions/mergers-acquisitions-due-diligence",
    "https://www.ey.com/ja_jp/services/consulting/analytics-consulting-services",
    "https://www.ey.com/ja_jp/services/consulting/customer-experience-transformation",
    "https://www.ey.com/ja_jp/services/consulting/risk-consulting-services",
@@ -2144,6 +2141,7 @@
    "https://www.ey.com/ja_jp/about-us/corporate-responsibility/ey-japan-ripples",
    "https://www.ey.com/ja_jp/shape-the-future-with-confidence",
    "https://www.ey.com/ja_jp/integrated-report/top-message",
+   "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-07",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-30",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-26-02",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-26",
@@ -2151,7 +2149,6 @@
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-19",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-18",
    "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-16",
-   "https://www.ey.com/ja_jp/newsroom/2026/11/ey-japan-news-release-2026-11-12",
    "https://www.ey.com/ja_jp/industries/government-public-sector/public-projects/2026/ey-japan-pp-2026-10-15",
    "https://www.ey.com/ja_jp/industries/government-public-sector/public-projects/2026/ey-japan-pp-2026-10-08",
    "https://www.ey.com/ja_jp/newsroom/2026/09/ey-japan-news-release-2026-09-16",
@@ -2165,11 +2162,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-12-06T23:06:08.082401+00:00"
+  "checked": "2026-12-07T23:05:48.426813+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-12-06T23:06:08.227602+00:00"
+  "checked": "2026-12-07T23:05:48.554805+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2250,11 +2247,11 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-12-06T23:06:08.490824+00:00"
+  "checked": "2026-12-07T23:05:48.761174+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-12-06T23:06:08.678162+00:00"
+  "checked": "2026-12-07T23:05:48.940731+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
@@ -2284,7 +2281,7 @@
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-12-06T23:06:08.947163+00:00"
+  "checked": "2026-12-07T23:05:49.279984+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2304,7 +2301,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-12-06T23:06:09.188819+00:00"
+  "checked": "2026-12-07T23:05:49.498476+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2314,9 +2311,22 @@
    "https://digital-strategy.ec.europa.eu/sk/news",
    "https://digital-strategy.ec.europa.eu/sl/news",
    "https://digital-strategy.ec.europa.eu/en/consultations",
+   "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+   "https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+   "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+   "https://digital-strategy.ec.europa.eu/en/news/winners-european-digital-connectivity-awards-2026",
+   "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+   "https://digital-strategy.ec.europa.eu/en/news/workshop-transparency-obligations-content-moderation-under-digital-services-act",
+   "https://digital-strategy.ec.europa.eu/en/news/choose-europe-science-funding-rises-eur185-billion-global-demand-europe-grows",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and",
+   "https://digital-strategy.ec.europa.eu/en/news/safer-internet-forum-address-child-safety-and-cyberbullying",
+   "https://digital-strategy.ec.europa.eu/en/news/europe-moves-make-single-market-research-and-innovation-reality",
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-12-06T23:06:09.517581+00:00"
+  "checked": "2026-12-07T23:05:49.897106+00:00"
  }
 }
