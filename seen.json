@@ -1615,6 +1615,61 @@
    "date": "2026-12-08",
    "key": "minna-bank-kong-ai-gateway-skip",
    "url": "https://jp.konghq.com/news/minna-bank-kong-ai-gateway"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "anthropic-unhobbling-agent-harnesses",
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "interoperable-context-letter",
+   "url": "https://interoperable-context.org/letter"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "anthropic-usage-policy-cryptanalysis",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "eu-dma-cloud-gatekeepers-aws-azure",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "arxiv-specialize-by-subtraction",
+   "url": "https://arxiv.org/abs/2612.08852"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "qiita-claude-md-core-split",
+   "url": "https://qiita.com/takamins/items/e1ceeb68d70daa7f216d"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "github-gh-secure",
+   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "openai-codex-vulnerability-response-nemesiis",
+   "url": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "claude-managed-agents-workload-authorization-grants",
+   "url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "mizuho-sec-devin-skip",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/"
+  },
+  {
+   "date": "2026-12-09",
+   "key": "microsoft-ai-safety-cant-wait-skip",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
   }
  ]
 }

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月9日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月9日（水）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は6件。すぐ試せるのは1件で、Anthropic がハーネスやプロンプトの「足しすぎ」を8つの型で示し、CLAUDE.md や skills を点検するコマンドを公開した件。ほかに、OpenAI・Microsoft・NVIDIA・Notion が skills や指示ファイルをツール間で持ち運べるようにする「Interoperable Context」を立ち上げた件、Anthropic が暗号解読の研究への Claude 利用を規約で禁止した件、欧州委員会が AWS と Azure を DMA のゲートキーパーに指定した件、使わないツール定義を外すとエージェントの費用が約2割下がった研究、1.9万字の CLAUDE.md を分割した実践記録を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Anthropic、エージェントのハーネスは「足すより削る」——検証の儀式や細かい手順指示など8つの型を示し、CLAUDE.md や skills を点検するコマンドを公開</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Anthropic の Lance Martin 氏が12月8日、claude.dev ブログで公開した。以前のモデルを助けた構造が新しいモデルを縛るとして、避けるべき型を挙げる。社内のサポート窓口ベンチマークでは、返金のたびに注文を再確認させる指示で費用が約23%増え精度は変わらず、全ツール呼び出しを別の審査役に見せると約89%増、専門サブエージェントへの委任を必須にすると約55%増、「毎回とくに慎重に」で約11%増だった。12件の作業に6,000トークンの予算を見せると後半の解決率は41%に落ち、4万トークンでは100%だった。Claude Code 自身も Opus 5 向けにシステムプロンプトの8割超を削り、評価は下がらなかったという。目的・理由・完了条件を渡し、検証は最後に1回、強調語ではなく effort 設定で調整する、を勧める。</p>
+      <ul class="sowhat"><li><b>DEV</b>手元の CLAUDE.md・skills に残る「必ず」「毎回確認」や固定手順は、今のモデルでは費用だけ増やしている可能性がある。点検コマンドで機械的に洗い出せる。</li><li><b>PM</b>レビュー役エージェントや細かい中間チェックを足すほど安全、という前提は成り立たない。品質管理は最後の完了確認に寄せ、費用と精度の両方を測って判断したい。</li></ul>
+      <div class="howto"><b>どう試す：</b><code>claude update</code> のあと Claude Code で <code>/doctor prompt-audit</code> を実行して CLAUDE.md と skills を点検する。自前ハーネスなら <code>/claude-api prompt-audit</code> と <code>/claude-api harness-audit</code>。直す前後で同じ作業を流し、費用と結果を比べる。</div>
+      <div class="source">出典：<a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">claude.dev Blog「Unhobbling agent harnesses」（2026-12-08）</a></div>
+      <div class="note">数値は Anthropic 社内の小規模ベンチマークで、著者自身が「例示」と断っている。8つの型を仕込んだ環境で点検を走らせると、1件あたり費用は2.23セントから1.72セント、精度は99.1%から99.9%になった。</div>
+      <div class="comment"><b>コメント：</b>モデルを提供する側が「指示を盛りすぎるな」と数字付きで言ったことで、指示ファイルの棚卸しを定期作業にする理由ができた。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>OpenAI・Microsoft・NVIDIA・Notion、skills・指示・知識ベースをエージェント間で持ち運ぶ「Interoperable Context」を発足——会話履歴やメモリは各社内に残す</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">4社は12月7日、公開書簡で利用者の文脈を選んだ AI ツールの間で共有できるようにする取り組みを発表した。持ち運べる対象は、複数のエージェントが参照する共有の知識ベース、一つの元から再利用できるプラグイン・skills・指示、あるエージェントが作った文書や成果物を別のエージェントがそのまま使えること、の3つ。会話履歴、メモリ、個人化の情報などの内部状態は各エージェントやプラットフォームの中にとどめてよいとし、各社のモデルや仕組みの情報も保護できるとする。土台にするのは既存の MCP、AGENTS.md、Agent Skills、Agent Plugins で、既存の標準は採用・拡張し、ないものは共同で作る。具体的な工程は示されておらず、参加企業をワーキンググループに募っている。発足時点で Anthropic、Google、Meta は名を連ねていない。</p>
+      <ul class="sowhat"><li><b>DEV</b>指示や手順は AGENTS.md と Agent Skills の形で書いておけば、ツールを替えても持ち出せる方向に進む。独自形式に作り込むのは避けたい。</li><li><b>CONSULT</b>「ツールを替えたら社内のノウハウが移せない」という顧客の懸念に対し、標準形式で書き溜めることが乗り換えの保険になると説明できる。メモリは移らない点も併せて伝える。</li></ul>
+      <div class="source">出典：<a href="https://interoperable-context.org/letter" target="_blank" rel="noopener">Interoperable Context「Letter」（2026-12-07）</a></div>
+      <div class="note">参加の問い合わせ先は join@interoperable-context.org。Obsidian の CEO は「サイロ間の連携に過ぎない」と批判している（ITmedia 報道）。</div>
+      <div class="comment"><b>コメント：</b>メモリを対象外にしたことで、本当に乗り換えにくい部分は各社に残るという限界も同時に見えている。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Anthropic、暗号を破る手法の研究への Claude 利用を利用規約で禁止——暗号コードのバグ探しや古い暗号方式の修正は引き続き可、関連する数論研究も誤って止まる場合あり</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Anthropic は12月8日、サイバー分野の安全策を広げ、利用ポリシーを改定した。広く使われる暗号を破る新しい・改良された手法の開発や、暗号の安全性が依拠する数学的問題の解決に Claude を使うことを、即日禁止した。現行の標準方式だけでなく耐量子暗号の後継方式や、安全な通信プロトコルの設計への攻撃研究も対象。一方、アプリへの暗号化の追加、暗号以外の量子アルゴリズムの開発、暗号コードのバグ探し、古い暗号スイートや弱い乱数シードの修正、最新の推奨への更新は引き続き使える。安全策は Opus 5.5、Fable 5.2、Mythos 5.2 で有効で、Cyber Verification Program の参加者を含む全顧客に適用される。対象はセッションの0.006%未満と見込むが、一部の数論や計算量理論の作業が違反でなくても止められる可能性があるとしている。</p>
+      <ul class="sowhat"><li><b>DEV</b>暗号ライブラリの保守や TLS 設定の見直しは対象外だが、数論寄りの処理で止まった場合は誤検知の可能性がある。Claude Code では <code>/feedback</code> で報告できる。</li><li><b>CONSULT</b>セキュリティ研究や大学・研究機関の顧客には、Claude を使えない領域が規約で明確に生じた。モデル選定の条件として伝えておく必要がある。</li></ul>
+      <div class="source">出典：<a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener">Claude Changelog「Cyber safeguards: cryptanalysis」（2026-12-08）</a></div>
+      <div class="note">影響を受けたリクエストは近く「cryptanalysis」区分で表示される予定。研究者向けの例外制度については記載がない。12月6日号で扱った OpenAI・Anthropic の暗号に関する共同声明の続きにあたる。</div>
+      <div class="comment"><b>コメント：</b>モデルの能力向上に応じて「できるのに使わせない」領域が規約で増えていく流れで、用途によってはモデルの選び直しが必要になる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>欧州委員会、AWS と Microsoft Azure をデジタル市場法（DMA）のクラウド分野で初のゲートキーパーに指定——6か月以内に義務への対応を求める</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">欧州委員会は12月8日、Amazon の AWS と Microsoft の Azure を DMA 上のゲートキーパーに指定したと発表した。クラウドサービスでの指定は初めて。両社が EU 最大のクラウド事業者として20年近く首位にあること、独自の技術仕様が他社への乗り換えを難しくしていることを理由に挙げ、大規模な AI 投資がその優位をさらに強めているとも指摘した。両社は6か月以内に、該当する DMA の義務に完全に対応する必要がある。市場調査は2025年11月18日に始まり、2026年6月25日に暫定見解が送付されていた。発表ページには個別の義務の中身や、AI に固有の義務は書かれていない。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>EU に拠点を持つ日本企業の顧客では、クラウド契約の乗り換えやデータ移行の条件が2027年半ばにかけて変わる可能性がある。AI 基盤を一社に寄せる提案の際は、この動きを前提に入れておきたい。</li><li><b>PM</b>欧州案件でクラウドの移行条件や相互運用を契約に書く場合、6か月後の両社の対応内容を確認してから確定するのが安全。</li></ul>
+      <div class="source">出典：<a href="https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act" target="_blank" rel="noopener">European Commission「Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act」（2026-12-08）</a></div>
+      <div class="note">指定は正式決定で、具体的にどの義務がどう適用されるかは今後の両社の対応と委員会の運用で明らかになる。</div>
+      <div class="comment"><b>コメント：</b>AI の計算基盤を握るクラウドに競争法の網がかかり始めたことは、マルチクラウド提案の説得材料になる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>コーディングエージェントから使わないツール定義を外すと費用が約2割減——Claude Code と Codex で検証、完了率はほぼ同等だが新しい課題では差が出る場合も</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月8日に arXiv で公開された論文「Specialize by Subtraction」は、コーディングエージェントがその現場ではほとんど使わない機能のツール定義や指示まで毎回受け取っている点に着目した。作業の種類、実際のツール使用の記録、ツール間の依存関係から残すツールを選び、残したツールの定義は書き換えずに、作業全体の費用と完了率を測った。Terminal-Bench の50課題（Claude Code）では請求額が24.2%減り、完了率は78.0%で変わらなかった。SWE-bench Verified の24課題（Codex）では23.2%減、完了率は56.3%と元の54.2%を上回った。一方、別の課題で作った構成をそのまま SWE-bench Pro の新しい20課題に当てると費用は15.0%減ったが、完了率は95.0%と元の97.5%を下回り、費用の95%信頼区間は増減の両方を含んだ。</p>
+      <ul class="sowhat"><li><b>DEV</b>MCP サーバーやツールを「念のため」全部つなぐ運用は、費用だけを押し上げている可能性がある。使用記録を見て外す候補を決められる。</li><li><b>PM</b>ツール構成を絞るなら、対象業務で前後比較をしてから標準設定にする。別の業務で効いた構成の流用は効果が保証されない。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.08852" target="_blank" rel="noopener">arXiv:2612.08852「Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents」（2026-12-08 公開）</a></div>
+      <div class="note">投稿は12月5日、arXiv での公開は12月8日。課題数は20〜50件と小さい。</div>
+      <div class="comment"><b>コメント：</b>上の Anthropic の「足すより削る」と同じ方向の結果を、第三者が別のエージェントで測った形になっている。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>1.9万字の CLAUDE.md を「毎回読む核」と場面別の8ファイルに分割——3,070セッションで場面別ファイルが読まれたのは95回、核は2週間で約800字増えた</h2>
+      <div class="tags"><span class="tag dev">DEV</span></div>
+      <p class="detail">Qiita で12月8日に公開された個人の実践記録。19,012字あった Claude Code の共通ルールを、毎回読む核と、文章作成・送信・自動化・メモリ運用など場面別の8ファイルに分けた。核の先頭に「場面の表」を置き、該当する場面に入る前に個別ファイルを1回開くよう書いた。開き忘れると事故になる項目は要点を核に1行残した。正は核の1ファイルにし、スクリプトでルートの CLAUDE.md に写して <code>--check</code> でずれを検出する。<code>@</code> 取り込みは子プロジェクトで展開されず、承認ダイアログも出るため無人の定期タスクに向かないとして使わなかった。字数上限を超えると終了コード1を返す。結果、核は7,167字で始まり、2週間で7,977字に増えた。分割後の3,070セッションで個別ファイルが読まれたのは95回だった。</p>
+      <ul class="sowhat"><li><b>DEV</b>指示ファイルを分割しても、場面別ファイルが実際に読まれているかと、核が再び膨らんでいないかを測らないと効果は分からない。字数上限を CI で検査する方法はそのまま真似できる。</li></ul>
+      <div class="source">出典：<a href="https://qiita.com/takamins/items/e1ceeb68d70daa7f216d" target="_blank" rel="noopener">Qiita「1.9万字の CLAUDE.md を『毎回読む核』と場面ごとのファイルに分けたら、核は約8,000字になった」（2026-12-08）</a></div>
+      <div class="note">クレジット消費の削減を実測したデータはない。個別ファイルが場面に合って読まれたかも未確認と著者自身が書いている。</div>
+      <div class="comment"><b>コメント：</b>「分けたが読まれていない」「削るはずが足していた」という失敗を数字で残している点が、成功談より参考になる。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>GitHub Security Lab が無料の CLI 拡張 <code>gh secure</code> を公開。公開リポジトリでブランチ保護（レビュー済み PR 必須）、秘密情報のプッシュ保護、Dependabot、CodeQL などを一括で有効化する。<code>--dry-run</code> で事前確認可（<a href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/" target="_blank" rel="noopener">GitHub Blog, 12-08</a>）。</li>
+      <li>OpenAI、Codex を使った脆弱性対応の協調を説明。Exchange と SharePoint が共有する .NET の欠陥「NemesIIS」でバイナリ解析と暫定対策の設計に使い、影響する .NET Framework の更新適用を呼びかけている。時間短縮などの数値はない（<a href="https://openai.com/index/vulnerability-response-with-ai" target="_blank" rel="noopener">OpenAI, 12-08</a>）。</li>
+      <li>Claude Managed Agents のドキュメントに「Workload authorization grants」（ベータ・申請制）が追加された。特定の利用者に代わらないエージェントが、秘密情報を保管せずに自身の ID で OAuth 保護の MCP サーバーを呼べる。公開日の記載はなく、ページ追加を本日確認した（<a href="https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants" target="_blank" rel="noopener">Claude Docs</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Interoperable Context、ハーネスの削減（Unhobbling / prompt-audit）、ツールの引き算（Specialize by Subtraction）、Claude 暗号解読禁止、DMA クラウドゲートキーパー指定、Workload authorization grants、gh secure。</li>
+      <li>再言及：Agent Skills と AGENTS.md（Interoperable Context の土台）、Harness engineering（Anthropic・日経クロステック）、SOUL.md / AGENTS.md / CLAUDE.md（Qiita の分割記録）、icm-architect・chrome-devtools-mcp・openworker（GitHub Trending 継続）、Jev（Zenn で連載継続）。</li>
+      <li>見送り：みずほ証券の Devin 活用（38分で影響調査）は ITmedia のイベント報道のみで一次情報を確認できず。Microsoft の AI 安全法の提言は法案段階前のため政策基準に満たず収録せず。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

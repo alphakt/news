@@ -6,8 +6,8 @@
    "kind": "agent-infra",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-08",
-   "mentions": 18,
+   "last_seen": "2026-12-09",
+   "mentions": 19,
    "sources": [
     "https://arxiv.org/abs/2610.02267",
     "https://developers.openai.com/api/docs/guides/decisions",
@@ -26,7 +26,8 @@
     "https://latent.space/p/jev-revolution/",
     "https://arxiv.org/abs/2611.19123",
     "https://microsoft.ai/news/microsoft-ignite-2026/",
-    "https://zenn.dev/everyinfra/articles/jev-failure-samples"
+    "https://zenn.dev/everyinfra/articles/jev-failure-samples",
+    "https://zenn.dev/everyinfra/articles/jev-ecosystem-field-report"
    ],
    "note": "テキストを生成せず型付きの判断だけ返す決定モデル。エージェントの小さな判断（ツール選択、安全性、停止判断）を主モデルから分離する発想。対照: 主モデル自前判断、他の router/guard モデル"
   },
@@ -77,8 +78,8 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-07",
-   "mentions": 19,
+   "last_seen": "2026-12-09",
+   "mentions": 20,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -98,7 +99,8 @@
     "https://zenn.dev/karamage/articles/506ee10c5fdc59",
     "https://arxiv.org/abs/2612.00485",
     "https://zenn.dev/genda_jp/articles/8b0774f25f12a6",
-    "https://zenn.dev/murzim/articles/66cdfb591618ef"
+    "https://zenn.dev/murzim/articles/66cdfb591618ef",
+    "https://qiita.com/takamins/items/e1ceeb68d70daa7f216d"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -248,8 +250,6 @@
    "mentions": 7,
    "sources": [
     "https://github.com/thedotmack/claude-mem",
-    "https://github.com/trending",
-    "https://github.com/trending",
     "https://github.com/trending"
    ],
    "note": "hooks で記憶を圧縮・再注入。GitHub Trending 常連"
@@ -937,8 +937,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-01",
-   "mentions": 13,
+   "last_seen": "2026-12-09",
+   "mentions": 14,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -949,7 +949,8 @@
     "https://blog.recruit.co.jp/data/articles/ai-review-skills/",
     "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
     "https://arxiv.org/abs/2611.33943",
-    "https://github.com/trending"
+    "https://github.com/trending",
+    "https://interoperable-context.org/letter"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1466,15 +1467,17 @@
   {
    "name": "Harness engineering",
    "kind": "concept",
-   "status": "candidate",
+   "status": "watching",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-06",
-   "mentions": 4,
+   "last_seen": "2026-12-09",
+   "mentions": 5,
    "sources": [
     "https://www.thoughtworks.com/insights/blog/generative-ai/harness-is-a-product",
     "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
     "https://zenn.dev/aoken/articles/d4b13cef6f458c",
-    "https://martinfowler.com/fragments/2026-12-05.html"
+    "https://martinfowler.com/fragments/2026-12-05.html",
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/040900481/113000042/"
    ],
    "note": "ハーネスを責任者・評価セット・バージョン管理を持つプロダクトとして扱う"
   },
@@ -3930,10 +3933,11 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "mentions": 1,
+   "last_seen": "2026-12-09",
+   "mentions": 2,
    "sources": [
-    "https://github.com/andrewyng/openworker"
+    "https://github.com/andrewyng/openworker",
+    "https://github.com/trending"
    ],
    "note": "デスクトップ AI 同僚アプリ＋Harness SDK（MIT）。GitHub Trending。"
   },
@@ -3942,8 +3946,8 @@
    "kind": "agent-skill",
    "status": "candidate",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "mentions": 2,
+   "last_seen": "2026-12-09",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -4002,12 +4006,96 @@
    "kind": "dev-tool",
    "status": "candidate",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "mentions": 1,
+   "last_seen": "2026-12-09",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
    "note": "コーディングエージェント向け Chrome DevTools MCP。GitHub Trending"
+  },
+  {
+   "name": "Interoperable Context（OpenAI/MS/NVIDIA/Notion）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "mentions": 1,
+   "sources": [
+    "https://interoperable-context.org/letter"
+   ],
+   "note": "2026-12-09 号で収録"
+  },
+  {
+   "name": "ハーネスの削減（Unhobbling / prompt-audit, Anthropic）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "mentions": 1,
+   "sources": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/"
+   ],
+   "note": "2026-12-09 号で収録"
+  },
+  {
+   "name": "ツールの引き算（Specialize by Subtraction, arXiv 2612.08852）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.08852"
+   ],
+   "note": "2026-12-09 号で収録"
+  },
+  {
+   "name": "Claude 暗号解読研究の利用禁止",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "mentions": 1,
+   "sources": [
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+   ],
+   "note": "2026-12-09 号で収録"
+  },
+  {
+   "name": "DMA クラウドゲートキーパー（AWS / Azure）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "mentions": 1,
+   "sources": [
+    "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+   ],
+   "note": "2026-12-09 号で収録"
+  },
+  {
+   "name": "Workload authorization grants（Claude Managed Agents）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "mentions": 1,
+   "sources": [
+    "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants"
+   ],
+   "note": "2026-12-09 号で収録"
+  },
+  {
+   "name": "gh secure（GitHub Security Lab）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "mentions": 1,
+   "sources": [
+    "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+   ],
+   "note": "2026-12-09 号で収録"
   }
  ]
 }
