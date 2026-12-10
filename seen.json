@@ -1715,6 +1715,61 @@
    "date": "2026-12-10",
    "key": "linear-agents-platform-skip-no-date",
    "url": "https://linear.app/agents"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "claude-enterprise-project-tags",
+   "url": "https://platform.claude.com/docs/en/manage-claude/project-tags"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "github-may-2026-incident-nx-console",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "latent-space-decision-models-security",
+   "url": "https://latent.space/p/decision-models-security/"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "arxiv-six-pitfalls-agent-cost",
+   "url": "https://arxiv.org/abs/2612.15434"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "kpmg-sakana-coffeebench-v2",
+   "url": "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kpmg-sakana-ai-coffee-bench.html"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "gemini-transcribe-1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "openai-water-electricity-per-query",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "arxiv-remit-skill-rules",
+   "url": "https://arxiv.org/abs/2612.14628"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "arxiv-minimax-code-skip-date",
+   "url": "https://arxiv.org/abs/2612.13801"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "arxiv-git-signoff-skip-date",
+   "url": "https://arxiv.org/abs/2612.13894"
+  },
+  {
+   "date": "2026-12-11",
+   "key": "nist-si-rmf-draft-skip",
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
   }
  ]
 }

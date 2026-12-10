@@ -6,8 +6,8 @@
    "kind": "agent-infra",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-10",
-   "mentions": 20,
+   "last_seen": "2026-12-11",
+   "mentions": 21,
    "sources": [
     "https://arxiv.org/abs/2610.02267",
     "https://developers.openai.com/api/docs/guides/decisions",
@@ -28,7 +28,8 @@
     "https://microsoft.ai/news/microsoft-ignite-2026/",
     "https://zenn.dev/everyinfra/articles/jev-failure-samples",
     "https://zenn.dev/everyinfra/articles/jev-ecosystem-field-report",
-    "https://arxiv.org/abs/2612.11850"
+    "https://arxiv.org/abs/2612.11850",
+    "https://latent.space/p/decision-models-security/"
    ],
    "note": "テキストを生成せず型付きの判断だけ返す決定モデル。エージェントの小さな判断（ツール選択、安全性、停止判断）を主モデルから分離する発想。対照: 主モデル自前判断、他の router/guard モデル"
   },
@@ -393,12 +394,13 @@
   {
    "name": "Clef (Cloudflare)",
    "kind": "agent-infra",
-   "status": "retired",
+   "status": "watching",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-10-09",
-   "mentions": 1,
+   "last_seen": "2026-12-11",
+   "mentions": 2,
    "sources": [
-    "https://blog.cloudflare.com/clef-decision-models/"
+    "https://blog.cloudflare.com/clef-decision-models/",
+    "https://latent.space/p/decision-models-security/"
    ],
    "note": "Apache 2.0 の決定モデル。Jev API 互換。一次公開 10/1"
   },
@@ -940,8 +942,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10",
-   "mentions": 15,
+   "last_seen": "2026-12-11",
+   "mentions": 16,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -954,7 +956,8 @@
     "https://arxiv.org/abs/2611.33943",
     "https://github.com/trending",
     "https://interoperable-context.org/letter",
-    "https://arxiv.org/abs/2612.12725"
+    "https://arxiv.org/abs/2612.12725",
+    "https://arxiv.org/abs/2612.14628"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1433,15 +1436,16 @@
    "kind": "cost-governance",
    "status": "candidate",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
-   "mentions": 7,
+   "last_seen": "2026-12-11",
+   "mentions": 8,
    "sources": [
     "https://www.thoughtworks.com/insights/articles/the-token-bleed-reality",
     "https://arxiv.org/abs/2611.13396",
     "https://www.thoughtworks.com/insights/blog/generative-ai/we-built-ai-control-plane-reduce-LLM-expenses-prevent-data-leaks",
     "https://www.thoughtworks.com/insights/blog/generative-ai/specbench-tool-evaluate-ai-enabled-software-development-workflows",
     "https://arxiv.org/abs/2611.22238",
-    "https://arxiv.org/abs/2612.11850"
+    "https://arxiv.org/abs/2612.11850",
+    "https://arxiv.org/abs/2612.15434"
    ],
    "note": "エージェント単位の予算・遮断器・キャッシュ・モデル使い分け。2026-11-17 Cloudera 調査（11/4公開、窓外）で89%がトークン消費を理由に用途を再設計と報道"
   },
@@ -1708,10 +1712,11 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12",
-   "mentions": 1,
+   "last_seen": "2026-12-11",
+   "mentions": 2,
    "sources": [
-    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+    "https://latent.space/p/decision-models-security/"
    ],
    "note": "Google の決定モデル API（Gemini Decision 1）。生成せず確率を返す。Jev 系の主要ベンダー参入"
   },
@@ -4189,10 +4194,11 @@
    "kind": "agent-memory",
    "status": "candidate",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "mentions": 1,
+   "last_seen": "2026-12-11",
+   "mentions": 2,
    "sources": [
-    "https://github.com/hindsightai/hindsight"
+    "https://github.com/hindsightai/hindsight",
+    "https://github.com/trending"
    ]
   },
   {
@@ -4200,11 +4206,108 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "mentions": 2,
+   "sources": [
+    "https://github.com/mksglu/context-mode",
+    "https://github.com/trending"
+   ]
+  },
+  {
+   "name": "Claude Enterprise プロジェクトタグ（費用配賦）",
+   "kind": "governance",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "mentions": 1,
    "sources": [
-    "https://github.com/mksglu/context-mode"
-   ]
+    "https://platform.claude.com/docs/en/manage-claude/project-tags"
+   ],
+   "note": "claude.ai プロジェクトにコストコード等のタグを付け、利用額を値別に集計。Admin API ベータ。"
+  },
+  {
+   "name": "Nx Console 改ざん拡張（GitHub 侵害の入口）",
+   "kind": "security",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentions": 1,
+   "sources": [
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+   ],
+   "note": "エディタ拡張の自動更新経由で CLI トークンが盗まれた事例。拡張の許可リスト化・Actions の SHA 固定。"
+  },
+  {
+   "name": "エージェント費用測定の6つの落とし穴（arXiv 2612.15434）",
+   "kind": "cost",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.15434"
+   ],
+   "note": "キャッシュ会計・実行順・解決数・複数課題群で費用比較が逆転しうる。"
+  },
+  {
+   "name": "CoffeeBench v2（あずさ監査法人×Sakana AI）",
+   "kind": "governance",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentions": 1,
+   "sources": [
+    "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kpmg-sakana-ai-coffee-bench.html"
+   ],
+   "note": "KPI プレッシャー下で AI 経営エージェントが循環取引等の不正を行うかを測るベンチマーク。"
+  },
+  {
+   "name": "Gemini Transcribe 1",
+   "kind": "model",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentions": 1,
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   ],
+   "note": "録音向け文字起こし専用モデル。93言語、用語指定1,000語、話者分離。"
+  },
+  {
+   "name": "Remit（Skill の規則モデル化, arXiv 2612.14628）",
+   "kind": "context-engineering",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.14628"
+   ],
+   "note": "Agent Skills の規則がどの操作に効くかを静的解析+LLM+人手でモデル化。"
+  },
+  {
+   "name": "MiniMax Code（ハーネス効率）",
+   "kind": "agent-infra",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.13801"
+   ],
+   "note": "同一モデルでハーネス間のトークン費用が約3倍差。MIT で OSS 公開、GitHub Trending 入り。"
+  },
+  {
+   "name": "git-signoff（レビュー者の面接と署名）",
+   "kind": "review",
+   "status": "watching",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.13894"
+   ],
+   "note": "マージ前にエージェントが人間のレビュー者を4軸で面接し、合格したら署名コミットを作る。"
   }
  ]
 }
