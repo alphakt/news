@@ -1770,6 +1770,41 @@
    "date": "2026-12-11",
    "key": "nist-si-rmf-draft-skip",
    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "openai-gpt-6.3-astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "arxiv-when-the-gate-fails-pretool",
+   "url": "https://arxiv.org/abs/2612.16477"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "openai-mozilla-gpt-6-cyber-146-bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "thoughtworks-mcp-code-mode-over-sdk",
+   "url": "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "google-synthid-detector-c2pa-verify-ai-api",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "cloudflare-security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "arxiv-london-insurance-sdlc-skip-date",
+   "url": "https://arxiv.org/abs/2612.15607"
   }
  ]
 }

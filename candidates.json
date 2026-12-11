@@ -60,8 +60,8 @@
    "kind": "knowledge",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-07",
-   "mentions": 7,
+   "last_seen": "2026-12-12",
+   "mentions": 8,
    "sources": [
     "https://cognition.com/agent-memory-repo",
     "https://github.com/AgentMemoryRepo/agentmemoryrepo",
@@ -71,7 +71,8 @@
     "https://www.thoughtworks.com/insights/blog/generative-ai/understanding-context-development-lifecycle",
     "https://www.langchain.com/blog/wiki-memory",
     "https://aaif.io/blog/karpathys-llm-wiki-as-agent-memory",
-    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "https://langchain.com/blog/wiki-memory"
    ],
    "note": "LLM が一次資料から wiki を継続的に編集・維持する知識蓄積の方式。対照: Obsidian+agent、各社 memory 機能"
   },
@@ -942,8 +943,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-11",
-   "mentions": 16,
+   "last_seen": "2026-12-12",
+   "mentions": 17,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -957,7 +958,8 @@
     "https://github.com/trending",
     "https://interoperable-context.org/letter",
     "https://arxiv.org/abs/2612.12725",
-    "https://arxiv.org/abs/2612.14628"
+    "https://arxiv.org/abs/2612.14628",
+    "https://github.com/cloudflare/security-audit-skill"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1912,11 +1914,12 @@
    "kind": "agent-infra",
    "status": "watching",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-18",
-   "mentions": 2,
+   "last_seen": "2026-12-12",
+   "mentions": 3,
    "sources": [
     "https://code.claude.com/docs/en/code-mode",
-    "https://arxiv.org/abs/2611.19123"
+    "https://arxiv.org/abs/2611.19123",
+    "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk"
    ],
    "note": "Claude が JavaScript を書いて複数ツール呼び出しを1ステップで実行する実験機能（v2.1.323）。auto モードの審査単位がコード全体になる。対照: 通常のツール呼び出し、MCP の code execution / 2026-11-18: 独立した検証論文（arXiv 2611.19123、コードモードでトークン70〜90%減、決定層の上積みは未確認）により昇格"
   },
@@ -2326,10 +2329,11 @@
    "kind": "model",
    "status": "candidate",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-18",
-   "mentions": 1,
+   "last_seen": "2026-12-12",
+   "mentions": 2,
    "sources": [
-    "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
    ],
    "note": "Astra: gpt-6.2-astra、入力$8／出力$40（100万トークン）、27.2万トークン超で単価上昇。Sol と発表記事は未検証（openai.com 403）"
   },
@@ -4194,8 +4198,8 @@
    "kind": "agent-memory",
    "status": "candidate",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
-   "mentions": 2,
+   "last_seen": "2026-12-12",
+   "mentions": 3,
    "sources": [
     "https://github.com/hindsightai/hindsight",
     "https://github.com/trending"
@@ -4206,8 +4210,8 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
-   "mentions": 2,
+   "last_seen": "2026-12-12",
+   "mentions": 3,
    "sources": [
     "https://github.com/mksglu/context-mode",
     "https://github.com/trending"
@@ -4308,6 +4312,73 @@
     "https://arxiv.org/abs/2612.13894"
    ],
    "note": "マージ前にエージェントが人間のレビュー者を4軸で面接し、合格したら署名コミットを作る。"
+  },
+  {
+   "name": "GPT-6.3 Astra（persistent mode）",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+   ]
+  },
+  {
+   "name": "プレツールゲートの故障時挙動（fail-open）",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.16477"
+   ]
+  },
+  {
+   "name": "GPT-6 Cyber 脆弱性探索（Mozilla 事例）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/business/customer-stories/mozilla-firefox-security"
+   ]
+  },
+  {
+   "name": "MCP Code Mode over SDK（Thoughtworks）",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "mentions": 1,
+   "sources": [
+    "https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk"
+   ]
+  },
+  {
+   "name": "Verify AI API（Google Cloud）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "mentions": 1,
+   "sources": [
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+   ]
+  },
+  {
+   "name": "cloudflare/security-audit-skill",
+   "kind": "tool",
+   "status": "candidate",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/cloudflare/security-audit-skill"
+   ]
   }
  ]
 }

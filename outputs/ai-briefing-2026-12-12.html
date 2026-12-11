@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月12日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月12日（土）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。すぐ動く必要があるのは2件。OpenAI の新しい主力モデル GPT-6.3 Astra が ChatGPT・Codex・API で使えるようになった件（価格は据え置き）。エージェントの「実行前チェック」（PreToolUse フック等）が落ちたとき、ハーネスによって通すか止めるかがばらばらだと実測した論文。ほかに、Mozilla が GPT-6 Cyber で Firefox のバグ146件を見つけた手順、Thoughtworks の「MCP Code Mode を SDK の上に作る」実験、Google の AI 生成物判定 API の正式提供を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>OpenAI、新しい主力モデル「GPT-6.3 Astra」を公開——API 価格は GPT-6.2 Astra と同じ、ChatGPT の利用枠は3倍、音声・動画を直接読み、数時間〜1日超かけて1件を解く「persistent mode」を追加</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">OpenAI は12月11日（米国時間）、GPT-6.3 Astra を発表した。ChatGPT と Codex では Plus・Pro・Business・Edu・Enterprise に順次提供し、Plus・Pro・Business の利用枠は 6.2 の3倍。API 名は <code>gpt-6.3-astra</code> で、100万トークンあたり入力8ドル・キャッシュ0.40ドル・出力40ドルと据え置き。コンテキストは約105万トークンだが、入力27.2万トークン超はリクエスト全体が長文料金（入力16ドル・出力60ドル）になる。音声と動画を文字起こしやコマ抜きを経ずに直接読み、Codex と Responses API では1件に数時間〜1日超かける persistent mode を使える。Terminal-Bench 4.1 は67.3%、API の応答速度は25%向上。</p>
+      <ul class="sowhat"><li><b>DEV</b>価格が同じなので、6.2 を使っている箇所はモデル名の差し替えで試せる。ただし長い入力を投げる処理は27.2万トークンの境目で費用が倍近くになる。</li><li><b>CONSULT</b>「動画をそのまま読める」「法務・財務の評価が大きく伸びた」は顧客に聞かれる。数値は OpenAI 自身の発表なので、顧客データでの比較を提案材料にする。</li><li><b>PM</b>persistent mode は1件が1日超かかることがある。タスクの締め時間と費用上限を先に決めてから使わせる。</li></ul>
+      <div class="howto"><b>どう試す：</b>既存の 6.2 Astra 用の評価セット（社内の代表タスク10〜20件）でモデル名だけ <code>gpt-6.3-astra</code> に変えて流し、正答率・トークン数・所要時間を比べる。入力が27.2万トークンを超える処理がないかもログで確認する。</div>
+      <div class="source">出典：<a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI「Introducing GPT‑6.3 Astra」（2026-12-11）</a><a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra" target="_blank" rel="noopener">OpenAI API Docs「GPT-6.3 Astra」</a></div>
+      <div class="note">Batch は半額、fast モードは2倍。安全面では 6.2 と同じく Preparedness Framework のサイバー能力「Critical」区分で、一部の低深刻度評価では警告を越えて作業を続けやすくなったと OpenAI 自身が書いている。比較表の他社モデル（Claude Opus 5.5、Fable 5.2、Gemini 4 Neon）の数値も OpenAI の掲載値。</div>
+      <div class="comment"><b>コメント：</b>値上げなしで性能を上げる更新が続き、モデル選定は「一度決めて終わり」ではなく四半期ごとに評価をやり直す作業になった。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>エージェントの「実行前チェック」が落ちたら通すのか止めるのか——Claude Code・Codex CLI など8種で実測、4つの故障パターンは全ハーネスで100%素通り、同じガードでも攻撃成功率が50〜62.5ポイント違った</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月10日に arXiv に投稿された論文は、ツール呼び出しの前に許可・拒否を判定するフックやプラグイン（ゲート）自体が、落ちる・時間切れになる・壊れた出力を返す・起動しない、といった故障を起こしたときの挙動を調べた。対象は Claude Code、Codex CLI、Qwen Code、OpenCode など6種と、検証用の Kilo CLI・Factory Droid CLI。計1,498回の実行で、4つの故障パターンはどのハーネスでも100%そのまま実行された。残り4つはハーネス次第で、たとえばクラッシュは0%か100%、時間切れは「通す」「止める」「セッションが止まる」に分かれた。コンマ区切りの対象指定で止まったのは Claude Code だけ。同一のガードでも、ハーネスが違うだけで攻撃成功率に50〜62.5ポイントの差が出た。</p>
+      <ul class="sowhat"><li><b>DEV</b>「危険なコマンドはフックで止めている」は、フックが正常に動いたときだけの話。フックが例外で落ちた・時間切れになったときの挙動を自分の環境で試しておく。</li><li><b>PM</b>エージェントの安全対策を受け入れる際、「ガードの故障時にどうなるか」の試験を受け入れ基準に入れる。ハーネスを乗り換えると同じ設定でも挙動が変わる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>今使っている PreToolUse 等のフックに、わざと例外終了・無応答（タイムアウト超過）・空の出力をさせる版を用意し、危険なコマンド（例：<code>rm -rf</code> のダミー）が止まるかを確認する。素通りするなら、フック内で例外を捕まえて必ず「拒否」を返す作りに直す。</div>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.16477" target="_blank" rel="noopener">arXiv 2612.16477「When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents」（2026-12-10）</a></div>
+      <div class="note">著者1名による論文で所属の記載はない。論文はエージェント安全性の研究50本も調べ、実行ごとの所要時間・エラー・ツール履歴を公開していたのは AgentDojo だけだったとしている。その AgentDojo の約3.7万回の実行のうち0.85%が無効で、除くと21モデル中10〜14モデルの順位が入れ替わった。</div>
+      <div class="comment"><b>コメント：</b>Zenn でも PreToolUse／Stop フックの自作記事が毎日出ているが、「フックが壊れたとき」の設計まで書いたものはまだ少ない。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Mozilla、GPT-6 Cyber で Firefox のバグを約3週間で146件発見（うち高深刻度17件）——「クラッシュする再現コード」と別エージェントの検証を通った報告だけを人間が見る2段の関門</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">OpenAI は12月11日、Mozilla の事例を公開した。Mozilla は既存のファジング環境と Codex SDK の薄い Python ラッパーで、GPT-6 Cyber を使う脆弱性探索の仕組みを組んだ。脅威モデルの文書をもとに調べる箇所を選び、対象ごとに仮想マシン内のエージェントが仮説を立てて試す。報告は、Firefox をクラッシュさせる再現コードなど機械的な確認を通ったものだけが残り、次に別のエージェントが「最初のエージェントがコードを書き換えてクラッシュを作っていないか」を確かめ、深刻度を付ける。その後、ブラウザの技術者が修正の妥当性を確認し、別の技術者がレビューしてからマージする。約3週間で146件、うち高深刻度17件。</p>
+      <ul class="sowhat"><li><b>DEV</b>「機械的に確かめられる証拠」と「別エージェントによる検証」を人間の前に置く構成は、AI の報告が多すぎてレビューが詰まる問題への具体的な答えになる。</li><li><b>CONSULT</b>製造業や金融の顧客に AI による脆弱性診断を提案するとき、「誤検知をどう減らすか」の説明にこの2段の関門をそのまま使える。</li><li><b>PM</b>AI がバグを大量に見つけると、修正とレビューの工数が後ろで膨らむ。Mozilla は2026年の修正件数が前年の約8倍になったとしている。</li></ul>
+      <div class="source">出典：<a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">OpenAI「How Mozilla used GPT-6 Cyber to find 146 Firefox bugs」（2026-12-11）</a></div>
+      <div class="note">誤検知率の具体的な数値は示されていない。GPT-6 Cyber の利用条件（誰が使えるか）もこの事例には書かれていない。過去の高深刻度バグ由来の198対象で「似たバグ」を探した結果、新たに14件（うち高深刻度3件）が見つかった。</div>
+      <div class="comment"><b>コメント：</b>発見数より、技術者の指摘をエージェントへの指示に戻し続ける運用の方が他社にも真似しやすい部分だ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Thoughtworks、MCP の「Code Mode」を SDK の上に作る実験を公開——通常の MCP より費用約75%減・ツール呼び出し約73%減、ただし数回で終わる単純な作業では逆に約80%高くつく</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Thoughtworks の研究チームは12月11日、エージェントに「使える操作を探す」と「コードを実行する」の2つの道具だけを渡し、エージェントが書いたスクリプトで処理をまとめて実行させる Code Mode を検証した。13個の型付きメソッドを持つ Python SDK を先に作り、MCP サーバーは検索と実行だけを公開する薄い層にした。複数段階の質問3問で、通常の MCP と比べ費用約75%減、ツール呼び出し約73%減、会話に戻るデータ量約98%減。既存の MCP サーバーの上に Code Mode を載せた場合と比べても費用約46%減だった。一方、数回の呼び出しで済む単純な作業では約80%高かった。</p>
+      <ul class="sowhat"><li><b>DEV</b>社内 API をエージェントに渡すなら、MCP ツールを1つずつ並べるより「型と説明の充実した SDK＋検索・実行の2ツール」の方が大量データの処理で効く。単純な問い合わせは従来の呼び出しのままにする。</li><li><b>PM</b>エージェント連携の費用見積もりは、作業の種類（データを大量に触るか）で方式を分けて見積もる。一律の方式では費用が逆転する場合がある。</li></ul>
+      <div class="source">出典：<a href="https://www.thoughtworks.com/insights/blog/generative-ai/from-calling-tools-to-writing-scripts--mcp-code-mode-over-an-sdk" target="_blank" rel="noopener">Thoughtworks「From calling tools to writing scripts: MCP Code Mode over an SDK」（2026-12-11）</a></div>
+      <div class="note">検証環境は模擬サービスで、遅延や正答率の数値は示されていない。スクリプトは NVIDIA の OSS「OpenShell」のサンドボックスで動かし、「全ビルドを削除して」という指示はサンドボックス外のポリシーで止まった。</div>
+      <div class="comment"><b>コメント：</b>Code Mode の効果は「データをどれだけ会話に戻さずに済むか」で決まるという、使いどころの線引きが数字で示された。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>Google、SynthID Detector で C2PA の「コンテンツクレデンシャル」も確認可能に——画像の AI 生成判定と C2PA 確認をまとめた「Verify AI API」を Google Cloud で正式提供</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Google は12月10日、AI 生成物の判定ツール SynthID Detector を更新し、アップロードした画像・動画・音声について、SynthID の電子透かしに加えて C2PA のコンテンツクレデンシャル（来歴情報）も確認できるようにしたと発表した。SynthID の透かしは Google のほか OpenAI、NVIDIA、Kakao、Apple、新たに加わった HeyGen の生成物に入る。あわせて、C2PA の確認と広い範囲の AI 画像検出を1つにまとめた Verify AI API を Google Cloud で正式提供した。現時点で対象は画像のみ。価格や提供地域は発表文に書かれていない。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>メディア・広告・EC の顧客から「投稿画像が AI 生成か確認したい」と聞かれたとき、クラウドの API として組み込める選択肢が1つ増えた。透かしのない他社モデルの生成物まで判定できるかは別途確認が要る。</li></ul>
+      <div class="source">出典：<a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener">Google Blog「New updates to SynthID Detector」（2026-12-10）</a></div>
+      <div class="comment"><b>コメント：</b>「透かし」と「来歴情報」の2本立てが業界の標準になりつつあり、判定の仕組みを自前で作る理由は減っている。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>GitHub Trending に Cloudflare の <code>security-audit-skill</code>（MIT）が入った。Claude Code・Codex・OpenCode 向けのセキュリティ監査 skill で、作者自身が「高深刻度はほぼ本物、中・低は約半分がノイズ」「1回の実行では複数回分の約半分しか見つからない」「中規模リポジトリで約17〜51ドル」と書いている（<a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">GitHub</a>、公開日は確認できず）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：GPT-6.3 Astra（persistent mode）、プレツールゲートの故障時の挙動（arXiv 2612.16477）、GPT-6 Cyber の脆弱性探索（Mozilla 事例）、MCP Code Mode over SDK（Thoughtworks）、Verify AI API（Google Cloud）、cloudflare/security-audit-skill。</li>
+      <li>再言及：Claude Code Code Mode（Code Mode という考え方）、Agent Skills、hindsightai/hindsight・mksglu/context-mode（3日連続で Trending）、LLM-maintained wiki（主題検索で再出現）。</li>
+      <li>見送り：Claude Duet の待機リスト撤廃・日本提供は Anthropic の一次情報で確認できず。ロンドン保険市場の開発プロセス再構築の事例論文（arXiv 2612.15607）は投稿が12月9日で48時間を超えるため本文に入れず。日立と Sakana AI の提携は一次情報を取得できず。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
