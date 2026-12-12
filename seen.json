@@ -1805,6 +1805,36 @@
    "date": "2026-12-12",
    "key": "arxiv-london-insurance-sdlc-skip-date",
    "url": "https://arxiv.org/abs/2612.15607"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "cloudflare-clef-2",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "ubie-claude-code-pr-review-7-practices",
+   "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "hf-swarms-part2-matched-budget",
+   "url": "https://huggingface.co/blog/training-swarms-part-2"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "line-works-aistudio-pricing-2026-12",
+   "url": "https://prtimes.jp/main/html/rd/p/000000571.000020202.html"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "arxiv-vibe-to-verified-nano-vllm-skip-date",
+   "url": "https://arxiv.org/abs/2612.16993"
+  },
+  {
+   "date": "2026-12-13",
+   "key": "claude-duet-waitlist-lifted-skip-date",
+   "url": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted"
   }
  ]
 }

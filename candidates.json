@@ -6,8 +6,8 @@
    "kind": "agent-infra",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-11",
-   "mentions": 21,
+   "last_seen": "2026-12-13",
+   "mentions": 22,
    "sources": [
     "https://arxiv.org/abs/2610.02267",
     "https://developers.openai.com/api/docs/guides/decisions",
@@ -29,7 +29,8 @@
     "https://zenn.dev/everyinfra/articles/jev-failure-samples",
     "https://zenn.dev/everyinfra/articles/jev-ecosystem-field-report",
     "https://arxiv.org/abs/2612.11850",
-    "https://latent.space/p/decision-models-security/"
+    "https://latent.space/p/decision-models-security/",
+    "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
    ],
    "note": "テキストを生成せず型付きの判断だけ返す決定モデル。エージェントの小さな判断（ツール選択、安全性、停止判断）を主モデルから分離する発想。対照: 主モデル自前判断、他の router/guard モデル"
   },
@@ -60,8 +61,8 @@
    "kind": "knowledge",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-12",
-   "mentions": 8,
+   "last_seen": "2026-12-13",
+   "mentions": 9,
    "sources": [
     "https://cognition.com/agent-memory-repo",
     "https://github.com/AgentMemoryRepo/agentmemoryrepo",
@@ -397,13 +398,14 @@
    "kind": "agent-infra",
    "status": "watching",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-11",
-   "mentions": 2,
+   "last_seen": "2026-12-13",
+   "mentions": 3,
    "sources": [
     "https://blog.cloudflare.com/clef-decision-models/",
-    "https://latent.space/p/decision-models-security/"
+    "https://latent.space/p/decision-models-security/",
+    "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
    ],
-   "note": "Apache 2.0 の決定モデル。Jev API 互換。一次公開 10/1"
+   "note": "Apache 2.0 の決定モデル。Jev API 互換。一次公開 10/1。12/11 Clef 2（Qwen4 系 MoE、同価格、ID 変更で移行）"
   },
   {
    "name": "Claude Managed Agents 定時エージェント（daily-brief）",
@@ -4210,8 +4212,8 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-12",
-   "mentions": 3,
+   "last_seen": "2026-12-13",
+   "mentions": 4,
    "sources": [
     "https://github.com/mksglu/context-mode",
     "https://github.com/trending"
@@ -4374,10 +4376,66 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
+   "mentions": 2,
+   "sources": [
+    "https://github.com/cloudflare/security-audit-skill",
+    "https://github.com/trending"
+   ]
+  },
+  {
+   "name": "gh stack (GitHub)",
+   "kind": "tool",
+   "status": "candidate",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
    "mentions": 1,
    "sources": [
-    "https://github.com/cloudflare/security-audit-skill"
+    "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868"
+   ]
+  },
+  {
+   "name": "PR 本文6見出しテンプレート（Ubie）",
+   "kind": "review",
+   "status": "candidate",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "mentions": 1,
+   "sources": [
+    "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868"
+   ]
+  },
+  {
+   "name": "同予算多数決を基準線にするマルチエージェント評価（HF swarms）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "mentions": 1,
+   "sources": [
+    "https://huggingface.co/blog/training-swarms-part-2"
+   ]
+  },
+  {
+   "name": "LINE WORKS AiStudio",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "mentions": 1,
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000571.000020202.html"
+   ]
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/DietrichGebert/ponytail"
    ]
   }
  ]

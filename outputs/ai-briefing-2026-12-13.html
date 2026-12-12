@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月13日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月13日（日）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は4件。週末で大きな発表は少なめ。すぐ試せるのは2件。Cloudflare が判断専用モデルの第2世代「Clef 2」を同じ価格で出した件（モデル ID を変えるだけで移行できる）。Ubie の開発者が「Claude Code が1日数十本作る PR を人間がどう読むか」の工夫を7つにまとめた発表。ほかに、エージェント同士に会話させると本当に得かを同じ予算で比べた Hugging Face の実験、LINE WORKS の生成AI基盤の料金改定。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Cloudflare、判断専用モデル「Clef 2」を Workers AI で公開——価格は初代と同じ（入力100万トークン0.24ドル・出力無料）、典型的な応答は約100ミリ秒、移行はモデル ID の変更だけ</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Cloudflare は12月11日、文章を生成せず「はい／いいえ」「どれを選ぶか」「点数」だけを返す判断専用モデルの第2世代 Clef 2 を公開した。テキスト・JSON・最大32枚の画像を読み、1回のリクエストで最大64問に答える。土台は Qwen4 系の MoE モデルで、典型的な応答時間は約100ミリ秒、長い入力では初代より最大2.7倍速い。料金は入力100万トークンあたり0.24ドル、出力は無料で初代と同額。重みは Apache 2.0 で Hugging Face に公開。Cloudflare の比較では Jev 1.14 を候補一覧のすべてのベンチマークで上回ったが、ツール検索（ToolRet）では Baseten Bison 1 に負けている。質問の形式・64問の上限・応答形式は変わらず、モデル ID を <code>@cf/cloudflare/clef-2</code> に変えれば移行できる。音声・動画は別モデルの Clef-omni を使う。</p>
+      <ul class="sowhat"><li><b>DEV</b>エージェントの「このツール呼び出しを通すか」「問い合わせをどこに回すか」を大きなモデルに聞いている箇所は、同じ料金のまま精度の高い判断モデルに置き換えられる候補になった。</li><li><b>PM</b>出力が無料で応答が約100ミリ秒なので、判断を全件に挟んでも費用と待ち時間の見積もりが立てやすい。ただしベンチマークは Cloudflare 自身の比較なので、自社データでの確認を見積もりに入れておく。</li></ul>
+      <div class="howto"><b>どう試す：</b>初代 Clef か他の判断モデルを使っているなら、手元の判断ログから正解付きの50〜100件を取り出し、モデル ID だけ <code>@cf/cloudflare/clef-2</code> に変えて正答率と応答時間を比べる。Cloudflare 自身も「応答時間は入力長・質問数・負荷で変わるので自分の作業で測ること」と書いている。</div>
+      <div class="source">出典：<a href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/" target="_blank" rel="noopener">Cloudflare Changelog「Clef 2 on Workers AI」（2026-12-11）</a></div>
+      <div class="comment"><b>コメント：</b>判断モデルは Jev・Clef・Bison と選択肢が増え、価格ではなく「自社の判断データでどれが当たるか」で選ぶ段階に入った。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Ubie の開発者、「Claude Code が1人1日数十本作る PR」を人間が読むための工夫を7つ公開——PR を関心ごとに分けて積む、同じ指摘は lint に変える、本文は6見出し・約40行まで、画面の録画を必ず添える</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Ubie のスタッフプロダクトエンジニア鹿野壮氏が12月12日の Zennfes Autumn 2026 で発表した資料。AI エージェントで1人が1日数十本の PR を作るのが普通になり、全部を理解しようとすると時間が足りず、読まずに通すと障害時の責任が宙に浮く、という問題から出発する。工夫は7つ。①文書や PR から解説動画を作る自作 skill で全体を先に掴む。②<code>gh stack</code> で PR を関心ごとに分けて鎖状に積み、まとめてリベースする。③何度も言う指摘（例：barrel ファイルを作らない）は AGENTS.md ではなく ESLint のルールにする（AI は指示を守らないことがあるが lint は毎回効く）。④PR 本文を Why／What changed／Scope／Tradeoffs／Blast Radius／Verification の6見出し・約40行に固定する。⑤画面の変更は録画・スクリーンショットを Verification に添える。⑥Claude Projects を作業の拠点にする。⑦人が読む日本語は AI の文をそのまま流さない。</p>
+      <ul class="sowhat"><li><b>DEV</b>「AGENTS.md に書いても守られない指摘は lint に移す」は今日から自分のリポジトリで始められる。CLAUDE.md を太らせる前にまず検討したい。</li><li><b>PM</b>AI 導入後の詰まりは書く工程ではなくレビュー工程に移る。PR の型（6見出し・40行）と録画の添付をチームの完了条件にすれば、レビュー時間の見積もりが安定する。</li></ul>
+      <div class="howto"><b>どう試す：</b>リポジトリの PR テンプレートを上の6見出しに差し替え、エージェントにも「本文は40行以内、ログや長い表は本文の外へ」と指示する。直近1か月のレビューコメントから3回以上出た指摘を拾い、lint ルールにできるものを1つ選んで入れる。</div>
+      <div class="source">出典：<a href="https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868" target="_blank" rel="noopener">Speaker Deck「Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤」（鹿野壮、2026-12-12 発表）</a></div>
+      <div class="note">ヘルステック・フィンテックの経験から「AI の出力を確かめずに渡すだけの人（ミートプロキシ）にはならない」という立場で書かれている。紹介されている pstack・yomiyasu などは発表者の環境の道具で、効果の数値は示されていない。</div>
+      <div class="comment"><b>コメント：</b>「人間のレビューを残す」と決めたチームが次に要るのは気合いではなく PR の型と機械的な関門で、この資料はその実例集として使える。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>エージェント同士に会話させると得か——Hugging Face が同じトークン予算で比較、全員が同じ情報を見る作業では掲示板や討論は「4体が別々に解いて多数決」に勝てず、情報を分けて読む作業では勝った</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Hugging Face は12月11日、エージェントの群れ（swarm）を作る連載の第2回を公開した。1体が全予算を使う、4体が別々に解いて多数決、4体が予算の一部で共有の掲示板に書き込んでから多数決、の3方式を同じ予算で比べた。全員が同じ入力を見る複数のベンチマークでは、討論・掲示板・取りまとめ役のいずれも多数決と同等か下回った。一方、1体では読み切れない量の文書を分担する作業（DocSweep）では、読む範囲を分けたチームが同予算の pass@n を上回った。HiddenBench では素の掲示板が36.9%と多数決以下だったが、事実だけを転送する方式は95.9%に達した。著者は「事実だけを書ける掲示板をソフトウェアで強制する」「必ず同予算の多数決・pass@n と比べる」ことを勧めている。</p>
+      <ul class="sowhat"><li><b>DEV</b>マルチエージェント構成を組む前に「同じ予算で別々に解かせて多数決」を基準線として測る。勝てないなら会話の仕組みは費用を増やすだけになる。</li><li><b>PM</b>「エージェントを増やせば良くなる」という提案を受けたら、作業が情報を分担できる形かどうかを先に確認する。同じ資料を全員が読む作業なら投資効果は薄い。</li></ul>
+      <div class="source">出典：<a href="https://huggingface.co/blog/training-swarms-part-2" target="_blank" rel="noopener">Hugging Face Blog「Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?」（2026-12-11）</a></div>
+      <div class="note">ノート PC で Qwen3-4B を使う60問の追試手順も公開されている。掲示板を見えなくすると点数が多数決並みに戻ったため、効いているのは「書くこと」ではなく「読むこと」だとしている。</div>
+      <div class="comment"><b>コメント：</b>マルチエージェントの評価で「同予算の多数決」を比較対象に入れていない社内資料は多く、この基準線は提案書のチェック項目にそのまま使える。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>LINE WORKS、生成AI基盤「LINE WORKS AiStudio」の料金を3プランに刷新——最小のチームプランは人数に関係なく組織単位で月9,800円（税別）から、GPT と Gemini を選択可能に</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span></div>
+      <p class="detail">LINE WORKS は12月11日、生成AI プラットフォーム「LINE WORKS AiStudio」の料金プランを「チーム」「ビジネス」「エンタープライズ」の3つに刷新したと発表した。チームプランはユーザー数に関わらず企業・組織単位で月額9,800円（税別）から使える。どのプランでも試用として1,000万トークンと10GB のストレージが付く。追加トークンは500万トークン（約700回の質問分）で、年契約の月払いが月4,500円、月契約が月5,000円、1か月だけの追加が5,500円（いずれも税別）。あわせて、画像生成や文章の言い換えを集めた AI ツールメニュー、AI チャットへの画像アップロード、OpenAI の GPT と Google の Gemini からのモデル選択、LINE WORKS Drive のフォルダや掲示板・ノートの添付ファイルへの接続拡大も加えた。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>LINE WORKS を使う中小企業・店舗・現場系の顧客にとって、ID 単位の課金ではない月1万円弱の入口ができた。「社内の生成AIをまず小さく試したい」という相談の選択肢に入る。</li></ul>
+      <div class="source">出典：<a href="https://prtimes.jp/main/html/rd/p/000000571.000020202.html" target="_blank" rel="noopener">LINE WORKS プレスリリース「生成AIプラットフォーム『LINE WORKS AiStudio』が料金プランを刷新」（2026-12-11）</a></div>
+      <div class="note">ビジネス・エンタープライズの価格と含まれるトークン量は本文になく画像のみで、本簡報では確認できていない。提案に使う前に公式の料金表で確かめること。</div>
+      <div class="comment"><b>コメント：</b>人数ではなく組織とトークン量で課金する形は国内の業務チャット系でも広がっており、見積もりの単位を「ID 数」から「質問回数」に切り替える準備が要る。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>GitHub Trending で、コーディングエージェントのツール出力を文脈に入れず SQLite の全文検索で引かせる <code>mksglu/context-mode</code> が4日連続、Cloudflare の <code>security-audit-skill</code> が2日連続で上位。新顔は「要らないコードを書かせない」指示集の <code>DietrichGebert/ponytail</code>（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：gh stack（PR の積み重ね）、PR 本文の6見出しテンプレート（Ubie）、同予算の多数決を基準線にするマルチエージェント評価（Hugging Face）、LINE WORKS AiStudio、DietrichGebert/ponytail。</li>
+      <li>再言及：Clef（第2世代 Clef 2 を公開）、Jev（Clef 2 の比較対象）、mksglu/context-mode・cloudflare/security-audit-skill（Trending 継続）、LLM-maintained wiki（主題検索で再出現、新しい一次情報はなし）。</li>
+      <li>見送り：Claude Duet の待機リスト撤廃は米国時間12月10日の発表で48時間の境界外かつ既収録の候補。nano-vLLM の「人間が設計・AI が証明を下書き・人間が監査」論文（arXiv 2612.16993）は投稿が12月10日で48時間超。日立と Sakana AI の提携は一次情報が取れず、内容も検討段階。「Search smuggling」の記事は取得できず（503）。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
