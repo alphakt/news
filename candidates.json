@@ -82,8 +82,8 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-10",
-   "mentions": 21,
+   "last_seen": "2026-12-14",
+   "mentions": 22,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -105,7 +105,8 @@
     "https://zenn.dev/genda_jp/articles/8b0774f25f12a6",
     "https://zenn.dev/murzim/articles/66cdfb591618ef",
     "https://qiita.com/takamins/items/e1ceeb68d70daa7f216d",
-    "https://arxiv.org/abs/2612.12229"
+    "https://arxiv.org/abs/2612.12229",
+    "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -945,8 +946,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-12",
-   "mentions": 17,
+   "last_seen": "2026-12-14",
+   "mentions": 18,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -961,7 +962,8 @@
     "https://interoperable-context.org/letter",
     "https://arxiv.org/abs/2612.12725",
     "https://arxiv.org/abs/2612.14628",
-    "https://github.com/cloudflare/security-audit-skill"
+    "https://github.com/cloudflare/security-audit-skill",
+    "https://zenn.dev/kauche/articles/8bf74bb1e73085"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1255,7 +1257,7 @@
   {
    "name": "CopilotKit/OpenBot",
    "kind": "agent-product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-31",
    "last_seen": "2026-11-13",
    "mentions": 2,
@@ -1637,7 +1639,7 @@
   {
    "name": "Claude Fable 5.2 / Mythos 5.2",
    "kind": "model",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
    "mentions": 1,
@@ -1649,7 +1651,7 @@
   {
    "name": "AI FinOps（KPMG ジャパン）",
    "kind": "consulting-service",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
    "mentions": 1,
@@ -1674,7 +1676,7 @@
   {
    "name": "エージェントの脱線（agent distraction, Google）",
    "kind": "research",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
    "mentions": 1,
@@ -1686,7 +1688,7 @@
   {
    "name": "1,000体エージェントチームの安全境界（Anthropic）",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-11",
    "mentions": 1,
@@ -1727,7 +1729,7 @@
   {
    "name": "Kiro Approve for me",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
    "mentions": 1,
@@ -1752,7 +1754,7 @@
   {
    "name": "tests as data（顧客テストのデータ化）",
    "kind": "practice",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
    "mentions": 1,
@@ -1764,7 +1766,7 @@
   {
    "name": "トークン消費量の指標化（JetBrains 研究）",
    "kind": "pm-metric",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
    "mentions": 1,
@@ -1776,7 +1778,7 @@
   {
    "name": "AI 制御プレーン Heimdall (Thoughtworks)",
    "kind": "cost-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
    "mentions": 1,
@@ -1788,7 +1790,7 @@
   {
    "name": "Claude Sheets / Whiteboards / Data",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-12",
    "mentions": 1,
@@ -1829,7 +1831,7 @@
   {
    "name": "生成用語集（Generated Glossary, Fowler）",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "mentions": 1,
@@ -1841,7 +1843,7 @@
   {
    "name": "フォーティエンス AIガバナンス診断",
    "kind": "competitor-service",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "mentions": 1,
@@ -1853,7 +1855,7 @@
   {
    "name": "Linear BYOK（コーディングセッション）",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "mentions": 1,
@@ -1878,7 +1880,7 @@
   {
    "name": "常駐エージェントの保護（OpenAI / OpenClaw）",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "mentions": 1,
@@ -1902,7 +1904,7 @@
   {
    "name": "Claude Managed Agents セルフホスト",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-13",
    "mentions": 1,
@@ -4210,10 +4212,10 @@
   {
    "name": "mksglu/context-mode",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "watching",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
-   "mentions": 4,
+   "last_seen": "2026-12-14",
+   "mentions": 5,
    "sources": [
     "https://github.com/mksglu/context-mode",
     "https://github.com/trending"
@@ -4376,8 +4378,8 @@
    "kind": "tool",
    "status": "candidate",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13",
-   "mentions": 2,
+   "last_seen": "2026-12-14",
+   "mentions": 3,
    "sources": [
     "https://github.com/cloudflare/security-audit-skill",
     "https://github.com/trending"
@@ -4432,11 +4434,72 @@
    "kind": "context-engineering",
    "status": "candidate",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "mentions": 2,
+   "sources": [
+    "https://github.com/DietrichGebert/ponytail",
+    "https://github.com/trending"
+   ]
+  },
+  {
+   "name": "規則と手順の配線照合（rule wiring）",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
    "mentions": 1,
    "sources": [
-    "https://github.com/DietrichGebert/ponytail"
-   ]
+    "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired"
+   ],
+   "note": "規則ごとに効く手順の場所を記録し、スクリプトで照合する。書いたが配線されていない規則は黙って効かない"
+  },
+  {
+   "name": "Microsoft APM（Agent Package Manager）apm list / audit",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/kazu_aiengineer/articles/apm-list-agent-config-inventory"
+   ],
+   "note": "skill・MCP の棚卸しと改ざん検知。Claude Code の local スコープ MCP は対象外"
+  },
+  {
+   "name": "カウシェ 回帰テストの Claude Code 自動化",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/kauche/articles/8bf74bb1e73085"
+   ],
+   "note": "adb/iOS シミュレーター操作、152→51項目、人手約10分"
+  },
+  {
+   "name": "HOL Guard（フック型保護ツール）",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/ryuji_kokawa_otori-eng/items/41da31db43a6079dc2e8"
+   ],
+   "note": "PreToolUse/PostToolUse で検査。Windows+VS Code で承認ループ報告"
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "Trending 再浮上"
   }
  ]
 }

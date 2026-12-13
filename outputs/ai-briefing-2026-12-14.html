@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月14日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月14日（月）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は4件と深読み1件。週末を挟み、48時間以内の一次情報で大きな発表はなかった（Anthropic のリスク評価引き上げ・49万人調査、Grafana のオープンウェイトモデルはいずれも米国時間12月10日の発表で収録範囲外）。代わりに国内の実践記録が充実している。すぐ試せるのは2件。「AI への規則は、実際に従う手順に結び付けないと効かない」という1週間分の実測と、Microsoft の APM で Claude Code の MCP・skill を棚卸しすると local スコープが漏れるという検証。ほかにカウシェの回帰テスト自動化の事例、Claude Code 用の保護ツールが承認ループに陥った報告。深読みは Trending 5日連続の <code>context-mode</code>。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>「AI への規則は書けば効くのか」——レビューを省く規則を書いたのに1週間すべてのタスクでレビューが走っていた。原因は AI の違反ではなく、規則が実際に従う手順（skill）に結び付いていなかったこと</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">仕様駆動開発のハーネスを運用する開発者の連載第4回（12月14日公開）。「小さく戻しやすいタスクは別のレビュー用サブエージェントを省く（迷ったら省かない）」と規則と台帳に書いたが、速度は変わらなかった。ログでは実装役89回に対しレビュー役109回。AI が従う実装手順（cc-sdd の skill）には「毎タスク後にレビュー」とだけあり、タスクの大きさを判定する段がなかったため、AI は手順どおりに動き規則を一度も読まなかった。手順の冒頭に判定段を足して解消。以後は「規則ごとに効く手順の場所を書く」「その対応をスクリプトで照合し、壊れたらセッション開始時に警告する」運用にし、照合対象は1件から13件に増えた。6〜10月は省略29件・レビュー1,402件で、省略したタスクの14日以内の再編集率は20.7%と変わらなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>CLAUDE.md や規則ファイルに足した一文が、実際に読まれる skill・コマンド・フックのどこで効くのかを書けないなら、それは「効いていない規則」の可能性が高い。破られる規則は気づけるが、配線されていない規則は黙って効かない。</li><li><b>PM</b>「AI に〇〇させないよう規則を入れました」という報告は完了条件にならない。ログで実際に効いたか（今回なら実装とレビューの回数比）を確かめる項目を受け入れ基準に入れる。</li></ul>
+      <div class="howto"><b>どう試す：</b>自チームの CLAUDE.md / AGENTS.md から「〜のときは〜する」型の規則を5つ選び、それぞれが効く手順（skill・hook・コマンド）の場所を横に書く。書けなかった規則は手順側に段を足すか、フックや lint に移す。</div>
+      <div class="source">出典：<a href="https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired" target="_blank" rel="noopener">Zenn「AIへのルールは書けば効くのか。省くと決めたレビューが、1週間すべてのタスクで走っていた」（電撃ＡＩラボ、2026-12-14）</a></div>
+      <div class="note">著者は「データはレビューが不要だと示すものではなく、省略判定が低リスクのタスクを選べていたことを示すだけ」と注記している。費用・トークンの数値はない。</div>
+      <div class="comment"><b>コメント：</b>指示ファイルが長くなるほど増える「書いたつもりの規則」を、規則と手順の対応表という安い仕組みで見つける方法として、そのまま社内の標準にできる。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Microsoft の APM（Agent Package Manager）0.40 の <code>apm list</code> で Claude Code の MCP と skill を棚卸ししたら、既定の local スコープで足した MCP サーバーが一覧に出なかった——チーム共有の再現が目的のため意図的に対象外</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">12月14日公開の検証記事。APM は0.40.0から <code>apm list</code> で、skill と project／user スコープの MCP サーバーを場所ごとに一覧でき、skill には locked（導入時から不変）・modified（導入後に編集）・untracked（APM 外）の状態が付く。著者が <code>claude mcp add</code> で3つの MCP サーバーを足したところ、既定の local スコープで足した1つが出なかった。local スコープは <code>~/.claude.json</code> にプロジェクト別に保存され、APM はチーム設定の再現が目的のため読まない。さらに同名サーバーを local と project の両方に定義すると、一覧には project 側だけが出るが、Claude Code が実際に使うのは別 URL の local 側だった。同名 skill が個人とプロジェクトの両方にある場合も個人側が優先され得る。改ざん検知を CI で止めたいなら、常に終了コード0の <code>apm list</code> ではなく <code>apm audit --ci</code> を使う。</p>
+      <ul class="sowhat"><li><b>DEV</b>「チームの MCP・skill 構成を一覧で管理している」つもりでも、各自の local スコープ設定が実際の挙動を上書きしている可能性がある。棚卸しは <code>claude mcp list</code> と突き合わせる。</li><li><b>PM</b>エージェントの権限監査で APM の一覧だけを証跡にすると、個人が足した接続先が漏れる。監査手順に「local スコープの確認」を1行足す。</li><li><b>CONSULT</b>顧客にエージェント設定の統制（何がどこに接続しているか）を提案する際、管理ツールが見ない領域が構造的にあることを前提に説明できる具体例になる。</li></ul>
+      <div class="howto"><b>どう試す：</b>リポジトリで <code>uvx --from apm-cli==0.40.2 apm list</code>（ファイルを読むだけ）と <code>claude mcp list</code> を並べて実行し、片方にしか出ない MCP サーバーと、同名で URL が違うものを洗い出す。CI では <code>apm audit --ci</code> を使う。</div>
+      <div class="source">出典：<a href="https://zenn.dev/kazu_aiengineer/articles/apm-list-agent-config-inventory" target="_blank" rel="noopener">Zenn「Claude CodeのMCPをapm listで棚卸し。1つ足りなかった」（2026-12-14）</a></div>
+      <div class="note">検証環境は macOS、APM 0.40.2、Claude Code 2.1.346。<code>claude mcp list</code> はサーバーに接続するため、ローカルのプログラムが起動する場合がある点に注意。</div>
+      <div class="comment"><b>コメント：</b>エージェント設定の「パッケージ管理」は始まったばかりで、道具が見ている範囲と実際に効く範囲のずれを知らずに統制を語るのは危うい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>カウシェ、モバイルアプリの回帰テストを Claude Code でほぼ自動化——手動152項目を51項目に絞ったうえで adb・iOS シミュレーターを操作させ、人の手間は1回約10分に。対象範囲の判断も skill に移した</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">ソーシャル EC のカウシェの QA リードが12月13日に公開した事例。回帰テストは iOS・Android 両方で手動152項目、約4時間かかりリリース日程を縛っていた。まずテストコードで既にカバーされている30〜40%を削り、OS 固有の部分（広告 SDK、ディープリンク）以外は片方の OS だけにして、項目を51に減らした。そのうえで Claude Code が adb で Android 実機を、iOS シミュレーターを操作する。手順は Claude Code の skill に保存し、実行のたびに直す。当初は人が決めていた「今回どこまで試すか」も、リリースノートと PR の差分から判断する基準を skill に移した。Android は10月末、iOS は11月中旬に自動化し、12月から全チームの回帰を一本化。人の手間は30分以下（実際は約10分）、無人実行は3〜4時間で、障害は増えていない。</p>
+      <ul class="sowhat"><li><b>DEV</b>「自動化の前に削る」「判断基準を skill に書き足していく」という順序は、E2E ツールを入れる前の現実的な入口になる。</li><li><b>PM</b>回帰テストがリリース日程を決めなくなり、金曜に回帰して月曜リリースといった組み方ができる。QA 工数の見積もりを「実行時間」から「skill の保守と週1回の項目見直し」に置き換える材料になる。</li><li><b>CONSULT</b>モバイルアプリを持つ顧客の「生成AIで QA を効率化したい」相談に、具体的な手順と数値付きの国内事例として示せる。</li></ul>
+      <div class="source">出典：<a href="https://zenn.dev/kauche/articles/8bf74bb1e73085" target="_blank" rel="noopener">Zenn「リグレッションテストほぼ自動化したやで (^_^)v」（カウシェ、2026-12-13）</a></div>
+      <div class="note">費用の数値はない。起動は今も人がプロンプトを書いて行う。著者は「100%自動化」を目指さず、次は Maestro など CI で回る E2E ツールへの移行を検討している。</div>
+      <div class="comment"><b>コメント：</b>AI に任せる範囲を広げる鍵が「モデルの賢さ」ではなく「先に項目を減らしたこと」だった点は、他社の QA 改善でもまず確かめるべき論点だ。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>Claude Code の操作をフックで検査する保護ツール「HOL Guard」を Windows＋VS Code で試したら承認の無限ループに——承認は通るのに再開処理が「unsupported」を返し、毎回新しい承認要求が出た</h2>
+      <div class="tags"><span class="tag dev">DEV</span></div>
+      <p class="detail">12月13日公開の Qiita の検証記録。HOL Guard は Hashgraph Online が出すオープンソースの実行時保護ツールで、Claude Code の <code>PreToolUse</code>／<code>PostToolUse</code> フックに入り、危険な操作を止めるか承認待ちにする。CLAUDE.md のような指示ではなくフックで強制する点が特徴。<code>hol-guard install claude-code</code> 後、デスクトップでターミナルの窓が点滅し続け、承認フローが止まらなくなった。ログでは承認自体は正常に処理されるが、再開処理（<code>operation_resume</code>）が "unsupported" を返してターンが終わり、また承認要求が出ていた。v3.62.0 の PowerShell 再試行の修正でも解消せず、原因は未確定。著者は、保護が効いていると Claude Code 自身の調査も止められるので、再現は自分の端末で行いログだけを AI に渡すよう勧めている。</p>
+      <ul class="sowhat"><li><b>DEV</b>フック型の保護ツールは指示ファイルより確実に効く反面、壊れるとエージェント自体が動けなくなる。導入時は外し方（アンインストール手順と <code>~/.hol-guard</code> の削除）を先に確認しておく。</li></ul>
+      <div class="source">出典：<a href="https://qiita.com/ryuji_kokawa_otori-eng/items/41da31db43a6079dc2e8" target="_blank" rel="noopener">Qiita「Claude Codeの暴走を防ぐ『HOL Guard』をWindows＋VS Code環境で試したら、承認の無限ループに陥った話（v3.62.0検証記録）」（2026-12-13）</a></div>
+      <div class="comment"><b>コメント：</b>12月12日号で扱った「実行前チェックが落ちたら通すのか止めるのか」の、止まる側に倒れた実例として読める。</div>
+    </div>
+
+    <div class="section-title">深読み：context-mode——ツール出力を文脈に入れず、手元の SQLite に置いて検索させる</div>
+    <div class="card low">
+      <span class="badge low">候補プール</span>
+      <h2>GitHub Trending 5日連続（本日 +1,067 スター、累計約3.9万）の <code>mksglu/context-mode</code> は何を解き、どう使い、何に注意するか</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail"><b>解く課題：</b>コーディングエージェントはファイル読み込み・コマンド実行・Web 取得の出力を丸ごと文脈に積むため、すぐに文脈が埋まり、圧縮で作業の筋を失う。<b>仕組み：</b><code>PreToolUse</code> フックで大きな読み込みや出力を横取りし、サンドボックスで実行して「スクリプトが印字した結果」だけを返す。生の出力はプロジェクト別の SQLite に保存して FTS5（単語用と部分一致用の2表）で索引し、エージェントは <code>ctx_search</code> で必要な箇所だけ引く。圧縮後は2KB 以下の状態要約で再開を助ける。<b>使い方：</b>Claude Code なら <code>claude plugin marketplace add mksglu/context-mode</code> の後に <code>claude plugin install</code>。Codex・Gemini CLI・Copilot CLI・Kiro など11種に対応（Node 24.15 以上）。<b>主張する効果：</b>10KB 以上の出力では文脈に入る量を中央値99.4%削減、ある調査セッションでは約70K トークン相当が約817トークンに。ただし検索の返答は該当文を含むため削減は中央値77.2%にとどまる。<b>代替との比較：</b>Claude Code の Code Mode や MCP の遅延読み込みは「ツール定義・呼び出し」を減らす発想で、context-mode は「ツールの出力」を減らす点が違い、併用し得る。</p>
+      <ul class="sowhat"><li><b>DEV</b>長いログや大きなファイルを扱う調査・移行作業で、圧縮の回数と文脈切れを減らす候補。ただし AI が「要約された結果」しか見なくなるため、見落としが起きていないかは差分レビューで確かめる。</li><li><b>PM</b>ライセンスは OSI 準拠のオープンソースではなく Elastic License 2.0（ホスティング提供などを制限）。社内配布や顧客環境への導入前に法務確認が要る。数値は作者自身のベンチマーク（11月1日時点）である点も割り引く。</li></ul>
+      <div class="source">出典：<a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">GitHub mksglu/context-mode（README、2026-12-14 確認）</a>／<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending（2026-12-14 確認）</a></div>
+      <div class="comment"><b>コメント：</b>「文脈に何を入れないか」を仕組みで決める道具が、指示ファイルの書き方と並ぶコンテキスト工学の第2の柱になりつつある。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>GitHub Trending は <code>DietrichGebert/ponytail</code>（+1,323）、<code>cloudflare/security-audit-skill</code>（+835、3日連続）が引き続き上位。<code>NousResearch/hermes-agent</code> が +579 で再浮上（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：規則と手順の配線照合（rule wiring）、Microsoft APM（Agent Package Manager）の <code>apm list</code>／<code>apm audit</code>、カウシェ 回帰テストの Claude Code 自動化、HOL Guard（フック型保護ツール）、NousResearch/hermes-agent。</li>
+      <li>再言及：mksglu/context-mode（Trending 5日連続、本日深読み）、cloudflare/security-audit-skill・DietrichGebert/ponytail（Trending 継続）、SOUL.md / AGENTS.md / CLAUDE.md（規則の配線の事例）、Agent Skills（カウシェ・APM）。</li>
+      <li>退出（30日間言及なし）：Claude Fable 5.2 / Mythos 5.2、Claude Sheets / Whiteboards / Data、AI 制御プレーン Heimdall、Linear BYOK、AI FinOps（KPMG ジャパン）ほか計15件。</li>
+      <li>見送り：Anthropic のリスク評価引き上げと次期モデル事前学習の1月延期、Claude 利用者49万人調査、Grafana O11y-1 Flash は一次情報が米国時間12月10日で48時間超。HashiCorp の CI 侵害（HCSEC-2026-64）も一次情報の最終更新が12月11日で境界外。LayerX のエージェントの Web 取得リスク記事（11月27日）、「Search smuggling」（12月8日）も同様。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

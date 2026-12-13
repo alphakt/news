@@ -1835,6 +1835,61 @@
    "date": "2026-12-13",
    "key": "claude-duet-waitlist-lifted-skip-date",
    "url": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "zenn-rule-not-wired-sdd-harness-04",
+   "url": "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "zenn-apm-list-mcp-local-scope",
+   "url": "https://zenn.dev/kazu_aiengineer/articles/apm-list-agent-config-inventory"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "kauche-regression-claude-code",
+   "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "qiita-hol-guard-approval-loop",
+   "url": "https://qiita.com/ryuji_kokawa_otori-eng/items/41da31db43a6079dc2e8"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "deepread-context-mode-2026-12-14",
+   "url": "https://github.com/mksglu/context-mode"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "anthropic-risk-report-update-skip-date",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "anthropic-490k-interviews-skip-date",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "grafana-o11y-1-flash-skip-date",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "hashicorp-hcsec-2026-64-skip-date",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "layerx-agent-web-fetch-risk-skip-date",
+   "url": "https://zenn.dev/layerx/articles/65b4828efcaee2"
+  },
+  {
+   "date": "2026-12-14",
+   "key": "search-smuggling-skip-date",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
   }
  ]
 }
