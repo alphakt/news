@@ -1890,6 +1890,51 @@
    "date": "2026-12-14",
    "key": "search-smuggling-skip-date",
    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "chatgpt-chat-work-merge-shared-quota",
+   "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "pfn-unauthorized-access-pfcp-suspended",
+   "url": "https://www.preferred.jp/ja/news/pr20261214"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "zenn-claude-md-stay-inside-request",
+   "url": "https://zenn.dev/holidai/articles/2af3a7cb11bfa3"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "ajaychavda-skills-rule-violations-superpowers",
+   "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "openai-skydive",
+   "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "claude-partner-network-reseller-jp-kr",
+   "url": "https://www.watch.impress.co.jp/docs/news/2164692.html"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "aws-agent-tokenomics-framework",
+   "url": "https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "arxiv-roblox-ai-code-review-skip-date",
+   "url": "https://arxiv.org/abs/2612.17494"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "zenn-dont-ask-again-docker-dup",
+   "url": "https://zenn.dev/kotakotahiro/articles/8883721b314816"
   }
  ]
 }

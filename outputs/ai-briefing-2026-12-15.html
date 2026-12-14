@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月15日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月15日（火）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。対応が要るのは2件で、ChatGPT の「Chat」と「Work」の統合（Codex と利用枠を共有するトークン制に変わる）と、Preferred Networks（PFN）の不正アクセスによる法人向け AI クラウド「PFCP」の停止。すぐ試せるのは、CLAUDE.md に1つ規則を足して「頼んでいないファイルの変更」を 5/5 回から 0/5 回に減らした実測。追跡対象は、skill に書いた手順を Opus・Sonnet が7週間で約3,800回破ったという記録と、OpenAI の Mac 操作機能「Skydive」。Roblox の AI コードレビュー論文は投稿日が12月9日のため収録範囲外とした。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>ChatGPT、「Chat」と「Work」を1つの会話に統合——Plus・Pro・Business は ChatGPT と Codex で1つのトークン制の利用枠を共有する形に変わり、Instant での文字の会話だけが無制限として残る</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">OpenAI は12月14日、タブを分けていた通常の対話「Chat」とエージェント機能「Work」を統合した。資料作成・サイト構築・ブラウザ操作を同じ会話で頼め、既定の Instant から必要に応じて自動で高い推論段階に上がる（設定で無効化可）。Plus・Pro・Business に順次提供、Enterprise は数週間以内。利用枠は ChatGPT と Codex で共有するトークン制になり、高い推論、上位モデル、音声、画像生成、Deep Research が枠を消費する。Instant での文字の会話（Web 検索・ファイルへの質問・Python を含む）は無制限。Plus と Business Standard は5時間枠と週枠、Pro と Business Premium は週枠のみ。残量は「設定→使用状況」で見られる。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>Business 契約のクライアントからは「Codex を使う開発者と資料を作る社員が同じ枠を食い合うのか」と聞かれる。プラン選定（Standard と Premium）の説明を枠の単位で更新しておく。</li><li><b>PM</b>Codex で開発を回すチームは、ChatGPT での Deep Research や画像生成が同じ週枠を減らす。週の後半に枠が尽きて作業が止まるリスクを見積もりに入れる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>自社とクライアントの Business ワークスペースで、Codex を多用する利用者の「設定→使用状況」を今週1回確認し、枠の消費が偏る人には Premium への切り替えか、Instant で済む作業の切り分けを案内する。</div>
+      <div class="source">出典：<a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt" target="_blank" rel="noopener">OpenAI Help Center「Bringing Chat and Work together in ChatGPT」（2026-12-14 更新）</a></div>
+      <div class="note">ヘルプ記事に枠の具体的なトークン数は書かれていない。発表日は <a href="https://www.itmedia.co.jp/news/article/2612/15/2000004027/" target="_blank" rel="noopener">ITmedia の報道</a>（米国時間12月14日）で確認した。</div>
+      <div class="comment"><b>コメント：</b>「チャットは定額、エージェントは従量」という線引きが製品の中に入った形で、社内 AI の費用設計もこの2層で考えるのが標準になりそうだ。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Preferred Networks に不正アクセス——開発者向けシステムのアカウントを奪われ、顧客情報を含むソースコードなどが流出した可能性。法人向け AI クラウド「PFCP」と「プリロカ」は停止中で再開時期は未定</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">PFN は12月14日に第2報を公表した。12月8日20時9分に開発者向けシステムのアカウントが第三者に取得され、9日夜から不正アクセス、10日23時ごろから情報の持ち出しが始まった。11日朝に異常検知のアラートで気付き、正午から関連システムの緊急停止に入った。侵害が確認された商用環境は、企業向け AI クラウド「Preferred Computing Platform（PFCP）」と「プリロカ」の2つで、いずれも一時停止中。顧客情報を含むソースコードや一部ファイルが流出した、またはその可能性がある。悪用やクレジットカード決済への影響は確認されていない。対象の顧客には個別に連絡するとしている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>国産 AI 基盤を「経済安全保障上の安心」として提案している案件では、侵入から検知まで約2.5日、再開時期未定という事実を踏まえ、代替基盤と停止時の業務継続を提案書に書き足す。</li><li><b>PM</b>PFCP 上で学習・推論を回すプロジェクトは、計算資源の代替手配と納期への影響を今日中に洗い出す。委託先の AI 基盤停止は、リスク台帳の「供給元障害」に具体例として入れる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>自社・クライアントで PFCP やプリロカの利用有無を確認し、利用中なら PFN からの個別連絡の有無、預けたデータと認証情報の範囲を整理して、必要に応じて security-inquiry@preferred.jp に問い合わせる。</div>
+      <div class="source">出典：<a href="https://www.preferred.jp/ja/news/pr20261214" target="_blank" rel="noopener">Preferred Networks「当社システムへの不正アクセスに関するお知らせ（第２報）」（2026-12-14）</a></div>
+      <div class="comment"><b>コメント：</b>入口が「開発者向けシステムのアカウント」だった点は、AI 企業自身の開発基盤が攻撃面になっていることを示しており、HashiCorp の CI 侵害と同じ型として見ておきたい。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>CLAUDE.md に「依頼の範囲内にとどまる」規則を1つ足したら、AI が頼んでいないファイルを変えた回が 5/5 から 0/5 に——正しさは両条件とも 5/5、README の勝手な更新も消えた</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Zenn の検証記事（12月15日）。小さな Python の注文計算ライブラリにクーポン対応（要件7つ）を加える課題を、Claude Opus 5.5 に規則なし・ありで各5回解かせ、エージェントが見ない隠しテストで正しさを測った。足した規則は「依頼に必要な実装・新規テスト・再生成が必須のファイルだけを変える。ドキュメント・設定・CI・既存テストは改善に見えても触らない。触るしかない時は止まって理由を言う。最後に『やらなかった変更（提案）』を列挙する」。規則なしでは5回すべてで範囲外の変更があり（計10ファイル、README は4回、既存の記録データの書き換えが2回）、規則ありでは0回。変更ファイル数は10–12から6–7に減ったが、追加行数は減らなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>AI の PR に紛れる「ついでの修正」はレビューの負担と衝突の主因。規則の文面がそのまま公開されているので、自分のリポジトリの CLAUDE.md / AGENTS.md に移して試せる。</li><li><b>PM</b>「やらなかった変更（提案）」の一覧が毎回残るため、範囲外の改善を別チケットに切り出す運用と相性がよい。変更ファイル数が減ればレビュー時間の見積もりも安定する。</li></ul>
+      <div class="howto"><b>どう試す：</b>記事の規則文を CLAUDE.md に追加し、同じ機能追加を規則なし・ありで各3回頼んで、<code>git diff --stat</code> の範囲外ファイル数と、末尾の「やらなかった変更」一覧の中身を比べる。</div>
+      <div class="source">出典：<a href="https://zenn.dev/holidai/articles/2af3a7cb11bfa3" target="_blank" rel="noopener">Zenn「CLAUDE.mdに1つ足したら、AIが頼んでいないファイルを変える回が5/5から0/5になった」（2026-12-15）</a></div>
+      <div class="note">課題1つ・モデル1つ・各5回の小規模検証。規則はサブエージェントへのタスク文の先頭に置いており、セッション開始時に CLAUDE.md を読む通常の動きとは異なる。「README も更新して」と頼めば範囲に戻る。</div>
+      <div class="comment"><b>コメント：</b>前号の「書いても配線されない規則」とは逆に、効く規則は「やらないことを列挙させる」出口まで書いてあるのが特徴で、規則の書き方の型として使える。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>skill に書いた手順を Opus と Sonnet が7週間で約3,800回破った——開発者が記録を公開し、最上位モデルでは手順重視の skill 集「Superpowers」が成功率を下げ費用を約3倍にした第三者ベンチマークも紹介</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">独自のパイプライン用 skill を運用する開発者のブログ（12月13日）。読み取り専用のレビュー役がコードを編集しようとする、オーケストレーターが門番役に渡すべきブランチを自分で push するなど、skill に書いた手順への違反を記録用の拡張が10月26日から12月13日までに3,787回止めた。一方、終了コードで判定するスクリプトの出荷ゲートは869回を人の承認なしで通した。紹介された Olson のベンチマーク（42件の課題、Codex で3モデル）では、最上位の Sol は Superpowers ありで解決率が65.5%から54.8%に下がり、課題あたり費用の中央値は0.75ドルから2.19ドルに上がった。最も小さい Luna だけは27.4%から34.5%に上がった。</p>
+      <ul class="sowhat"><li><b>DEV</b>守らせたい手順は skill の文章ではなく、終了コードで止まるスクリプトやフックに置く。手順を細かく説く skill 集は、最上位モデルではむしろ外す候補になる。</li><li><b>PM</b>skill を入れるほど品質が上がるとは限らず、費用が増えて成功率が下がる例がある。導入前に自分たちの課題で「あり／なし」を比べる時間を計画に入れる。</li></ul>
+      <div class="source">出典：<a href="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models" target="_blank" rel="noopener">Ajay Chavda「Opus and Sonnet keep breaking written rules in skills」（2026-12-13）</a></div>
+      <div class="note">ベンチマークは単一課題の修正のみで、機能全体の出荷は測っていない。著者は自分のパイプラインをこのベンチマークでまだ試していない。</div>
+      <div class="comment"><b>コメント：</b>上の CLAUDE.md の実測とあわせると、「範囲を絞る短い規則は効く、長い手順書は破られる」という線が見えてくる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>OpenAI、Mac を声や文字の指示でリアルタイムに操作する「Skydive」を ChatGPT デスクトップアプリで提供開始——従来の画面操作より10倍超速く、OSWorld 2.1 の課題は約11分が約2分に</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">OpenAI は12月14日、Skydive を発表した。画面を見ながらクリック・入力・アプリ間の移動を行い、利用者は見ながら口頭で指示を直せる。画面に注釈を描いて操作を教える使い方もできる。応答は Default で17倍、Fastest で26倍速いとし、OSWorld 2.1 では精度を保ったまま所要時間が約11分から約2分になった。提供は macOS 版アプリで、Pro（EEA・英国・スイスを除く）と全世界の Business Premium。Windows は近日。メッセージ送信やファイルの完全削除の前には数秒止まって確認を求め、マウスを動かせば操作を取り戻せる。画面・音声は保存しないが、安全確認で問題を検知した場合は文字起こしと操作記録が残り得る。</p>
+      <ul class="sowhat"><li><b>DEV</b>API のない社内ツールや古い業務画面の操作を、RPA を組まずに試す手段が増えた。ただし管理者向けの制御は発表に書かれていない。</li><li><b>CONSULT</b>「RPA をこれに置き換えられるか」と聞かれる。現時点では Mac 限定・Business Premium の週5時間枠で、日本企業の Windows 業務端末にはまだ届かないと答える。</li></ul>
+      <div class="source">出典：<a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI「Meet Skydive」（2026-12-14）</a></div>
+      <div class="comment"><b>コメント：</b>画面操作の課題は精度から速度に移り、「人が横で見ながら直す」前提の設計になっている点が、完全自動の RPA とは別物として扱うべきところだ。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>Anthropic が「Claude Partner Network」の再販プログラムを日本・韓国で開始し、クラスメソッド、KDDIアイレット、NEC、野村総合研究所、サーバーワークスの5社から円建て・1契約で導入できるようになったと報じられた（<a href="https://www.watch.impress.co.jp/docs/news/2164692.html" target="_blank" rel="noopener">Impress Watch、12-15</a>。Anthropic 側の一次発表は本日時点で確認できず）。</li>
+      <li>AWS がエージェントのトークン費用を利用者別・エージェント別の上限で止める参照実装「Agent Tokenomics Framework」を公開。課金データは数時間遅れるため、モデル呼び出しの前に枠を確かめる設計（<a href="https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/" target="_blank" rel="noopener">AWS Open Source Blog</a>／<a href="https://www.infoq.com/news/2026/12/aws-tokenomics-agent/" target="_blank" rel="noopener">InfoQ 解説、12-14</a>）。</li>
+      <li>GitHub Trending は <code>heygen-com/hyperframes</code>（+1,923）、<code>mksglu/context-mode</code>（+1,524、6日連続）、<code>KeygraphHQ/shannon</code>（+672）、<code>NousResearch/hermes-agent</code>（+676）が上位（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：ChatGPT Chat/Work 統合（Codex と共有の利用枠）、PFN 不正アクセス／PFCP 停止、「依頼の範囲内にとどまる」規則、OpenAI Skydive、AWS Agent Tokenomics Framework、Claude Partner Network 再販（日本・韓国）、heygen-com/hyperframes。</li>
+      <li>再言及：SOUL.md / AGENTS.md / CLAUDE.md（範囲を絞る規則の実測）、Agent Skills（skill の手順違反）、obra/superpowers（最上位モデルでは逆効果のベンチマーク）、Claude Code「Don't Ask Again」秘密混入（Docker イメージ経由の流出を整理した国内記事）、mksglu/context-mode・hermes-agent（Trending 継続）。</li>
+      <li>見送り：Roblox の AI コードレビュー論文（arXiv:2612.17494、40万件超の PR・自律マージ1.5万件）は投稿日が12月9日で48時間を超えるため収録せず。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
