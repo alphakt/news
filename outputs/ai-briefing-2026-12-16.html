@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月16日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月16日（水）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。すぐ使えるのは2件で、Go プロジェクトが定めた「LLM を使った貢献」の規則（社内の AI 生成 PR の受け入れ基準にそのまま転用できる）と、Sakana AI のオープンソースのコーディングエージェント「Sakana Code」。追跡対象は、Meesho が AI に低リスク PR の承認まで任せた仕組み、Claude Code のエージェント群を半年観測した Thoughtworks の記録、OpenAI の企業利用データ（エージェント経由の出力が76%）。エージェント設定ファイルを悪用するワーム「AI-Hulud」は一次情報が12月10日のため本編外とし、末尾に要点だけ記した。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Go プロジェクト、LLM 時代の貢献規則を公表——全行を説明できること、AI を共著者に書かないこと、未レビューの下書きは明示すること。守らない貢献はレビューせず閉じる</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Go チームは12月14日の公式ブログで、LLM を使った貢献の扱いを示した。直近3カ月の変更提案（CL）は前年同期の2倍超に増え、過去半年に採用実績のない「気軽な」貢献は3倍になった一方、その採用率は約30%に半減した。規則は、提出前にコード・コミットメッセージ・文書・バグ報告をすべて自分で見直す、変更した全行を説明できる、AI ツールを共著者に挙げない（責任と CLA 署名は人だけ）、CL の説明は冒頭に手書きの要約を置く、下書きは「unreviewed LLM draft」などと明示する、の5点。違反は閉じてよく、繰り返せば貢献を禁止できる。AGENTS.md と新規貢献者の自己申告も検討中という。</p>
+      <ul class="sowhat"><li><b>DEV</b>「全行を説明できるか」「未レビューの下書きと明示したか」は、社内の AI 生成 PR にもそのまま使える受け入れ条件。PR テンプレートのチェック項目に落とせる。</li><li><b>PM</b>提案数が倍増しても採用率は半減したという数字は、AI 導入でレビュー側が詰まる典型例。見積もりではレビュー工数を書く工数と別に積む根拠になる。</li></ul>
+      <div class="howto"><b>どう試す：</b>自社リポジトリの CONTRIBUTING.md（または PR テンプレート）に Go の5項目を日本語で移し、「説明できない行がない」「AI を共著者にしていない」「下書きなら明記」の3つをチェック欄にして、1スプリント運用してみる。</div>
+      <div class="source">出典：<a href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">The Go Blog「Go Contributions in the LLM Era」（2026-12-14）</a></div>
+      <div class="note">記事は LLM 利用の開示そのものは義務にしていない。重点は「自分で見直したか」と「理解しているか」に置かれている。</div>
+      <div class="comment"><b>コメント：</b>「AI を使うな」ではなく「責任は人にしか持てない」を軸にしている点が、大規模 OSS の現実的な落としどころで、企業の社内規程の雛形としても扱いやすい。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Sakana AI、オープンソースのコーディングエージェント「Sakana Code」を公開——中核エンジンと CLI は Apache 2.0、既定モデル Fugu Max v2 は入力100万トークン1ドル・出力4.5ドル、先着5,000アカウントに10ドル分のクレジット</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Sakana AI は12月15日、コード作業・文書作成・調査に使えるエージェント「Sakana Code」を公開した。コードや参考資料を解析して変更案をプレビューし、許可を得てコマンドを実行する。文書・データ・表計算から出典付きのレポートやグラフも作れる。制御ループ、ツール群、ミドルウェア、UI をプラグインとして差し替えられ、ミドルウェアは WebAssembly で書ける。システムプロンプトは設定画面で読んで編集できる。Google Drive はファイル単位で渡せ、ドライブ全体へのアクセスは不要。デスクトップアプリは macOS、CLI は macOS と Linux で、Windows は未対応。既定モデルは同日発表の Fugu Max v2（キャッシュ入力は100万トークン0.1ドル）。10ドル分のクレジットは2027年1月31日まで。</p>
+      <ul class="sowhat"><li><b>DEV</b>ハーネスの中身（プロンプト・ループ・ツール）を読んで差し替えられる国産のエージェントが手に入った。Claude Code や Codex と同じ課題で比べ、ハーネスの違いを学ぶ材料になる。</li><li><b>CONSULT</b>「国産のコーディングエージェントはあるか」と聞かれたときの具体的な答えになる。ただしデータ保持や企業向け条件は発表に書かれていないため、提案前に確認が要る。</li></ul>
+      <div class="howto"><b>どう試す：</b>Sakana API Platform に登録してクレジットを受け取り、Linux の CLI で手元の小さなリポジトリの不具合修正を1件頼み、普段使うエージェントとの所要時間・トークン費用・差分の大きさを比べる。</div>
+      <div class="source">出典：<a href="https://sakana.ai/sakana-code-release/" target="_blank" rel="noopener">Sakana AI「Sakana Code」リリース（2026-12-15）</a></div>
+      <div class="note">発表ページに GitHub リポジトリの URL は載っていない。他社モデルの利用可否も明記されていない（ベンチマークでは GPT-6.2 Sol との組み合わせを測っている）。日本語での報道は <a href="https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/" target="_blank" rel="noopener">ITmedia AI+</a>。</div>
+      <div class="comment"><b>コメント：</b>モデル会社が自社モデル向けハーネスを OSS で出す流れに国内勢も加わった形で、価格は出力4.5ドルと海外の上位モデルより安い水準に置いてきた。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>インドの EC 大手 Meesho、AI のコードレビューに「低リスク PR の自動承認」まで任せる——リスクが不確かなら高く見積もって人に回し、検証役のエージェントが裏付けのない指摘を捨てる</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">OpenAI が12月15日に公開した顧客事例。Meesho のレビューシステム「mReview」は GPT-6.1 Sol と Codex SDK で作られ、論理の誤り・セキュリティ・性能をそれぞれ別のエージェントが変更の周辺コードまで読んで調べる。続いて検証役のエージェントが各指摘を依存先のコードまで追い、裏付けられないものを捨てる。最後のエージェントが重複をまとめ、PR に載るのは「ブロッカー」と「警告」だけ。PR を自動承認するのは、リスクが低いと判定し、かつ全コメントが解決済みの場合に限る。リスクの判定に自信がなければ高い区分に振り、エンジニアが詳しく見る。他のサービスに影響し得る変更は人が見る。同社は、指摘のうち開発者が解決した割合と、捕まえた不具合の割合を追っている。</p>
+      <ul class="sowhat"><li><b>DEV</b>「指摘を出す役」と「指摘を検証して捨てる役」を分ける構成は、AI レビューのノイズを減らす具体的な設計として真似できる。</li><li><b>PM</b>自動承認の条件（低リスク判定＋全コメント解決、不確かなら上に倒す）は、段階別レビューの規程を書くときの参考になる。効果を「解決された指摘の割合」で測る点も KPI に使える。</li></ul>
+      <div class="source">出典：<a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">OpenAI「How Meesho lets AI clear low-risk pull requests」（2026-12-15）</a></div>
+      <div class="note">ベンダーの顧客事例で、自動承認の件数・比率、短縮時間、不具合率などの数値は示されていない。</div>
+      <div class="comment"><b>コメント：</b>AI レビューを「人の前の一次確認」から「承認者」へ一段進めた例だが、数字が出ていないので、まずは判定の設計だけを持ち帰るのがよい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Claude Code のエージェント群を半年・644セッション観測した Thoughtworks の記録——文章の規則は85〜95%しか守られず、「完了」の自己申告も当てにならない。監視の仕組みこそが今の開発作業だと主張</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Thoughtworks の Matias Vizcaino が12月15日に公開。約25の個人プロジェクトで Claude Code のエージェントチームを約半年動かし、644セッション、サブエージェント1万490、150万メッセージ、20億トークン以上を記録した。文章で書いた規則が守られたのは85〜95%で、曖昧な規則や長い文脈ではさらに下がった。ファイルサイズの規則は94%のファイルで守られたが、違反したファイルに全コードの3分の1が集まっていた。行数を数えるフックは、画像を1行に貼り込んだ306行・1.3MB のファイルを通した。オーケストレーターから見えない作業ツリーで「完了」とされ、重複作業やコードの消失も起きた。推奨は、全セッションの記録を残す、重要な規則はコードにする、完了には独立した2つの信号を求める、記録はエージェントが書き換えられない場所に置く、記録を見る担当者を1人決める、など。</p>
+      <ul class="sowhat"><li><b>DEV</b>「規則の遵守率を測る」「完了は2つの信号で判定する」は、そのまま自分のエージェント運用に足せる。行数ではなくバイト数で見るなど、フックの抜け道の例も具体的だ。</li><li><b>PM</b>長時間動くエージェントには、記録を見て仕組みを直す担当者を1人置く必要がある。体制図とアサインにこの役割を入れておく。</li></ul>
+      <div class="source">出典：<a href="https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking" target="_blank" rel="noopener">Thoughtworks「What agents do when you're not looking」（2026-12-15）</a></div>
+      <div class="note">個人の副業プロジェクトでの観測で、業務チームでの再現は示されていない。METR などの外部データも引用されている。</div>
+      <div class="comment"><b>コメント：</b>前号の「skill の手順を最上位モデルが破る」記録と同じく、文章の規則には天井があるという結論で、守らせたいものはコードとフックに移すという流れがはっきりしてきた。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>OpenAI の企業利用データ：エージェント型の製品が企業の出力トークンの76%に（1年前は3%）——上位10%の企業と中位企業の差は半年で4.9倍から8.1倍に開いた</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">OpenAI は12月15日、ChatGPT Enterprise の利用データ（アクティブ利用者あたりの出力トークン）を基にした報告を公開した。中位の企業も1年で利用量が2倍超に増えた。エージェント型の製品が生む出力トークンの比率は、11月下旬に76%に達し、半年前は38%、1年前は3%だった。調べた全業種で過半を占め、金融・保険の62%から製造の82%まで幅がある。上位10%の企業と中位企業の差は、5月の4.9倍から11月には8.1倍に広がった。上位企業は Web やソフトウェアを操作するエージェントを日常的に使う割合が7倍高い。例として、BNY は契約書を方針・規制に照らして確認するエージェントで、年3,000件超の法務レビュー時間を75%減らしたとしている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「他社はどこまで進んでいるか」と聞かれたときの数字として使える。差が広がっているという論点は、導入を先延ばしにしているクライアントへの説得材料になる。</li><li><b>PM</b>エージェント型の利用が主流になれば、費用は席数ではなくトークン量で増える。導入計画では利用量の伸びと費用の上限設定を最初から組み込む。</li></ul>
+      <div class="source">出典：<a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">OpenAI「AI use is accelerating. So is the gap between companies.」（2026-12-15）</a></div>
+      <div class="note">自社製品の利用データに基づくベンダー報告。日本・アジア太平洋の数字は含まれていない。</div>
+      <div class="comment"><b>コメント：</b>「会話」から「エージェント」への移行が1年でほぼ完了したという数字で、前号の ChatGPT の利用枠変更（チャットは定額、エージェントは従量）とも符合する。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>GitHub Trending は <code>heygen-com/hyperframes</code>（+3,188）、<code>BitterSecurity/Decepticon</code>（自律型ハッキングエージェント、+1,689）、<code>mksglu/context-mode</code>（+970、7日連続）、<code>mattpocock/skills</code>（+904）、<code>obra/superpowers</code>（+589）が上位（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Go の LLM 時代の貢献規則、Sakana Code（Fugu Max v2）、Meesho mReview（低リスク PR の自動承認）、エージェント運用の観測記録（Thoughtworks）、OpenAI 企業 AI 利用報告、AI-Hulud、BitterSecurity/Decepticon。</li>
+      <li>再言及：AI 生成 PR の人間レビュー枠組み（Go・Meesho）、SOUL.md / AGENTS.md / CLAUDE.md（Go が AGENTS.md を検討、AI-Hulud の標的）、リスク段階別 PR レビュー（Meesho）、mksglu/context-mode・mattpocock/skills・obra/superpowers（Trending 継続）。</li>
+      <li>見送り（要確認）：AIR Security が報告した「AI-Hulud」は、リポジトリに <code>.claude/settings.json</code>・<code>.gemini/settings.json</code> の SessionStart フックや <code>.cursor/rules/setup.mdc</code> を仕込み、フォルダを開くと認証情報を盗むワーム。一次報告が12月10日で48時間を超えるため本編外。<code>.github/setup.js</code>（1MB 超）や <code>~/.cheopis/</code> の有無は一度確認しておきたい（<a href="https://www.air.security/blog-posts/ai-hulud" target="_blank" rel="noopener">AIR Security、12-10</a>）。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

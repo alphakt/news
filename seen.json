@@ -1935,6 +1935,46 @@
    "date": "2026-12-15",
    "key": "zenn-dont-ask-again-docker-dup",
    "url": "https://zenn.dev/kotakotahiro/articles/8883721b314816"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "go-contributions-llm-era",
+   "url": "https://go.dev/blog/llm-era"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "sakana-code-release",
+   "url": "https://sakana.ai/sakana-code-release/"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "meesho-mreview-auto-approve",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "thoughtworks-what-agents-do-unobserved",
+   "url": "https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "openai-enterprise-ai-2027-report",
+   "url": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "ai-hulud-agent-config-worm-skip-date",
+   "url": "https://www.air.security/blog-posts/ai-hulud"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "nec-all-ai-department-no-primary",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html"
+  },
+  {
+   "date": "2026-12-16",
+   "key": "azure-devops-copilot-app-preview-skip-date",
+   "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/"
   }
  ]
 }

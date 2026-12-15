@@ -82,8 +82,8 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-15",
-   "mentions": 23,
+   "last_seen": "2026-12-16",
+   "mentions": 24,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -107,7 +107,8 @@
     "https://qiita.com/takamins/items/e1ceeb68d70daa7f216d",
     "https://arxiv.org/abs/2612.12229",
     "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired",
-    "https://zenn.dev/holidai/articles/2af3a7cb11bfa3"
+    "https://zenn.dev/holidai/articles/2af3a7cb11bfa3",
+    "https://www.air.security/blog-posts/ai-hulud"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -116,8 +117,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-04",
-   "mentions": 29,
+   "last_seen": "2026-12-16",
+   "mentions": 30,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -147,7 +148,8 @@
     "https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/",
     "https://arxiv.org/abs/2611.34875",
     "https://arxiv.org/abs/2612.01448",
-    "https://arxiv.org/abs/2612.02506"
+    "https://arxiv.org/abs/2612.02506",
+    "https://go.dev/blog/llm-era"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -2597,8 +2599,8 @@
    "kind": "repo",
    "status": "watching",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-15",
-   "mentions": 13,
+   "last_seen": "2026-12-16",
+   "mentions": 14,
    "sources": [
     "https://github.com/trending",
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
@@ -3801,8 +3803,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
-   "mentions": 3,
+   "last_seen": "2026-12-16",
+   "mentions": 4,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -3985,10 +3987,11 @@
    "kind": "practice",
    "status": "candidate",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "mentions": 1,
+   "last_seen": "2026-12-16",
+   "mentions": 2,
    "sources": [
-    "https://zenn.dev/erefy/articles/4876da3fa15a80"
+    "https://zenn.dev/erefy/articles/4876da3fa15a80",
+    "https://openai.com/business/customer-stories/meesho-code-review-codex"
    ],
    "note": "AI 生成 PR を変更リスクで4段階に分け、Tier 0 はボット承認。段階判定は根拠付き質問＋コードで決定。対照: 全件人間レビュー"
   },
@@ -4218,8 +4221,8 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-15",
-   "mentions": 6,
+   "last_seen": "2026-12-16",
+   "mentions": 7,
    "sources": [
     "https://github.com/mksglu/context-mode",
     "https://github.com/trending"
@@ -4498,8 +4501,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "mentions": 2,
+   "last_seen": "2026-12-16",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -4598,8 +4601,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "mentions": 1,
+   "last_seen": "2026-12-16",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
@@ -4616,6 +4619,90 @@
     "https://github.com/trending"
    ],
    "note": "ソースを解析して攻撃を試す AI ペンテスター"
+  },
+  {
+   "name": "Go の LLM 時代の貢献規則",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "mentions": 1,
+   "sources": [
+    "https://go.dev/blog/llm-era"
+   ],
+   "note": "全行を説明できる・AIを共著者にしない・下書き明示"
+  },
+  {
+   "name": "Sakana Code（Fugu Max v2）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "mentions": 1,
+   "sources": [
+    "https://sakana.ai/sakana-code-release/"
+   ],
+   "note": "Sakana AI の OSS コーディングエージェント"
+  },
+  {
+   "name": "Meesho mReview（低リスク PR の自動承認）",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/business/customer-stories/meesho-code-review-codex"
+   ],
+   "note": "検証役が裏付けのない指摘を捨てる"
+  },
+  {
+   "name": "エージェント運用の観測記録（Thoughtworks）",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "mentions": 1,
+   "sources": [
+    "https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking"
+   ],
+   "note": "文章規則の遵守85-95%、完了は2信号"
+  },
+  {
+   "name": "OpenAI 企業 AI 利用報告",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/index/enterprise-ai-in-2027"
+   ],
+   "note": "エージェント出力比率76%、上位と中位の差8.1倍"
+  },
+  {
+   "name": "AI-Hulud",
+   "kind": "incident",
+   "status": "candidate",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "mentions": 1,
+   "sources": [
+    "https://www.air.security/blog-posts/ai-hulud"
+   ],
+   "note": "エージェント設定ファイル経由のワーム（一次12/10）"
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "kind": "repo",
+   "status": "candidate",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "自律型レッドチームエージェント"
   }
  ]
 }
