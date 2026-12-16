@@ -117,8 +117,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-16",
-   "mentions": 30,
+   "last_seen": "2026-12-17",
+   "mentions": 31,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -149,7 +149,8 @@
     "https://arxiv.org/abs/2611.34875",
     "https://arxiv.org/abs/2612.01448",
     "https://arxiv.org/abs/2612.02506",
-    "https://go.dev/blog/llm-era"
+    "https://go.dev/blog/llm-era",
+    "https://arxiv.org/abs/2612.24188"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -949,8 +950,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-15",
-   "mentions": 19,
+   "last_seen": "2026-12-17",
+   "mentions": 20,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -967,7 +968,8 @@
     "https://arxiv.org/abs/2612.14628",
     "https://github.com/cloudflare/security-audit-skill",
     "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-    "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+    "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1720,13 +1722,14 @@
   {
    "name": "Gemini Decisions API (Google)",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "watching",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-11",
-   "mentions": 2,
+   "last_seen": "2026-12-17",
+   "mentions": 3,
    "sources": [
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "https://latent.space/p/decision-models-security/"
+    "https://latent.space/p/decision-models-security/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
    ],
    "note": "Google の決定モデル API（Gemini Decision 1）。生成せず確率を返す。Jev 系の主要ベンダー参入"
   },
@@ -3803,8 +3806,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
-   "mentions": 4,
+   "last_seen": "2026-12-17",
+   "mentions": 5,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -4697,12 +4700,84 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "mentions": 1,
+   "last_seen": "2026-12-17",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
    "note": "自律型レッドチームエージェント"
+  },
+  {
+   "name": "Pull request artifacts (GitHub)",
+   "kind": "feature",
+   "status": "candidate",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "mentions": 1,
+   "sources": [
+    "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+   ],
+   "note": "PRにMarkdown/HTMLの検証証拠をコミット単位で添付"
+  },
+  {
+   "name": "GitHub Copilot Evals",
+   "kind": "tool",
+   "status": "candidate",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "mentions": 1,
+   "sources": [
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+   ],
+   "note": "評価駆動のskill作成・CI用Evals Action"
+  },
+  {
+   "name": "AI レビュー指摘の対応予測（Atlassian）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.24188"
+   ],
+   "note": "対応される指摘95%を残し不要22%を除外"
+  },
+  {
+   "name": "Gemini Titanium / Fairwind Beacon",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "mentions": 1,
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   ],
+   "note": "審査制のサイバー防御モデル"
+  },
+  {
+   "name": "Sign in with Claude",
+   "kind": "feature",
+   "status": "candidate",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "mentions": 1,
+   "sources": [
+    "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude"
+   ],
+   "note": "ベータ。公開日未確認"
+  },
+  {
+   "name": "shanraisshan/claude-code-best-practice",
+   "kind": "repo",
+   "status": "candidate",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "Trending +899"
   }
  ]
 }

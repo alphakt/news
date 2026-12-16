@@ -1975,6 +1975,41 @@
    "date": "2026-12-16",
    "key": "azure-devops-copilot-app-preview-skip-date",
    "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "github-pull-request-artifacts-preview",
+   "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "github-copilot-evals-skills-howto",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "gemini-decision-2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "arxiv-atlassian-review-actionability",
+   "url": "https://arxiv.org/abs/2612.24188"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "gemini-titanium-cyber",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "stockmark-nikkei-unauthorized-use",
+   "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03509/"
+  },
+  {
+   "date": "2026-12-17",
+   "key": "sign-in-with-claude-beta-skip-date",
+   "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude"
   }
  ]
 }

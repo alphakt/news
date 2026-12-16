@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月17日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月17日（木）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は6件。すぐ試せるのは3件：GitHub の「Pull request artifacts」（PR に検証の証拠を Markdown／HTML で付けられる）、skill を評価で固めてから書く GitHub の手順、出力無料の判断特化モデル「Gemini Decision 2」。追跡対象は、AI レビューの指摘を「対応されそうか」で選り分ける Atlassian の実証、Google のサイバー防御モデル「Gemini Titanium」。日本関連では、ストックマークが日経グループの記事の無断利用で謝罪した件を取り上げた。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>GitHub、PR に検証の証拠を添付できる「Pull request artifacts」をパブリックプレビュー公開——Markdown／HTML のレポートをコミット単位で紐づけ、人もエージェントも API・CLI・MCP から書き込める</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">GitHub は12月15日、PR に新設の「Artifacts」タブを加えた。添付できるのは Markdown（画像・動画を含められる）と HTML（対話的な自己完結レポートも可）で、UI の前後比較、性能分析、構成図、変更箇所の案内（コードツアー）、レビュー要約などを想定する。各 artifact は特定のコミットに紐づけられ、どの版を説明したものかが分かる。作成手段は REST API（<code>PUT /repos/{owner}/{repo}/pulls/{pr_number}/artifacts/{name}</code>）、gh 拡張 <code>gh-pr-artifact</code>、GitHub MCP Server v2.3.0 以降（<code>pull_request_artifacts</code> を有効化）、Actions と Agentic Workflows。Copilot コードレビューは概要を artifact として出す。github.com の全員が Feature Preview から有効化できる。</p>
+      <ul class="sowhat"><li><b>DEV</b>エージェントに「テスト結果・スクリーンショット・性能比較を artifact に出してから PR を出す」と指示すれば、レビュー側は差分を読む前に証拠を見られる。</li><li><b>PM</b>AI 生成 PR のレビュー詰まりへの GitHub 側の答え。「証拠のない PR はレビューしない」を受け入れ条件にできる。</li></ul>
+      <div class="howto"><b>どう試す：</b>Feature Preview で「Pull Request Artifacts」を有効にし、CI に <code>gh-pr-artifact</code> でテスト結果の HTML を公開する1ステップを足して、レビュー時間が変わるかを1週間見る。</div>
+      <div class="source">出典：<a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/" target="_blank" rel="noopener">GitHub Changelog「Pull request artifacts are now in public preview」（2026-12-15）</a></div>
+      <div class="note">容量・件数・保持期間・権限の制限は公表されていない。GitHub Enterprise Server での提供にも触れていない。</div>
+      <div class="comment"><b>コメント：</b>「AI が書いたコードは人が読みきれない」問題を、読む量を減らすのではなく証拠を先に見せる方向で解こうとしており、レビュー規程の書き方も変わりそうだ。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>GitHub、skill を「先に評価を作ってから書く」手順を公開——空の SKILL.md と合否判定（grader）付きの評価を先に用意し、1回に1か所だけ直して再実行、最後に3モデルで費用まで比べる</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">GitHub は12月16日のブログで、Copilot の skill を評価駆動で作る9段階の手順を示した。繰り返し手直ししている作業を1つ選び、入力・期待する出力・確認できる成功基準を書き、実際の入力を2〜3件（うち1件は修正が要ったもの）用意する。次に名前と説明だけの空の <code>SKILL.md</code> を作り、「GitHub Copilot Evals」で入力（stimuli）と合否判定（grader）を生成する。依頼文に skill 名を入れない、skill が読み込まれたかを記録する判定を入れる、といった注意点も挙げる。失敗は skill と評価のどちらが悪いかを切り分け、1回に1か所だけ直す。最後に同じ評価で3モデルを比べ、所要時間・トークン・AI クレジット費用まで見る。CI 用の Evals Action もある。</p>
+      <ul class="sowhat"><li><b>DEV</b>skill や CLAUDE.md の規則を「書いて終わり」にせず、評価で効いているかを確かめる型として、Copilot 以外のエージェントにもそのまま使える。</li><li><b>PM</b>モデル選定を「費用と合格率」の表で説明できる。skill の改修をレビュー可能な単位（1変更1再実行）で管理できる。</li></ul>
+      <div class="howto"><b>どう試す：</b>チームでよく手直しする作業（例：PR 説明文の作成）を1つ選び、成功基準3項目と実例3件で評価を先に作ってから、既存の skill を当てて合格率を測る。</div>
+      <div class="source">出典：<a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/" target="_blank" rel="noopener">GitHub Blog「How to use evals to make GitHub Copilot more effective」（2026-12-16）</a></div>
+      <div class="note">手順の紹介で、効果の実測値は示されていない（「トークン20%削減」は目標例）。</div>
+      <div class="comment"><b>コメント：</b>前々号で紹介した「skill の手順はモデルに破られる」記録への実務的な返答で、規則を文章で増やす前に測る、という順番が標準になりつつある。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Google、判断特化モデル「Gemini Decision 2」を公開——入力100万トークン0.1ドルで出力は無料のまま、Decision Index は66から79に向上し、移行はモデル ID の差し替えと較正ガイドの確認だけ</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Google は12月15日、文章を生成せず、はい／いいえ・多肢選択・採点基準への当てはめを確率で返す判断特化モデルの第2版を公開した。料金は入力100万トークン0.1ドルで出力は課金せず、共通の入力は1リクエストで1回だけ課金されるため、1つの文書に数百の質問をまとめて投げられる。コンテキストは最大25.6万トークン、API の応答は120〜170ミリ秒。Artificial Analysis の Decision Index は79で首位タイ（13ポイント向上）。YouTube の推薦品質評価や Google ショッピングの出品選別に使われている。Google AI Studio（試作用の無料枠あり）と Gemini Decisions API で提供し、企業向けは Google Cloud でパブリックプレビュー。LangChain、LiteLLM、OpenRouter などからも使える。</p>
+      <ul class="sowhat"><li><b>DEV</b>エージェントの分岐判断、PR のリスク分類、問い合わせの振り分けなどを生成モデルから切り出せば、費用と遅延を大きく下げられる。</li><li><b>CONSULT</b>「AI の判定は高い・遅い」という懸念に対し、大量の審査・分類業務の費用見積もりを桁で変えられる材料になる。</li></ul>
+      <div class="howto"><b>どう試す：</b>既存の分類プロンプト（例：問い合わせの部門振り分け）を AI Studio の無料枠で <code>gemini-decision-2</code> に置き換え、過去100件で正解率と1件あたり費用を現行モデルと比べる。Decision 1 利用中なら較正の移行ガイドを先に読む。</div>
+      <div class="source">出典：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google「Gemini Decision 2」（2026-12-15）</a></div>
+      <div class="note">ITmedia の報道によれば、100万タスクあたり費用は341ドルで、同点首位の Fastino「GLiDE v1.3」（142ドル）より高い。企業向けはプレビュー段階。</div>
+      <div class="comment"><b>コメント：</b>判断モデルは Microsoft・OpenAI・NVIDIA も出しており、「生成」と「判断」を分けて設計するのがエージェント構築の前提になってきた。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AI レビューの指摘は3〜5割しか対応されない——Atlassian の社内データを含む研究、「対応されそうか」を予測して出す前に絞る関門で、対応される指摘の95%を残しつつ不要な指摘の22%を落とした</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月15日に arXiv に投稿された論文（ICSE 2027 の実務トラックに採択）は、エージェント型コードレビューのコメントに開発者が実際に対応するかを、レビュー時点で予測できるかを調べた。データは OSS の約1万件と Atlassian 社内リポジトリの約1.2万件。判定のはっきりしたコメントのうち対応されたのは32.8〜52.2%で、対応はコメントの箇所の外に及ぶことも多かった。微調整した小型モデルは強力な LLM のゼロショットと同等の精度で、誤警報は少なかった。対応される指摘の95%を残す設定にした関門は、OSS の評価データで平均95.2%を残し、対応されない指摘の22.3%を除いた。OSS で学習したモデルを社内に移す際の教訓も報告している。</p>
+      <ul class="sowhat"><li><b>DEV</b>AI レビューの指摘が多すぎて無視される問題には、モデルを替えるより「出す前の選別」を足すほうが効く可能性がある。</li><li><b>PM</b>AI レビュー導入の効果は「指摘数」ではなく「対応された率」で測るべきという根拠になる。半分は捨てられている前提で工数を見る。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.24188" target="_blank" rel="noopener">arXiv 2612.24188「From Open Source to Industry: An Experience Report on Actionability Prediction for Agentic Code Reviews」（2026-12-15）</a></div>
+      <div class="note">除外率22.3%は OSS の評価データでの値。Atlassian 社内データでの数値は要旨に示されていない。</div>
+      <div class="comment"><b>コメント：</b>「AI レビューは雑音が多い」という現場の感覚に初めて産業規模の数字が付いた形で、社内で効果を測るときの指標の作り方として参考になる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Google、サイバー防御特化のフロンティアモデル「Gemini Titanium」を発表——審査を通った組織だけに提供し、入力100万トークン6ドル・出力30ドル。研究者5人が48時間で100件超の未知の脆弱性を報告</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">Google は12月16日、脆弱性発見、攻撃手法の検証、侵入テスト、パッチ作成、リバースエンジニアリング、SOC 業務、AI のレッドチームに向けたモデルを発表した。提供は審査制で、重要インフラ事業者・同盟国政府・認可された研究者向けの新しい上位枠「Fairwind Beacon」と、企業の AppSec・SOC チームやセキュリティベンダー向けの通常枠がある。CrowdStrike、Palo Alto Networks、Zscaler など9社が先行検証した。料金は入力100万トークン6ドル・出力30ドル。Chrome の試験では140件の未知の脆弱性を見つけ、間接プロンプトインジェクションの攻撃成功率は0.3%（Gemini 4 Neon は2.3%）としている。今後 Gemini for business の API で順次広げる。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>OpenAI・Anthropic に続き Google も「防御用の高性能モデルは審査制」に揃った。セキュリティ診断に AI を組み込む提案では、どの枠に申請できるかが前提条件になる。</li><li><b>PM</b>攻撃側も同水準の AI を使う前提で、脆弱性対応の SLA とパッチ適用の速度を見直す時期に来ている。</li></ul>
+      <div class="source">出典：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">Google「Advancing frontier cyber defense with Gemini Titanium」（2026-12-16）</a></div>
+      <div class="note">ベンチマーク値はすべて Google の自社発表。日本の組織が審査対象になるかは明記されていない。</div>
+      <div class="comment"><b>コメント：</b>高性能な防御用モデルほど提供先を絞るという流れが主要3社で揃い、セキュリティ分野の AI 活用は「申請して認められた組織だけが使える」段階に入った。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>ストックマーク、日経グループの記事の無断利用で謝罪——2018年の誓約後も要約利用を続けていた。生成 AI の学習・要約への利用は12月末、検索・配信目的のクロールは2027年6月末までに停止し、保有データも削除</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">日経BPと日本経済新聞社は12月16日、生成 AI サービス「Aconnect」などを手がけるストックマークから謝罪を受けたと発表した。同社は2018年9月に記事の要約などをやめると誓約していたが、その後も無断利用を続け、定められた報告義務も果たしていなかった。同社は誓約違反を認め、今後の無断利用を一切やめる誓約書を出した。生成 AI の学習・要約を目的とした記事の利用は2026年12月末まで、検索・配信目的のクロールと表示は2027年6月末までに停止し、クローラーのユーザーエージェントを開示し、保有する記事データは技術的に可能な限り削除する。日経BPは今後も厳正に対処するとしている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>国内の生成 AI ニュース・調査系サービスを選ぶ際、「どの記事を、どの契約で使っているか」を確認項目に加える根拠になる。提供停止で機能が変わるリスクもある。</li><li><b>PM</b>社内 RAG や情報収集エージェントで外部記事を取り込む場合も、利用規約と権利処理の確認を要件定義に入れる必要がある。</li></ul>
+      <div class="source">出典：<a href="https://xtech.nikkei.com/atcl/nxt/news/24/03509/" target="_blank" rel="noopener">日経クロステック「日経グループの記事の無断利用でストックマークが謝罪」（2026-12-16）</a></div>
+      <div class="note">当事者（日経BP）側の発表。どのサービスでどの規模の利用があったか、利用者への影響は示されていない。</div>
+      <div class="comment"><b>コメント：</b>国内でも報道機関が AI サービスの記事利用に期限付きの停止を求める段階に入り、記事の AI 利用は「契約して払う」か「止める」かに収れんしつつある。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>GitHub Trending は <code>BitterSecurity/Decepticon</code>（+2,615）、<code>heygen-com/hyperframes</code>（+2,126）、<code>mattpocock/skills</code>（+1,313）、<code>shanraisshan/claude-code-best-practice</code>（+899）、<code>openai/plugins</code>（+621）が上位（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+      <li>Anthropic のドキュメントに、Claude アカウントで外部アプリにログインできる「Sign in with Claude」（ベータ、OIDC＋PKCE）の説明が追加された。公開日が確認できないため本編外（<a href="https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude" target="_blank" rel="noopener">Claude Platform Docs</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Pull request artifacts（GitHub）、GitHub Copilot Evals（評価駆動の skill 作成）、Gemini Decision 2、AI レビュー指摘の対応予測（Atlassian）、Gemini Titanium／Fairwind Beacon、Sign in with Claude、shanraisshan/claude-code-best-practice。</li>
+      <li>再言及：Gemini Decisions API（第2版で watching へ昇格）、Agent Skills（SKILL.md）（GitHub の評価手順）、AI 生成 PR の人間レビュー枠組み（PR artifacts・Atlassian）、mattpocock/skills と BitterSecurity/Decepticon（Trending 継続、Decepticon は2日連続）。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
