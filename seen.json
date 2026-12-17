@@ -2010,6 +2010,51 @@
    "date": "2026-12-17",
    "key": "sign-in-with-claude-beta-skip-date",
    "url": "https://platform.claude.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "digital-agency-ai-driven-dev-guidebook-ds930",
+   "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "arxiv-agent-pr-security-fix-verification-gap",
+   "url": "https://arxiv.org/abs/2612.25697"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "linear-orbit-linear-code-review-agent",
+   "url": "https://linear.app/changelog/2026-12-17-orbit-launches"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "arxiv-when-skill-libraries-help",
+   "url": "https://arxiv.org/abs/2612.26833"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "mistral-5-nano-flash",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "claude-for-outlook-ga-m365",
+   "url": "https://claude.com/ja/resources/articles/claude-for-microsoft-365-enterprise"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "kiro-memory-evals-brief",
+   "url": "https://aws.amazon.com/jp/blogs/news/memory-evals/"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "aws-e2e-testing-skill-skip-date",
+   "url": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/"
+  },
+  {
+   "date": "2026-12-18",
+   "key": "anthropic-agent-infra-delay-skip-date",
+   "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
   }
  ]
 }

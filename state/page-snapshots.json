@@ -18,6 +18,7 @@
    "https://code.claude.com/docs/en/computer-use",
    "https://code.claude.com/docs/en/jetbrains",
    "https://code.claude.com/docs/en/github-enterprise-server",
+   "https://code.claude.com/docs/en/mcp",
    "https://code.claude.com/docs/en/code-mode",
    "https://code.claude.com/docs/en/auto-mode-classifier-billing",
    "https://code.claude.com/docs/en/agent-view",
@@ -29,7 +30,7 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-12-16T23:05:56.192285+00:00"
+  "checked": "2026-12-17T23:05:35.317765+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
@@ -61,51 +62,108 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-12-16T23:05:56.410747+00:00"
+  "checked": "2026-12-17T23:05:35.547093+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
    "https://docs.anthropic.com/docs/en/home",
-   "https://docs.anthropic.com/docs/en/managed-agents/overview",
-   "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/overview",
-   "https://docs.anthropic.com/docs/en/models/overview",
-   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/overview",
-   "https://docs.anthropic.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
-   "https://docs.anthropic.com/docs/en/release-notes/overview",
+   "https://docs.anthropic.com/docs/en/manage-claude/administering-claude",
    "https://docs.anthropic.com/docs/en/api/overview",
-   "https://docs.anthropic.com/docs/en/managed-agents/migration",
-   "https://docs.anthropic.com/docs/en/api/migration-2026-10-21",
-   "https://docs.anthropic.com/docs/en/manage-claude/opentelemetry",
-   "https://docs.anthropic.com/docs/en/manage-claude/compliance-activity-feed",
+   "https://docs.anthropic.com/docs/en/manage-claude/authentication",
+   "https://docs.anthropic.com/docs/en/models/overview",
+   "https://docs.anthropic.com/docs/en/get-started",
+   "https://docs.anthropic.com/docs/en/managed-agents/overview",
+   "https://docs.anthropic.com/docs/en/models/fable-5-2/overview",
+   "https://docs.anthropic.com/docs/en/models/opus-5-5/overview",
+   "https://docs.anthropic.com/docs/en/models/sonnet-5-5/overview",
+   "https://docs.anthropic.com/docs/en/models/haiku-5-5/overview",
+   "https://docs.anthropic.com/docs/en/manage-claude/admin-api-keys",
+   "https://docs.anthropic.com/docs/en/manage-claude/user-management",
+   "https://docs.anthropic.com/docs/en/manage-claude/claude-tag-api",
+   "https://docs.anthropic.com/docs/en/manage-claude/organization-webhooks",
+   "https://docs.anthropic.com/docs/en/manage-claude/user-profiles",
+   "https://docs.anthropic.com/docs/en/manage-claude/oauth-apps/overview",
+   "https://docs.anthropic.com/docs/en/manage-claude/oauth-apps/linked-billing",
    "https://docs.anthropic.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude",
+   "https://docs.anthropic.com/docs/en/manage-claude/usage-cost-analytics-api",
+   "https://docs.anthropic.com/docs/en/manage-claude/rate-limits-api",
+   "https://docs.anthropic.com/docs/en/manage-claude/analytics-api",
+   "https://docs.anthropic.com/docs/en/manage-claude/spend-limits-api",
+   "https://docs.anthropic.com/docs/en/manage-claude/project-tags",
+   "https://docs.anthropic.com/docs/en/manage-claude/opentelemetry",
+   "https://docs.anthropic.com/docs/en/manage-claude/api-and-data-retention",
+   "https://docs.anthropic.com/docs/en/manage-claude/microsoft-foundry-data-handling",
+   "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview",
+   "https://docs.anthropic.com/docs/en/manage-claude/data-residency",
+   "https://docs.anthropic.com/docs/en/manage-claude/access-transparency",
+   "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/human-review-and-access-transparency",
+   "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/flagged-cases",
+   "https://docs.anthropic.com/docs/en/manage-claude/cmek",
+   "https://docs.anthropic.com/docs/en/manage-claude/inference-hooks",
+   "https://docs.anthropic.com/docs/en/manage-claude/compliance-api",
+   "https://docs.anthropic.com/docs/en/manage-claude/ip-allowlist",
+   "https://docs.anthropic.com/docs/en/manage-claude/ip-allowlist-api",
+   "https://docs.anthropic.com/docs/en/build-with-claude/overview",
+   "https://docs.anthropic.com/docs/en/release-notes/overview",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/sdks/terraform",
+   "https://docs.anthropic.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
+   "https://docs.anthropic.com/docs/en/api/beta-headers",
+   "https://docs.anthropic.com/docs/en/api/messages/create",
+   "https://docs.anthropic.com/docs/en/api/beta/agents/create",
+   "https://docs.anthropic.com/docs/en/api/beta/sessions/create",
+   "https://docs.anthropic.com/docs/en/api/compliance",
+   "https://docs.anthropic.com/docs/en/api/beta/organization",
+   "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/overview",
+   "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "https://docs.anthropic.com/docs/en/build-with-claude/context-windows",
+   "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/overview",
+   "https://docs.anthropic.com/docs/en/test-and-evaluate/develop-tests",
+   "https://docs.anthropic.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+   "https://docs.anthropic.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency",
+   "https://docs.anthropic.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+   "https://docs.anthropic.com/docs/en/test-and-evaluate/strengthen-guardrails/increase-consistency",
+   "https://docs.anthropic.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+   "https://docs.anthropic.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-prompt-leak",
+   "https://docs.anthropic.com/docs/en/about-claude/api-credits-for-subscribers",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/authentication",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/using",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/scripting",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/apply",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/sessions-connect",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/libraries/apple-foundation-models",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/libraries/openai-sdk",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/sdks/terraform/authentication",
+   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior",
+   "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/ticket-routing",
+   "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/customer-support-chat",
+   "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/content-moderation",
+   "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/legal-summarization",
+   "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/commerce-agents",
+   "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/platforms",
+   "https://docs.anthropic.com/docs/en/manage-claude/compliance-activity-feed",
    "https://docs.anthropic.com/docs/en/manage-claude/oauth-apps/sign-in-with-claude-setup",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/advisor-tool",
    "https://docs.anthropic.com/docs/en/manage-claude/workload-identity-federation",
+   "https://docs.anthropic.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags/chat-and-session-tags",
    "https://docs.anthropic.com/docs/en/managed-agents/limited-sandbox-api-calls",
    "https://docs.anthropic.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed",
-   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/libraries/openai-sdk",
-   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/sdks/terraform",
-   "https://docs.anthropic.com/docs/en/manage-claude/compliance-api",
-   "https://docs.anthropic.com/docs/en/manage-claude/project-tags",
    "https://docs.anthropic.com/docs/en/build-with-claude/batch-processing",
    "https://docs.anthropic.com/docs/en/manage-claude/usage-cost-analytics-api/projects-and-project-tags",
-   "https://docs.anthropic.com/docs/en/manage-claude/ip-allowlist-api",
    "https://docs.anthropic.com/docs/en/managed-agents/async-tools",
    "https://docs.anthropic.com/docs/en/manage-claude/compliance-security-posture/overview",
    "https://docs.anthropic.com/docs/en/managed-agents/self-hosted/pause-an-agent",
    "https://docs.anthropic.com/docs/en/managed-agents/self-hosted/workload-authorization-grants",
    "https://docs.anthropic.com/docs/en/managed-agents/workload-authorization-grants",
+   "https://docs.anthropic.com/docs/en/manage-claude/claude-tag-bundle-repositories",
+   "https://docs.anthropic.com/docs/en/manage-claude/claude-tag-bundle-plugins",
    "https://docs.anthropic.com/docs/en/managed-agents/amazon-bedrock",
-   "https://docs.anthropic.com/docs/en/manage-claude/analytics-api",
    "https://docs.anthropic.com/docs/en/about-claude/model-deprecations",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/users/list",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/connectors/list",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/apps/chat/projects/list",
-   "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview",
    "https://docs.anthropic.com/docs/en/manage-claude/enterprise-frontier-safeguards/customer-owned-storage",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/skills/list",
    "https://docs.anthropic.com/docs/en/api/beta/organization/analytics/plugins/list",
-   "https://docs.anthropic.com/docs/en/manage-claude/oauth-apps/linked-billing",
    "https://docs.anthropic.com/docs/en/build-with-claude/text-watermark",
    "https://docs.anthropic.com/docs/en/managed-agents/self-hosted",
    "https://docs.anthropic.com/docs/en/managed-agents/self-hosted-sandboxes",
@@ -116,25 +174,18 @@
    "https://docs.anthropic.com/docs/en/models/fable-5-2/whats-new-fable-5-2",
    "https://docs.anthropic.com/docs/en/models/fable-5-2/migration-guide",
    "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
-   "https://docs.anthropic.com/docs/en/manage-claude/ip-allowlist",
-   "https://docs.anthropic.com/docs/en/api/beta/organization",
    "https://docs.anthropic.com/docs/en/api/handle-errors",
    "https://docs.anthropic.com/docs/en/build-with-claude/message-threads",
-   "https://docs.anthropic.com/docs/en/manage-claude/usage-cost-analytics-api",
    "https://docs.anthropic.com/docs/en/manage-claude/usage-cost-api",
-   "https://docs.anthropic.com/docs/en/manage-claude/claude-tag-api",
-   "https://docs.anthropic.com/docs/en/manage-claude/user-profiles",
+   "https://docs.anthropic.com/docs/en/api/migration-2026-10-21",
    "https://docs.anthropic.com/docs/en/api/user_profiles/list",
-   "https://docs.anthropic.com/docs/en/manage-claude/inference-hooks",
    "https://docs.anthropic.com/docs/en/api/user_profiles",
-   "https://docs.anthropic.com/docs/en/manage-claude/organization-webhooks",
    "https://docs.anthropic.com/docs/en/api/beta/organization/webhooks",
    "https://docs.anthropic.com/settings/capabilities",
    "https://docs.anthropic.com/docs/en/managed-agents/tools-web-restrictions",
    "https://docs.anthropic.com/docs/en/managed-agents/scheduled-deployments",
    "https://docs.anthropic.com/docs/en/managed-agents/workflow-runs",
    "https://docs.anthropic.com/docs/en/manage-claude/compliance-content-data",
-   "https://docs.anthropic.com/docs/en/build-with-claude/context-windows",
    "https://docs.anthropic.com/docs/en/build-with-claude/thinking",
    "https://docs.anthropic.com/docs/en/build-with-claude/effort",
    "https://docs.anthropic.com/docs/en/build-with-claude/claude-in-amazon-bedrock",
@@ -144,8 +195,6 @@
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/browser-use-tool",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
-   "https://docs.anthropic.com/docs/en/about-claude/api-credits-for-subscribers",
-   "https://docs.anthropic.com/docs/en/models/sonnet-5-5/overview",
    "https://docs.anthropic.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5",
    "https://docs.anthropic.com/docs/en/models/sonnet-5-5/migration-guide",
    "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5",
@@ -153,14 +202,10 @@
    "https://docs.anthropic.com/docs/en/models/opus-5-5/whats-new-opus-5-5",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
    "https://docs.anthropic.com/docs/en/build-with-claude/compaction-on-demand",
-   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/sessions-connect",
-   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/apply",
    "https://docs.anthropic.com/docs/en/models/fable-5-1/overview",
    "https://docs.anthropic.com/docs/en/build-with-claude/structured-outputs",
    "https://docs.anthropic.com/docs/en/build-with-claude/preserved-thinking",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
-   "https://docs.anthropic.com/docs/en/manage-claude/user-management",
-   "https://docs.anthropic.com/docs/en/manage-claude/spend-limits-api",
    "https://docs.anthropic.com/docs/en/api/versioning",
    "https://docs.anthropic.com/docs/en/manage-claude/compliance-sessions",
    "https://docs.anthropic.com/docs/en/agents-and-tools/agent-skills/overview",
@@ -168,13 +213,11 @@
    "https://docs.anthropic.com/docs/en/managed-agents/memory",
    "https://docs.anthropic.com/docs/en/managed-agents/self-hosted-sandboxes-memory",
    "https://docs.anthropic.com/docs/en/managed-agents/budgets",
-   "https://docs.anthropic.com/docs/en/manage-claude/data-residency",
    "https://docs.anthropic.com/docs/en/managed-agents/github",
    "https://docs.anthropic.com/docs/en/models/opus-5/overview",
    "https://docs.anthropic.com/docs/en/build-with-claude/refusals-and-fallback",
    "https://docs.anthropic.com/docs/en/managed-agents/event-deltas",
    "https://docs.anthropic.com/docs/en/build-with-claude/mid-conversation-system-messages",
-   "https://docs.anthropic.com/docs/en/manage-claude/access-transparency",
    "https://docs.anthropic.com/docs/en/api/beta/organization/api_keys/list",
    "https://docs.anthropic.com/docs/en/models/sonnet-5/overview",
    "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5",
@@ -187,7 +230,6 @@
    "https://docs.anthropic.com/docs/en/api/claude-platform-on-aws-iam-actions",
    "https://docs.anthropic.com/docs/en/models/fable-5/overview",
    "https://docs.anthropic.com/docs/en/build-with-claude/handling-stop-reasons",
-   "https://docs.anthropic.com/docs/en/cli-sdks-libraries/libraries/apple-foundation-models",
    "https://docs.anthropic.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals",
    "https://docs.anthropic.com/docs/en/managed-agents/multiagent-orchestration",
    "https://docs.anthropic.com/docs/en/about-claude/models/migration-guide",
@@ -195,8 +237,6 @@
    "https://docs.anthropic.com/docs/en/build-with-claude/task-budgets",
    "https://docs.anthropic.com/docs/en/managed-agents/vaults",
    "https://docs.anthropic.com/docs/en/managed-agents/webhooks",
-   "https://docs.anthropic.com/docs/en/manage-claude/authentication",
-   "https://docs.anthropic.com/docs/en/manage-claude/rate-limits-api",
    "https://docs.anthropic.com/docs/en/models/opus-4-7/overview",
    "https://docs.anthropic.com/docs/en/cli-sdks-libraries/cli/quickstart",
    "https://docs.anthropic.com/docs/en/api/messages",
@@ -219,9 +259,11 @@
    "https://docs.anthropic.com/docs/en/about-claude/models/model-ids-and-versions",
    "https://docs.anthropic.com/docs/en/build-with-claude/token-counting",
    "https://docs.anthropic.com/",
-   "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/parallel-tool-use"
+   "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+   "https://docs.anthropic.com/docs/en/about-claude/pricing",
+   "https://docs.anthropic.com/docs/en/release-notes/overview.md"
   ],
-  "checked": "2026-12-16T23:05:56.973543+00:00"
+  "checked": "2026-12-17T23:05:36.097109+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -265,10 +307,6 @@
    "https://developers.openai.com/api/docs/bots",
    "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder",
    "https://developers.openai.com/api/docs/guides/evals",
-   "https://developers.openai.com/api/docs/guides/model-optimization",
-   "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
-   "https://developers.openai.com/api/docs/guides/vision-fine-tuning",
-   "https://developers.openai.com/api/docs/guides/fine-tuning-best-practices",
    "https://developers.openai.com/api/docs/assistants/migration",
    "https://developers.openai.com/api/docs/guides/model-selection",
    "https://developers.openai.com/api/docs/guides/text",
@@ -396,6 +434,7 @@
    "https://developers.openai.com/plugins/build/chatgpt-ui",
    "https://developers.openai.com/plugins/build/mcp-events",
    "https://developers.openai.com/plugins/build/auth",
+   "https://developers.openai.com/plugins/build/managed-authorization",
    "https://developers.openai.com/plugins/build/skills",
    "https://developers.openai.com/plugins/build/plugins",
    "https://developers.openai.com/plugins/deploy/connect-chatgpt",
@@ -676,6 +715,7 @@
    "https://developers.openai.com/api/docs/guides/direct-preference-optimization",
    "https://developers.openai.com/api/docs/models/gpt-4o",
    "https://developers.openai.com/api/docs/guides/distillation",
+   "https://developers.openai.com/api/docs/guides/vision-fine-tuning",
    "https://developers.openai.com/api/docs/guides/moderation",
    "https://developers.openai.com/api/docs/models/chatgpt-4o-latest",
    "https://developers.openai.com/api/docs/api-reference/administration",
@@ -690,7 +730,7 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-12-16T23:05:57.304422+00:00"
+  "checked": "2026-12-17T23:05:36.411924+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
@@ -711,11 +751,11 @@
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-12-16T23:05:57.528222+00:00"
+  "checked": "2026-12-17T23:05:36.600963+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-12-16T23:05:57.988593+00:00"
+  "checked": "2026-12-17T23:05:37.056333+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -930,7 +970,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-12-16T23:05:58.794686+00:00"
+  "checked": "2026-12-17T23:05:37.518785+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -1020,11 +1060,14 @@
    "https://www.ppc.go.jp/application/kisei_kaikaku/",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-12-16T23:06:00.053109+00:00"
+  "checked": "2026-12-17T23:05:38.619649+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
    "https://www.soumu.go.jp/english/index.html",
+   "https://www.soumu.go.jp/menu_news/s-news/02kiban12_04000439.html",
+   "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000611.html",
+   "https://www.soumu.go.jp/menu_news/s-news/01kiban16_02000395.html",
    "https://www.soumu.go.jp/menu_news/s-news/01ryutsu06_02000490.html",
    "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000136.html",
    "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000367.html",
@@ -1059,7 +1102,7 @@
    "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000309.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-12-16T23:06:01.072454+00:00"
+  "checked": "2026-12-17T23:05:39.627439+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1089,7 +1132,9 @@
    "https://www.anthropic.com/contact-sales",
    "https://www.anthropic.com/customers",
    "https://www.anthropic.com/news",
-   "https://www.anthropic.com/customers/harvey",
+   "https://www.anthropic.com/customers/t-mobile",
+   "https://www.anthropic.com/customers/tamko",
+   "https://www.anthropic.com/customers/canto",
    "https://www.anthropic.com/customers/alter-domus",
    "https://www.anthropic.com/customers/doppel",
    "https://www.anthropic.com/customers/netomi",
@@ -1102,9 +1147,6 @@
    "https://www.anthropic.com/customers/salesforce",
    "https://www.anthropic.com/customers/mercado-libre",
    "https://www.anthropic.com/customers/travelers",
-   "https://www.anthropic.com/customers/paypal",
-   "https://www.anthropic.com/customers/aig-case-study",
-   "https://www.anthropic.com/customers/mid-ohio-food-collective",
    "https://www.anthropic.com/solutions/small-business",
    "https://www.anthropic.com/programs/frontier-academy",
    "https://www.anthropic.com/engineering",
@@ -1124,7 +1166,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-12-16T23:06:01.572885+00:00"
+  "checked": "2026-12-17T23:05:40.423908+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1136,9 +1178,10 @@
    "https://cloud.google.com/customers/kraftheinz",
    "https://cloud.google.com/customers/etsy-ai",
    "https://cloud.google.com/customers/bloomberg-media-knowledge-catalog",
+   "https://cloud.google.com/customers/hughes-gemini-platform",
    "https://cloud.google.com/customers/stape",
-   "https://cloud.google.com/customers/apexleaders",
    "https://cloud.google.com/customers/gordonfoodservice",
+   "https://cloud.google.com/customers/apexleaders",
    "https://cloud.google.com/customers/truetimehealth",
    "https://cloud.google.com/customers/flifamily",
    "https://cloud.google.com/customers/edspanglobal",
@@ -1146,7 +1189,6 @@
    "https://cloud.google.com/customers/smartling",
    "https://cloud.google.com/customers/sesame-gemini",
    "https://cloud.google.com/customers/datadome",
-   "https://cloud.google.com/customers/aubuchonrealtycompany",
    "https://cloud.google.com/blog/products/ai-machine-learning/google-named-a-leader-in-the-gartner-magic-quadrant",
    "https://cloud.google.com/why-google-cloud",
    "https://cloud.google.com/ai",
@@ -1387,7 +1429,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-12-16T23:06:01.913800+00:00"
+  "checked": "2026-12-17T23:05:40.764177+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1461,7 +1503,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-12-16T23:06:03.109568+00:00"
+  "checked": "2026-12-17T23:05:41.406595+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1475,7 +1517,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-12-16T23:06:03.864080+00:00"
+  "checked": "2026-12-17T23:05:42.180501+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1567,11 +1609,12 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-12-16T23:06:04.691377+00:00"
+  "checked": "2026-12-17T23:05:42.602093+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
    "https://www.kpmg.com/jp/ja/misc/generic-contact-page.html",
+   "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kc-ai-ea.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kpmg-sakana-ai-coffee-bench.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/11/erp-business-value.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/diversity-inclusion-award2026.html",
@@ -2117,7 +2160,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-12-16T23:06:06.021531+00:00"
+  "checked": "2026-12-17T23:05:44.683526+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2204,14 +2247,14 @@
    "https://www.ey.com/ja_jp/about-us/corporate-responsibility/ey-japan-ripples",
    "https://www.ey.com/ja_jp/shape-the-future-with-confidence",
    "https://www.ey.com/ja_jp/integrated-report/top-message",
+   "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-17",
+   "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-17-02",
    "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-16",
    "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-15",
    "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-14",
    "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-10",
    "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-09-02",
    "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-09-03",
-   "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-09",
-   "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-08-02",
    "https://www.ey.com/ja_jp/industries/government-public-sector/public-projects/2026/ey-japan-pp-2026-10-15",
    "https://www.ey.com/ja_jp/industries/government-public-sector/public-projects/2026/ey-japan-pp-2026-10-08",
    "https://www.ey.com/ja_jp/newsroom/2026/09/ey-japan-news-release-2026-09-16",
@@ -2225,11 +2268,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-12-16T23:06:06.420814+00:00"
+  "checked": "2026-12-17T23:05:44.978128+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-12-16T23:06:06.661351+00:00"
+  "checked": "2026-12-17T23:05:45.141915+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2309,17 +2352,24 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-12-16T23:06:07.033498+00:00"
+  "checked": "2026-12-17T23:05:45.339374+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-12-16T23:06:07.216654+00:00"
+  "checked": "2026-12-17T23:05:45.540460+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
    "https://linear.app/now/product-launches",
    "https://linear.app/now/team",
    "https://linear.app/now/community",
+   "https://linear.app/changelog/2026-12-17-orbit-launches",
+   "https://linear.app/releases/2026",
+   "https://linear.app/workbench",
+   "https://linear.app/code",
+   "https://linear.app/reviews",
+   "https://linear.app/signals",
+   "https://linear.app/docs/documents",
    "https://linear.app/changelog/2026-12-03-linear-documents",
    "https://linear.app/now/documents",
    "https://linear.app/changelog/2026-11-12-bring-your-own-key",
@@ -2335,14 +2385,13 @@
    "https://linear.app/changelog/2026-09-14-loops-for-product-management",
    "https://linear.app/changelog/2026-09-03-priority-inbox",
    "https://linear.app/changelog/2026-08-20-coding-environments",
-   "https://linear.app/changelog/2026-08-13-team-initiatives",
    "https://linear.app/changelog/page/2",
    "https://linear.app/agents",
    "https://linear.app/integrations",
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-12-16T23:06:07.724864+00:00"
+  "checked": "2026-12-17T23:05:45.870648+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2362,7 +2411,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-12-16T23:06:07.993879+00:00"
+  "checked": "2026-12-17T23:05:46.085118+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2372,9 +2421,22 @@
    "https://digital-strategy.ec.europa.eu/sk/news",
    "https://digital-strategy.ec.europa.eu/sl/news",
    "https://digital-strategy.ec.europa.eu/en/consultations",
+   "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+   "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+   "https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+   "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and",
+   "https://digital-strategy.ec.europa.eu/en/news/2026-eu-industrial-research-development-investment-scoreboard-shows-eu-companies-are-stepping",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+   "https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london",
+   "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-12-16T23:06:08.272528+00:00"
+  "checked": "2026-12-17T23:05:46.432627+00:00"
  }
 }

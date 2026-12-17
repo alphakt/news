@@ -117,8 +117,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-17",
-   "mentions": 31,
+   "last_seen": "2026-12-18",
+   "mentions": 32,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -150,7 +150,8 @@
     "https://arxiv.org/abs/2612.01448",
     "https://arxiv.org/abs/2612.02506",
     "https://go.dev/blog/llm-era",
-    "https://arxiv.org/abs/2612.24188"
+    "https://arxiv.org/abs/2612.24188",
+    "https://arxiv.org/abs/2612.25697"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -494,8 +495,8 @@
    "kind": "governance",
    "status": "watching",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-11-30",
-   "mentions": 7,
+   "last_seen": "2026-12-18",
+   "mentions": 8,
    "sources": [
     "https://zenn.dev/emilk1225/articles/73356c9b0e156d",
     "https://zenn.dev/starken/articles/claude-code-hook-gate-bash-bypass",
@@ -503,7 +504,8 @@
     "https://arxiv.org/abs/2611.27112",
     "https://zenn.dev/karamage/articles/506ee10c5fdc59",
     "https://zenn.dev/usagit/articles/94fb79c404dfe6",
-    "https://qiita.com/yun0917/items/dccd170d915142fd52de"
+    "https://qiita.com/yun0917/items/dccd170d915142fd52de",
+    "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
    ],
    "note": "相対パス ../ の deny が効かない実測（2.1.296）。絶対パス・Edit()・Bash 自動許可の扱い / --allowedTools は可視性を絞らず --tools が必要（2.1.319）。Managed settings の deny/ask/disableBypassPermissionsMode"
   },
@@ -950,8 +952,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-17",
-   "mentions": 20,
+   "last_seen": "2026-12-18",
+   "mentions": 21,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -969,7 +971,8 @@
     "https://github.com/cloudflare/security-audit-skill",
     "https://zenn.dev/kauche/articles/8bf74bb1e73085",
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "https://arxiv.org/abs/2612.26833"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1570,14 +1573,15 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
-   "mentions": 5,
+   "last_seen": "2026-12-18",
+   "mentions": 6,
    "sources": [
     "https://www.anthropic.com/research/components-of-agent-memory",
     "https://www.lorekit.io/blog/open-agent-memory-format",
     "https://claude.com/resources/articles/building-always-on-agents",
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "https://huggingface.co/blog/recall-eval"
+    "https://huggingface.co/blog/recall-eval",
+    "https://aws.amazon.com/jp/blogs/news/memory-evals/"
    ],
    "note": "記憶5層（記録・ノート・表現・注入文脈・dreaming）。注入層は小さく、定期見直しで誤りを訂正"
   },
@@ -2602,8 +2606,8 @@
    "kind": "repo",
    "status": "watching",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16",
-   "mentions": 14,
+   "last_seen": "2026-12-18",
+   "mentions": 15,
    "sources": [
     "https://github.com/trending",
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
@@ -3806,8 +3810,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17",
-   "mentions": 5,
+   "last_seen": "2026-12-18",
+   "mentions": 6,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -4700,8 +4704,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17",
-   "mentions": 2,
+   "last_seen": "2026-12-18",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -4772,12 +4776,89 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "mentions": 1,
+   "last_seen": "2026-12-18",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
    "note": "Trending +899"
+  },
+  {
+   "name": "AI駆動開発実践ガイドブック（DS-930, デジタル庁）",
+   "kind": "policy-jp",
+   "status": "candidate",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "mentions": 1,
+   "sources": [
+    "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
+   ]
+  },
+  {
+   "name": "エージェントの「修正済み」主張の検証ギャップ（arXiv 2612.25697）",
+   "kind": "review",
+   "status": "candidate",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.25697"
+   ]
+  },
+  {
+   "name": "Linear Code / Review Agent（Linear Orbit）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "mentions": 1,
+   "sources": [
+    "https://linear.app/changelog/2026-12-17-orbit-launches"
+   ]
+  },
+  {
+   "name": "skill ライブラリの効果条件（routing/adherence/scope, arXiv 2612.26833）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.26833"
+   ]
+  },
+  {
+   "name": "Mistral 5 Nano / Flash",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "mentions": 1,
+   "sources": [
+    "https://mistral.ai/news/mistral-5/"
+   ]
+  },
+  {
+   "name": "Claude for Microsoft 365（Outlook GA）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "mentions": 1,
+   "sources": [
+    "https://claude.com/ja/resources/articles/claude-for-microsoft-365-enterprise"
+   ]
+  },
+  {
+   "name": "Kiro メモリ評価フレームワーク",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/memory-evals/"
+   ]
   }
  ]
 }
