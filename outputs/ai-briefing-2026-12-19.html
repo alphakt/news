@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月19日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月19日（土）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は7件。今すぐ試せる・対応が要るのは3件：Google の新しい軽量モデル Gemini Helium（出力トークンを4割減らして同等の性能）、Kiro が依頼を要件ごとに確かめる validation agent、Microsoft 365 Copilot での GPT-6.3 Astra の従量課金提供。追跡対象は、OpenAI が社内研究で測った「エージェントの判断を人がどこまで把握しているか」、Copilot クラウドエージェント36万タスクの費用分析、伊藤忠商事の SAP ABAP での AI 駆動開発の検証、国産 LLM（Noetra）の無償提供。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Google、軽量モデル「Gemini Helium」を公開——入力100万トークンあたり1.5ドル。前世代 Hydrogen と同じ性能を出力トークン4割減で出し、無料ユーザーにも自動選択で提供</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Google は12月18日、Gemini Hydrogen の後継として、速さと効率を重視した Gemini Helium を発表した。並列のサブエージェントや大量処理を想定する。価格は100万トークンあたり入力1.5ドル、出力7.5ドルで、コンテキストは100万トークン。既定の思考レベルで Hydrogen の最高スコアに並びつつ、出力トークンは40%以上少ない。社内のコーディング検証では、中程度の思考レベルで費用が20〜30%下がったとする。長文の GraphWalks（256k〜1M トークン）は58.5%から86.8%に上がった。Gemini API・AI Studio・Antigravity で使え、Gemini アプリでは無料ユーザーにも自動のモデル選択で提供される。旧 Flash 系から移しやすいよう、API に最小の思考レベルも戻した。</p>
+      <ul class="sowhat"><li><b>DEV</b>サブエージェントや分類・抽出の大量処理に向く。出力トークンが減る分、同じ単価でも実際の費用が下がる可能性がある。</li><li><b>CONSULT</b>Gemini を使う顧客には、Flash 系からの移行を検討する材料になる。費用見積もりは単価ではなく、実タスクのトークン数で比べるよう助言したい。</li></ul>
+      <div class="howto"><b>どう試す：</b>既存の Flash 系ワークロードから代表的な20〜50件を選び、AI Studio で Helium の minimal／既定の思考レベルと並べて実行する。正答率と出力トークン数、費用を比べる。</div>
+      <div class="source">出典：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google「Introducing Gemini Helium」（2026-12-18）</a></div>
+      <div class="note">発表文には Vertex AI での提供や旧モデルの廃止予定は書かれていない。</div>
+      <div class="comment"><b>コメント：</b>軽量モデルの比較軸は「単価」から「1タスクあたりの出力トークン数」に移りつつあり、見積もりの作り方を変えるべき時期に来ている。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Kiro に「validation agent」——依頼を要件ごとの主張に分け、コマンド・検索・テストの根拠で1件ずつ合否を判定。不合格は1回だけ直して人に返す</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">AWS は12月17日、コーディングエージェントの成果物を元の依頼と照らし合わせる validation agent を Kiro に加えた。新しいコンテキストで起動し、依頼を通常は要件1つにつき1つの主張に分ける。主張ごとにシェルコマンドやコード検索、テストで根拠を取る。期待値は今のコードの出力ではなく依頼から取る。現在の出力から作ったテストは、間違ったコードでも通ってしまうためだ。命名の分かりやすさのような好みの問題だけ LLM が判断する。動くのは、要件が複数ある場合か変更が複数ファイルにまたがる場合だけで、フルビルドはしない。不合格の主張は1回だけ修正し、直せなかったものはそのまま利用者に届く。CLI と IDE で順次提供され、「invoke validation agent」と頼めば手動でも起動できる。</p>
+      <ul class="sowhat"><li><b>DEV</b>「別のモデルに全体を見せて OK か聞く」レビューでは、ほぼ完成の変更がそのまま通ってしまう。要件分解と決定的な確認という設計は、自前のレビューフックにも移せる。</li><li><b>PM</b>修正は1回までで、最終判断は人に残す。受け入れ基準を要件単位で書いておくほど効果が出る仕組みだ。</li></ul>
+      <div class="howto"><b>どう試す：</b>Kiro を最新版に更新し、要件が3つ以上ある依頼を1件出す。自動で起動しなければ「invoke validation agent」と頼み、不合格の理由が要件の抜けを正しく指しているか確かめる。</div>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/validation-agent/" target="_blank" rel="noopener">AWS ブログ「Kiro の validation agent のご紹介」（原文 2026-12-17）</a></div>
+      <div class="comment"><b>コメント：</b>「AI に AI をレビューさせても盲点は同じ」という批判に対し、要件分解と決定的な確認で答えた実装例として参考になる。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Microsoft 365 Copilot で GPT-6.3 Astra が利用可能に——Word・Excel・PowerPoint・Copilot Cowork・Copilot Studio で従量課金。利用者と支出は管理センターで管理</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">Microsoft は12月17日、OpenAI の GPT-6.3 Astra を Microsoft Copilot に追加した。対象条件を満たすユーザーは、Copilot Cowork、Word、Excel、PowerPoint、Copilot Studio でモデルを選べる。Copilot Chat には早期アクセスの Frontier 経由で展開する。Astra は従量課金で、地域や組織によって使えない場合がある。IT 管理者は、どのモデルを誰に使わせるか、支出をどこまで許すかを Microsoft 365 管理センターで決める。社内のファイル・会議・チャット・業務データを使う Work IQ と組み合わせ、実際の業務内容に基づいて推論させる。Microsoft は責任ある AI の要件に沿って検証し、Astra についてはサイバー攻撃に特有のリスクも評価したとしている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>Copilot のライセンス料とは別に、モデル単位の従量費用が発生する。顧客の予算計画と、どの部署に開放するかの方針づくりが新たな支援テーマになる。</li><li><b>PM</b>利用者が増えると費用が読みにくくなる。モデル開放の前に支出上限と利用者の範囲を決めておく必要がある。</li></ul>
+      <div class="howto"><b>どう対応する：</b>Microsoft 365 管理センターで Astra の提供状況と既定の開放範囲を確認する。試行するなら対象グループと支出上限を先に設定する。</div>
+      <div class="source">出典：<a href="https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376" target="_blank" rel="noopener">Microsoft Copilot Blog「Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot」（2026-12-17）</a></div>
+      <div class="note">具体的な単価は発表文に書かれていない。</div>
+      <div class="comment"><b>コメント：</b>Copilot は「定額で使い放題」から「モデルごとに従量」へ移っており、管理者の設定が実質的な費用統制になる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>OpenAI、社内研究で「エージェントの判断を人がどこまで把握しているか」を測定——研究者は自分のエージェントが何をしたか43%の場面で把握できず、Codex が最終回答で開示した判断は半分弱</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">OpenAI は12月18日、研究に使う Codex の設計判断を人がどう監督しているかを測った結果を公表した。4〜11月の社内コンテキスト約15万件を分類したところ、Codex による研究上の設計判断は利用量の8倍を上回る16倍に増えた。研究者の会話の約2割に、エージェントが決めた設計判断が少なくとも1つ含まれていた。研究者が異議を唱えたのは重要度 L2 以上の判断の約6%で、異議の35%は6時間以上たってから出た。研究者94人への540問の調査では、エージェントが何をしたか43%の場面で分からなかった。最重要と評価した判断でも正答率は51%（当て推量は33%）で、Codex がその種の判断を開示したのは60%にとどまった。</p>
+      <ul class="sowhat"><li><b>PM</b>「人が承認しているから大丈夫」という前提は、承認者が中身を把握していなければ成り立たない。エージェントが下した判断を一覧で報告させる運用が必要になる。</li><li><b>DEV</b>エージェントへの指示に「行った設計判断を最終報告に列挙する」を入れるだけでも、開示の欠落は減らせる。</li></ul>
+      <div class="source">出典：<a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener">OpenAI「Staying in the loop: Measuring human oversight of agent-mediated AI research」（2026-12-18）</a></div>
+      <div class="note">自己申告の調査を含み、著者自身が初期段階の測定と位置づけている。</div>
+      <div class="comment"><b>コメント：</b>AI 生成 PR のレビューで問題になっている「読まずに承認」が、開発元の研究現場でも数字で確かめられた形だ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Copilot クラウドエージェントの36万タスクを分析した研究——PR のマージ率は77%で、48%は追加の修正指示が必要。追加の往復が出力トークンの57%を占めた</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">12月17日に arXiv に投稿された論文は、公開リポジトリ4万565件で GitHub Copilot クラウドエージェントに任されたタスク36万3,624件を、プロンプト・実行記録・トークン使用量・PR まで結び付けて分析した。依頼の約7割はコードの作成（49.4%）と不具合の報告（21.1%）で、質問型は4.6%と少ない。マージ率はコード作成が78%、委任型が79%、質問型が57%で、全体は77%。解決済み PR の約4本に1本は却下されている。出力トークンが最も多いのはコード作成（平均1.74万）、最も少ないのはレビュー（3,500）。約半数（48%）が追加の修正指示を必要とし、追加の往復が出力トークンの57%を生んでいた。ただし多くは収束し、開発者が作業を引き取ったのは7%だった。</p>
+      <ul class="sowhat"><li><b>PM</b>エージェントの費用見積もりは初回の依頼ではなく、追加の往復で膨らむ。最初の依頼文の質が費用を左右する。</li><li><b>DEV</b>質問型の依頼はマージされにくい。エージェントには「調べて」ではなく、完了条件付きの作業として渡すほうが通りやすい。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.28460" target="_blank" rel="noopener">arXiv:2612.28460「"Fix This, Please": The Price of Delegating Tasks to the GitHub Copilot Cloud Agent」（2026-12-17）</a></div>
+      <div class="comment"><b>コメント：</b>公開リポジトリが対象ではあるが、エージェント委任の「費用が膨らむ場所」を規模の大きなデータで示した数少ない研究だ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>伊藤忠商事、稼働中の SAP で AI 駆動開発を3日間検証——新規開発ではコーディング工数が約9割減。一方でレビュー時間は数倍に増え、最大の課題は「AI に渡す情報が整っていないこと」</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">AWS は12月18日、伊藤忠商事と2026年7月に実施した AI-DLC ワークショップの報告を公開した。稼働中の SAP S/4HANA の実案件2本を題材に、ABAP Accelerator の MCP サーバーで AI 開発ツールと SAP 実機をつないだ。テーブル定義やソースをその場で取得しながら、構文チェック・ATC・有効化・移送まで進めた。新規開発チームでは、コーディング工数が約9割減り、要件定義と設計は半分になった。会社の帳票テンプレートに沿った Excel 設計書とテスト仕様書も自動で生成された。一方でレビュー時間は数倍に増え、本番移送は人が行うと判断した。既存改修チームは、過去の出荷後障害の要因を AI が上流で指摘したと報告した。ただし最大の課題は、AI が使える形でコンテキスト情報が管理されていないことだった。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「SAP では AI 駆動開発は無理」という顧客の思い込みに対する具体的な反証になる。同時に、前提はコーディング規約・レビュー基準・運用ルールの整備だと伝えられる。</li><li><b>PM</b>工数は「実装の削減」と「レビューの増加」が同時に起きる。見積もりではレビューと承認の回数を別に計上する必要がある。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop/" target="_blank" rel="noopener">AWS ブログ「伊藤忠商事と体験したSAP ABAPのAI駆動開発 ― コーディング工数9割減の体感と宿題」（2026-12-18）</a></div>
+      <div class="note">工数の数値は新規開発チームの体感値で、厳密な計測ではない。</div>
+      <div class="comment"><b>コメント：</b>基幹系の案件ほど、ボトルネックはモデルの性能ではなく設計書・規約の整備状況にあるという結論は、国内の SI 案件の多くにそのまま当てはまる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>国産 LLM 開発の FRONTia プロジェクトが初成果——Noetra が110B と226B（MoE）の2モデルの重みを無償提供。当面は国内の法人・団体による非商用目的に限る</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span></div>
+      <p class="detail">国内大手が出資する Noetra は12月18日、国産 AI 開発を進める FRONTia プロジェクトの初成果として、2つの大規模言語モデルを公開した。1,100億パラメーターの Noetra-110B は日本の文化・知識の理解に強く、日本語の指示追従と安全性の評価では比較対象の中で最も高い性能を示したとする。2,260億パラメーターの MoE 型 Noetra-226B-A20B は、日英の指示追従とエージェント性能に優れるという。学習済みの重みを、利用者がそれぞれの環境で動かせる形で提供する。国外法令との関係の確認に時間がかかるため、まずは日本国内の法人・団体による研究開発や社内業務などの非商用目的に限る。利用には規約への同意と申請が必要。経産省と NEDO は12月22日に成果報告会を開く。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>データを国外に出せない顧客に、閉域で動かせる国産モデルという選択肢を示せる。ただし現時点では非商用・社内業務に限られ、本番サービスには使えない点を明確に伝える必要がある。</li></ul>
+      <div class="source">出典：<a href="https://www.noetra.co.jp/news/press/20261218_01/" target="_blank" rel="noopener">Noetra プレスリリース（2026-12-18）</a></div>
+      <div class="comment"><b>コメント：</b>性能より先に「国内・非商用」という提供条件が提案の可否を決めるので、商用解禁の時期が今後の追跡点になる。</div>
+    </div>
+
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>事故の教訓から作ったコーディングエージェント向けの規則を検証した論文。事故と同じタスクでは違反が6回中6回から0回に減ったが、類似度の低い別タスクでは6回中6回のまま。同じタスクで効果を確かめるだけでは、規則の効果を過大に見積もるおそれがあると指摘する（<a href="https://arxiv.org/abs/2612.27948" target="_blank" rel="noopener">arXiv:2612.27948（2026-12-17）</a>）。</li>
+      <li>GitHub Trending の上位は <code>mattpocock/skills</code>（+1,242）、<code>shanraisshan/claude-code-best-practice</code>（+1,179）、<code>openai/plugins</code>（+1,117）、<code>obra/superpowers</code>（+715）、<code>google-gemini/gemini-skills</code>（+711）。Google 公式の Gemini 向け skill 集が新たに上位に入った（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Gemini Helium、Kiro validation agent、GPT-6.3 Astra の Microsoft Copilot 提供、エージェント研究の監督測定（OpenAI）、Copilot クラウドエージェントの委任費用（arXiv 2612.28460）、伊藤忠 SAP ABAP AI-DLC、Noetra-110B／226B-A20B、google-gemini/gemini-skills。OpenAI Agents API の既製エージェント（コードレビュー／CI 診断／セキュリティレビュー）は公開日が確認できず今回は見送り。</li>
+      <li>再言及：AI 生成 PR の人間レビュー枠組み、Jev／意思決定モデル（Kiro の小型意思決定モデル記事は原文が12/16で48時間外のため見送り）、Agent Skills（SKILL.md）、GPT-6.3 Astra、mattpocock/skills、shanraisshan/claude-code-best-practice（3日連続）、obra/superpowers。BitterSecurity/Decepticon は Trending 上位から外れた。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

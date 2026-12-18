@@ -2055,6 +2055,61 @@
    "date": "2026-12-18",
    "key": "anthropic-agent-infra-delay-skip-date",
    "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "gemini-helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "kiro-validation-agent",
+   "url": "https://aws.amazon.com/jp/blogs/news/validation-agent/"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "gpt-6-3-astra-m365-copilot",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "openai-human-oversight-ai-research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "arxiv-copilot-cloud-agent-delegation-cost",
+   "url": "https://arxiv.org/abs/2612.28460"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "itochu-sap-abap-ai-dlc",
+   "url": "https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop/"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "noetra-frontia-llm",
+   "url": "https://www.noetra.co.jp/news/press/20261218_01/"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "arxiv-process-rules-coding-agents",
+   "url": "https://arxiv.org/abs/2612.27948"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "kiro-small-decision-models-skip-date",
+   "url": "https://aws.amazon.com/jp/blogs/news/small-decision-models/"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "openai-prebuilt-agents-skip-nodate",
+   "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"
+  },
+  {
+   "date": "2026-12-19",
+   "key": "google-open-knowledge-format-skip-date",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html"
   }
  ]
 }

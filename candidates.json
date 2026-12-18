@@ -6,8 +6,8 @@
    "kind": "agent-infra",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "mentions": 22,
+   "last_seen": "2026-12-19",
+   "mentions": 23,
    "sources": [
     "https://arxiv.org/abs/2610.02267",
     "https://developers.openai.com/api/docs/guides/decisions",
@@ -30,7 +30,8 @@
     "https://zenn.dev/everyinfra/articles/jev-ecosystem-field-report",
     "https://arxiv.org/abs/2612.11850",
     "https://latent.space/p/decision-models-security/",
-    "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+    "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "https://aws.amazon.com/jp/blogs/news/small-decision-models/"
    ],
    "note": "テキストを生成せず型付きの判断だけ返す決定モデル。エージェントの小さな判断（ツール選択、安全性、停止判断）を主モデルから分離する発想。対照: 主モデル自前判断、他の router/guard モデル"
   },
@@ -117,8 +118,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-18",
-   "mentions": 32,
+   "last_seen": "2026-12-19",
+   "mentions": 33,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -151,7 +152,8 @@
     "https://arxiv.org/abs/2612.02506",
     "https://go.dev/blog/llm-era",
     "https://arxiv.org/abs/2612.24188",
-    "https://arxiv.org/abs/2612.25697"
+    "https://arxiv.org/abs/2612.25697",
+    "https://openai.com/index/human-oversight-of-ai-research"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -952,8 +954,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-18",
-   "mentions": 21,
+   "last_seen": "2026-12-19",
+   "mentions": 22,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -972,7 +974,8 @@
     "https://zenn.dev/kauche/articles/8bf74bb1e73085",
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
     "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "https://arxiv.org/abs/2612.26833"
+    "https://arxiv.org/abs/2612.26833",
+    "https://github.com/google-gemini/gemini-skills"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -2606,8 +2609,8 @@
    "kind": "repo",
    "status": "watching",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-18",
-   "mentions": 15,
+   "last_seen": "2026-12-19",
+   "mentions": 16,
    "sources": [
     "https://github.com/trending",
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
@@ -3810,8 +3813,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-18",
-   "mentions": 6,
+   "last_seen": "2026-12-19",
+   "mentions": 7,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -4336,11 +4339,12 @@
    "kind": "model",
    "status": "candidate",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
-   "mentions": 1,
+   "last_seen": "2026-12-19",
+   "mentions": 2,
    "sources": [
     "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
    ]
   },
   {
@@ -4776,8 +4780,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "mentions": 2,
+   "last_seen": "2026-12-19",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -4858,6 +4862,105 @@
    "mentions": 1,
    "sources": [
     "https://aws.amazon.com/jp/blogs/news/memory-evals/"
+   ]
+  },
+  {
+   "name": "Gemini Helium",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   ]
+  },
+  {
+   "name": "Kiro validation agent（FTA 検証）",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/validation-agent/"
+   ]
+  },
+  {
+   "name": "エージェント研究の監督測定（OpenAI）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/index/human-oversight-of-ai-research"
+   ]
+  },
+  {
+   "name": "Copilot クラウドエージェントの委任費用（arXiv 2612.28460）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.28460"
+   ]
+  },
+  {
+   "name": "伊藤忠 SAP ABAP AI-DLC",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop/"
+   ]
+  },
+  {
+   "name": "Noetra-110B / 226B-A20B（FRONTia）",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://www.noetra.co.jp/news/press/20261218_01/"
+   ]
+  },
+  {
+   "name": "google-gemini/gemini-skills",
+   "kind": "repo",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ]
+  },
+  {
+   "name": "OpenAI Agents API 既製エージェント（コードレビュー／CI診断／セキュリティ）",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"
+   ]
+  },
+  {
+   "name": "事故由来規則の転移検証（arXiv 2612.27948）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.27948"
    ]
   }
  ]
