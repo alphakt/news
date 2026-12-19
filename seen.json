@@ -2110,6 +2110,41 @@
    "date": "2026-12-19",
    "key": "google-open-knowledge-format-skip-date",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html"
+  },
+  {
+   "date": "2026-12-20",
+   "key": "anthropic-ai-research-safeguards-pretraining-block",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "date": "2026-12-20",
+   "key": "google-spannercg-code-graph",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+  },
+  {
+   "date": "2026-12-20",
+   "key": "kiro-benchmark-defects-referee",
+   "url": "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/"
+  },
+  {
+   "date": "2026-12-20",
+   "key": "au-energy-life-ai-driven-dev-chat",
+   "url": "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/"
+  },
+  {
+   "date": "2026-12-20",
+   "key": "openai-gpt-live-1-2",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+   "date": "2026-12-20",
+   "key": "kiro-approve-for-me-skip-date",
+   "url": "https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/"
+  },
+  {
+   "date": "2026-12-20",
+   "key": "copilot-fusion-qa-skip-date",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
   }
  ]
 }

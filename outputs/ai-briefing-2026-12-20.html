@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月20日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月20日（日）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。今すぐ対応・試行が要るのは2件：Anthropic が次期 Opus で LLM の事前学習研究への利用を遮断する方針、Google が公開したコーディングエージェントのトークンを最大5割減らすコードグラフ「SpannerCG」。追跡対象は、Kiro チームが社内ベンチマーク約20万タスクの約24%に重大な欠陥を見つけた評価の話、auエネルギー＆ライフが数人の兼任チームで内製した AI チャットの事例、OpenAI の全二重ビデオ対応音声モデル GPT-Live-1.2。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Anthropic、次期 Opus から「LLM の事前学習研究」への利用を遮断へ——学習データ・トークナイザー・アーキテクチャ・最適化手法・スケーリングが対象。遮断時は旧モデルに切り替わり、API では切り替えを選んで有効にする</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Anthropic は12月18日、Claude を AI 研究に使う場合の安全策を広げると発表した。次期 Opus モデルから、LLM の事前学習データ、トークナイザー、モデル構造、最適化手法、スケーリングに関する依頼を、モデルの規模を問わず遮断する。遮断は利用者に見える形で行う。アプリでは自動で以前の Claude モデルに切り替わり、API 開発者はこの切り替え（フォールバック）を選んで有効にできる。また Fable 5.2 以降の公開モデルは、LLM の研究開発の能力が伸びにくいように学習されている。強化学習の多くやカーネルの作業は今回は遮断しないが、将来は対象を広げる可能性がある。金融モデルや推薦、不正検知など LLM 以外の機械学習は対象外とする。遮断は正当な作業を誤って止めることがあると認めているが、申請や例外の手続きは示していない。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>自社 LLM の開発や継続事前学習に Claude を使う顧客は、次期 Opus で作業が止まる可能性がある。国産 LLM や業界特化モデルの案件では、使うモデルの選定を見直す論点になる。</li><li><b>DEV</b>API でフォールバックを有効にしないと、遮断された依頼はエラーとして返ってくる可能性がある。LLM の学習や推論基盤を扱うコードベースでは、遮断を前提にしたエラー処理が要る。</li><li><b>PM</b>「どのモデルで何ができるか」が、性能だけでなく提供元の方針でも変わるようになった。モデルの変更は計画上のリスクとして扱う必要がある。</li></ul>
+      <div class="howto"><b>どう対応する：</b>社内と顧客の案件のうち、LLM の学習・トークナイザー・モデル構造を扱うものを洗い出す。API で利用している場合は、遮断されたときのフォールバックを有効にするか、別モデルに切り替える経路を決めておく。</div>
+      <div class="source">出典：<a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic「Expanding our safeguards on AI research」（2026-12-18）</a></div>
+      <div class="note">次期 Opus の提供日は示されていない。社内研究用のモデルは対象外としており、競合の研究を妨げるとの批判も出ている。</div>
+      <div class="comment"><b>コメント：</b>提供元が用途によって機能を絞る初めての大きな例であり、「汎用モデルは何にでも使える」という前提で組んだ提案は見直しが要る。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Google、コーディングエージェントのトークンを最大50%減らすコードグラフ「SpannerCG」をオープンソースで公開——grep や全ファイル読み込みの代わりに、呼び出し経路や影響範囲を MCP で問い合わせる</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Google Cloud は12月19日、コーディングエージェントのトークン費用を抑えるツール SpannerCG を公開した。リポジトリの構文構造、シンボルの定義、呼び出し経路、リポジトリをまたぐ依存関係を Spanner のグラフに索引化する。エージェントは grep や find、ファイル全体の読み込みを繰り返す代わりに、MCP でコードの断片、呼び出し元の連鎖、変更の影響範囲を問い合わせる。SCIP の索引を渡せば、コンパイラで確かめた参照も使える。Claude Code、Antigravity、Codex にはプラグインがあり、そのほかの MCP 対応エージェントは CLI でつなぐ。社内の A/B テストでは、通常のファイル検索と比べてトークンが最大50%、ツール呼び出しが最大65%減った。ただし効果はコードの構造や言語、思考レベルで変わり、評価方法の詳細は公開していない。</p>
+      <ul class="sowhat"><li><b>DEV</b>大規模・複数リポジトリの環境ほど、エージェントがコードを探すだけでトークンを使っている。影響範囲の問い合わせは、変更前の調査にもそのまま使える。</li><li><b>PM</b>トークン費用の削減策として、モデルの変更ではなく「探索の仕方」を変える選択肢がある。ただし Spanner Enterprise のインスタンスが要るため、効果と基盤の費用を比べて判断する。</li></ul>
+      <div class="howto"><b>どう試す：</b>個人なら 90 日間使える SpannerOmni Developer 版で、社内の中規模リポジトリを1つ索引化する（<code>spannercg index</code>）。同じ調査タスクを SpannerCG あり・なしで Claude Code に5件ずつ実行させ、トークン数とツール呼び出し回数を比べる。</div>
+      <div class="source">出典：<a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" target="_blank" rel="noopener">Google Cloud Blog「Cut AI coding agent token costs with code graphs on Spanner」（2026-12-19）</a></div>
+      <div class="note">ライセンスは記事に書かれていない。リポジトリ（cloudspannerecosystem/spannercg）で確認すること。</div>
+      <div class="comment"><b>コメント：</b>コンテキストを「詰め込む」から「問い合わせる」へ移す動きで、トークン費用の統制はモデルの単価よりも探索の設計で効いてくる段階に入った。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Kiro チーム、社内ベンチマーク約20万タスクを点検し、約24%に重大な欠陥を発見——テストに答えが漏れている、指示にない要件をテストしているなどで、スコアの上下が「本物」か分からなくなる</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">AWS は12月18日（日本語版は19日）、Kiro の評価に使うベンチマークの欠陥を見つける「レフェリーシステム」を紹介した。欠陥は、環境に答えが残っている、指示にない要件をテストしている、テストが参照解に固定されすぎている、テストが弱い、環境が不安定、採点が壊れる、の6種類に分ける。たとえばバグ修正タスクで、エージェントがリポジトリの履歴から同じ修正のコミットを見つけて当てはめ、満点を取った例があった。点検は2段階で行う。実行前は、空の提出物が不合格になるか、参照解が3回とも合格するかを確かめ、エージェントにタスクを破らせる。実行後は、各試行のスコアが妥当だったかを診断する。社内タスク約20万件のうち約24%で重大な欠陥を少なくとも1件見つけ、人が確認した。その大半は、指示とテストのずれだった。</p>
+      <ul class="sowhat"><li><b>DEV</b>社内でエージェントやプロンプトを評価しているなら、まず「空の提出物は落ちるか」「参照解は毎回通るか」を確かめるだけでも欠陥の一部は見つかる。</li><li><b>PM</b>ベンチマークのスコアだけでモデルやツールの乗り換えを決めるのは危うい。スコアが下がったときに「タスク側の欠陥ではないか」を確かめる手順を評価計画に入れたい。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/" target="_blank" rel="noopener">AWS ブログ「Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか」（原文 2026-12-18）</a></div>
+      <div class="note">検出精度の検証に使ったセットは小規模（弱点36件、欠陥27件など）だと著者自身が断っている。</div>
+      <div class="comment"><b>コメント：</b>ベンチマークの4本に1本に欠陥があるなら、公開スコアの小さな差を根拠にした製品比較はほぼ意味がない。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>auエネルギー＆ライフ、数人の兼任チームが AI 駆動開発で顧客向け AI チャットを内製——料金はモデルに生成させずツールで返す。公開50日で約2,700問、運用費は月数十ドル</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">AWS は12月18日、KDDI グループの auエネルギー＆ライフが、KDDI アジャイル開発センターの支援を受けて auでんきの公式サイトに AI チャットを内製した事例を公開した。要件の聞き取りは自社の「受付 AI」、実装は Bedrock 経由の Claude Code が担い、要件・設計の判断と本番反映の承認は人が行う。社内のセキュリティ基準は Skill としてプラグイン配布し、インフラは Terraform の plan を人が承認してから適用する。想定外の差分や認証切れでは止まるよう AI に指示し、実行権限は専用ロールに限る。チャットは Claude Haiku と Strands Agents で動き、料金の単価は全10エリアの構造化データを返すツールに一本化した。公開前の100問の検査では98問が妥当な回答か適切なお断りで、約4割の質問が窓口の受付時間外に来た。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「小さな案件を AI 駆動開発で内製する」型の国内事例として、規約を Skill で配る・権限をロールで絞る・費用に自動ブレーカーを付ける、という統制の組み方をそのまま提案に使える。</li><li><b>PM</b>人が持つのは要件・設計の判断と本番反映の承認だけで、残りは AI に任せている。役割分担と「止まる条件」を先に決める進め方は、見積もりの前提として参考になる。</li><li><b>DEV</b>数値を間違えてはいけない回答はモデルに生成させず、決まった結果を返すツールに任せる。RAG の精度は検索の前のデータ加工で上げる、という2点は再利用しやすい。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/" target="_blank" rel="noopener">AWS ブログ「安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット」（2026-12-18）</a></div>
+      <div class="note">開発期間や工数削減の数値は記事に書かれていない。</div>
+      <div class="comment"><b>コメント：</b>「安全は人ではなく仕組みで担保する」という原則を、開発の経路とチャットの両方に同じ考え方で入れた点が、類似の事例より一歩進んでいる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>OpenAI、見る・聞く・話すを同時に処理する音声モデル「GPT-Live-1.2」を公開——ChatGPT 有料プランの既定の音声モデルになり、API でも全二重のビデオに対応</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span></div>
+      <p class="detail">OpenAI は12月18日、全二重のビデオに対応した音声モデル GPT-Live-1.2 を発表した。会話をしながらカメラや画面共有の映像を同時に処理し、騒がしい環境での話者の聞き分けや指示への追従も改善したとする。ChatGPT の Plus、Pro、Business、Enterprise では既定の音声モデルになり、Codex と Dots の音声もこれで動く。無料プランと Go では、軽量版の GPT-Live-1.2 Quip が既定になる。ライブ映像と画面共有は iOS と Android の有料プランで使え、今月初めに終了した Advanced Voice に代わる。API でも全二重のビデオに対応し、<code>speech_eagerness</code> で応答の速さを調整できる。一方で、速い動きを見逃す、小さな文字を読み違える、飛ばした手順を「完了した」と言う場合があると明記している。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>コールセンターや現場作業の遠隔支援で「映像を見ながら案内する」用途が API で組めるようになった。製造・保守系の顧客に試作を提案しやすい。</li><li><b>DEV</b>手順の完了判定を誤る既知の弱点があるため、作業支援に使う場合は完了の確認を別の手段で取る設計が要る。</li></ul>
+      <div class="source">出典：<a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI「Introducing GPT-Live-1.2 with full-duplex video」（2026-12-18）</a></div>
+      <div class="note">API の価格、モデル ID、遅延の数値は発表文に書かれておらず、開発者向け文書を参照するよう案内している。</div>
+      <div class="comment"><b>コメント：</b>今週は Google や Thinking Machines もリアルタイム対話モデルを相次いで出したと報じられており、音声と映像による窓口は来年の提案テーマとして準備しておきたい。</div>
+    </div>
+
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>GitHub Trending の上位は <code>Leonxlnx/cinetic</code>（+1,319）、<code>mattpocock/skills</code>（+1,170）、<code>fastrepl/anarlog</code>（+598）、<code>google-gemini/gemini-skills</code>（+464）、<code>0x4m4/hexstrike-ai</code>（+334）。<code>mattpocock/skills</code> と <code>google-gemini/gemini-skills</code> は2日連続で上位に入った（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Anthropic の AI 研究セーフガード（事前学習研究の遮断）、SpannerCG、Kiro レフェリーシステム（ベンチマーク欠陥の検出）、auエネルギー＆ライフ AI 駆動開発、GPT-Live-1.2、Kiro Approve for me（evaluate 効果＝LLM 分類器による自動承認）。Approve for me と Copilot Fusion の Q&A（コードレビューの既定が2027年1月14日から Adaptive に変わる）は、原文が12/17で48時間を超えるため見送り。</li>
+      <li>再言及：Agent Skills（SKILL.md）（au の事例で社内規約の配布に使用）、トークン費用の統制、Copilot Fusion、mattpocock/skills、google-gemini/gemini-skills。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
