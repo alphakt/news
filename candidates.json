@@ -62,8 +62,8 @@
    "kind": "knowledge",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "mentions": 9,
+   "last_seen": "2026-12-21",
+   "mentions": 10,
    "sources": [
     "https://cognition.com/agent-memory-repo",
     "https://github.com/AgentMemoryRepo/agentmemoryrepo",
@@ -74,7 +74,8 @@
     "https://www.langchain.com/blog/wiki-memory",
     "https://aaif.io/blog/karpathys-llm-wiki-as-agent-memory",
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-    "https://langchain.com/blog/wiki-memory"
+    "https://langchain.com/blog/wiki-memory",
+    "https://github.com/HiveForensics-AI/knolo-core"
    ],
    "note": "LLM が一次資料から wiki を継続的に編集・維持する知識蓄積の方式。対照: Obsidian+agent、各社 memory 機能"
   },
@@ -83,8 +84,8 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-16",
-   "mentions": 24,
+   "last_seen": "2026-12-21",
+   "mentions": 25,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -109,7 +110,8 @@
     "https://arxiv.org/abs/2612.12229",
     "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired",
     "https://zenn.dev/holidai/articles/2af3a7cb11bfa3",
-    "https://www.air.security/blog-posts/ai-hulud"
+    "https://www.air.security/blog-posts/ai-hulud",
+    "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -118,8 +120,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-19",
-   "mentions": 33,
+   "last_seen": "2026-12-21",
+   "mentions": 34,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -153,7 +155,8 @@
     "https://go.dev/blog/llm-era",
     "https://arxiv.org/abs/2612.24188",
     "https://arxiv.org/abs/2612.25697",
-    "https://openai.com/index/human-oversight-of-ai-research"
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://www.infoq.com/news/2026/12/openai-software-factory/"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -682,7 +685,7 @@
   {
    "name": "Claude Codeチームのレビュー体制（7層）",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-17",
    "last_seen": "2026-11-16",
    "mentions": 2,
@@ -767,7 +770,7 @@
   {
    "name": "DeepSeek V4.1 Flash 1017",
    "kind": "model",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-20",
    "mentions": 2,
@@ -915,7 +918,7 @@
   {
    "name": "LiteLLM 1.107.0 供給網攻撃",
    "kind": "security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-10-22",
    "last_seen": "2026-11-14",
    "mentions": 2,
@@ -954,8 +957,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-20",
-   "mentions": 23,
+   "last_seen": "2026-12-21",
+   "mentions": 24,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -976,7 +979,8 @@
     "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
     "https://arxiv.org/abs/2612.26833",
     "https://github.com/google-gemini/gemini-skills",
-    "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/"
+    "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
+    "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -985,13 +989,14 @@
    "kind": "agent-product",
    "status": "candidate",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-05",
-   "mentions": 4,
+   "last_seen": "2026-12-21",
+   "mentions": 5,
    "sources": [
     "https://claude.com/product/claude-duet",
     "https://1password.com/blog/1password-for-ai-agents",
     "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
-    "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/"
+    "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
+    "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting"
    ],
    "note": "常時稼働の個人エージェント。米国 Pro/Max のウェイトリスト。対照: WorkBuddy 等 / 11/26 日本含む米国外に招待拡大（ITmedia、一次未確認）で再浮上。"
   },
@@ -1244,7 +1249,7 @@
   {
    "name": "Claude Code 拡張の改ざん版（Cursor Marketplace）",
    "kind": "supply-chain",
-   "status": "watching",
+   "status": "retired",
    "first_seen": "2026-10-31",
    "last_seen": "2026-11-15",
    "mentions": 3,
@@ -1369,12 +1374,13 @@
    "kind": "agent-product",
    "status": "watching",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-20",
-   "mentions": 3,
+   "last_seen": "2026-12-21",
+   "mentions": 4,
    "sources": [
     "https://docs.github.com/ja/copilot/concepts/models/copilot-fusion",
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/"
    ],
    "note": "タスクごとにモデルと実行パターン（Single/Cascade/Critique）を選ぶルーター。対照: 手動モデル選択、他社 router"
   },
@@ -1473,7 +1479,7 @@
   {
    "name": "MCP 遅延ツール読み込み (search_tools)",
    "kind": "agent-infra",
-   "status": "watching",
+   "status": "retired",
    "first_seen": "2026-11-05",
    "last_seen": "2026-11-20",
    "mentions": 2,
@@ -1500,8 +1506,8 @@
    "kind": "concept",
    "status": "watching",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10",
-   "mentions": 6,
+   "last_seen": "2026-12-21",
+   "mentions": 7,
    "sources": [
     "https://www.thoughtworks.com/insights/blog/generative-ai/harness-is-a-product",
     "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
@@ -1509,7 +1515,8 @@
     "https://martinfowler.com/fragments/2026-12-05.html",
     "https://claude.dev/blog/unhobbling-agent-harnesses/",
     "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/040900481/113000042/",
-    "https://arxiv.org/abs/2612.11850"
+    "https://arxiv.org/abs/2612.11850",
+    "https://github.com/google-research/harness2"
    ],
    "note": "ハーネスを責任者・評価セット・バージョン管理を持つプロダクトとして扱う"
   },
@@ -1679,7 +1686,7 @@
   {
    "name": "耐久実行（durable execution）for agents",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-15",
    "mentions": 2,
@@ -1758,7 +1765,7 @@
   {
    "name": "AWS Nitro Sandboxes",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-14",
    "mentions": 2,
@@ -1834,7 +1841,7 @@
   {
    "name": "AWS Emulator（エージェントのみで構築）",
    "kind": "process",
-   "status": "watching",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-17",
    "mentions": 3,
@@ -1884,7 +1891,7 @@
   {
    "name": "OpenAI API 国内推論（GPT-6 Luna）",
    "kind": "availability",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-14",
    "mentions": 2,
@@ -1909,7 +1916,7 @@
   {
    "name": "Codex Security CLI (OpenAI)",
    "kind": "security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-14",
    "mentions": 2,
@@ -1947,7 +1954,7 @@
   {
    "name": "SpecBench (Thoughtworks)",
    "kind": "evaluation",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",
    "mentions": 1,
@@ -1959,7 +1966,7 @@
   {
    "name": "Termination Lag（解けた後も止まらない）",
    "kind": "concept",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",
    "mentions": 1,
@@ -1971,7 +1978,7 @@
   {
    "name": "AgentTorrent",
    "kind": "dataset",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",
    "mentions": 1,
@@ -1983,7 +1990,7 @@
   {
    "name": "JR九州 Gemini 内製（非IT部門）",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",
    "mentions": 1,
@@ -1995,7 +2002,7 @@
   {
    "name": "llama.cpp v1.0",
    "kind": "local-llm",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",
    "mentions": 1,
@@ -2007,7 +2014,7 @@
   {
    "name": "ChatGPT Wallet (OpenAI)",
    "kind": "agent-product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-17",
    "mentions": 3,
@@ -2017,7 +2024,7 @@
   {
    "name": "AWS Quick Smart Approvals",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-15",
    "mentions": 2,
@@ -2027,7 +2034,7 @@
   {
    "name": "Google AQuA (Ambient Quality Agent)",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-15",
    "mentions": 2,
@@ -2039,7 +2046,7 @@
   {
    "name": "Antigravity リモートエージェント",
    "kind": "agent-product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-14",
    "mentions": 1,
@@ -2049,7 +2056,7 @@
   {
    "name": "alibaba/open-code-review",
    "kind": "code-review",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-18",
    "mentions": 5,
@@ -2061,7 +2068,7 @@
   {
    "name": "GoogleChrome/modern-web-guidance-src",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-18",
    "mentions": 4,
@@ -2073,7 +2080,7 @@
   {
    "name": "常時稼働エージェントの5要素（Anthropic）",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15",
    "mentions": 1,
@@ -2085,7 +2092,7 @@
   {
    "name": "No AI Slop Manifesto",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15",
    "mentions": 1,
@@ -2098,7 +2105,7 @@
   {
    "name": "SCSK 専門商社向けAIエージェント",
    "kind": "case-study",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15",
    "mentions": 1,
@@ -2110,7 +2117,7 @@
   {
    "name": "MCP 切断時の再送挙動",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15",
    "mentions": 1,
@@ -2122,7 +2129,7 @@
   {
    "name": "Lovable 製アプリのデータ露出調査",
    "kind": "security-incident",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15",
    "mentions": 1,
@@ -2134,7 +2141,7 @@
   {
    "name": "Brave Search API x402 決済",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15",
    "mentions": 1,
@@ -2146,7 +2153,7 @@
   {
    "name": "backnotprop/plannotator",
    "kind": "dev-tool",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-18",
    "mentions": 4,
@@ -2158,7 +2165,7 @@
   {
    "name": "Tencent/LoopForge",
    "kind": "dev-tool",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-18",
    "mentions": 3,
@@ -2170,7 +2177,7 @@
   {
    "name": "Claude Code Stop フックの無限ループ",
    "kind": "cost-control",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
    "mentions": 1,
@@ -2182,7 +2189,7 @@
   {
    "name": "delegating-work Skill（サブエージェント委任の点検）",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
    "mentions": 1,
@@ -2194,7 +2201,7 @@
   {
    "name": "メルカリ 少人数フルスタック体制",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
    "mentions": 1,
@@ -2206,7 +2213,7 @@
   {
    "name": "オートバックスセブン Workspace／Gemini 移行",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
    "mentions": 1,
@@ -2218,7 +2225,7 @@
   {
    "name": "Cloudflare Kitesurf（OSS 化）",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
    "mentions": 1,
@@ -2230,7 +2237,7 @@
   {
    "name": "Uber Secure AI（AI Registry / AI Guard / Argus）",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
    "mentions": 1,
@@ -2242,7 +2249,7 @@
   {
    "name": "NVIDIA/SkillEvaluator",
    "kind": "skills-evaluation",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-19",
    "mentions": 3,
@@ -2255,7 +2262,7 @@
   {
    "name": "Hugging Face Inference Providers の OpenRouter 経由化",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-17",
    "mentions": 1,
@@ -2267,7 +2274,7 @@
   {
    "name": "リクルート AI レビュー Skill（AI が書き人が選ぶ）",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-17",
    "mentions": 1,
@@ -2292,7 +2299,7 @@
   {
    "name": "クレディセゾン ChatGPT Enterprise 全社導入",
    "kind": "case-study",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-17",
    "mentions": 1,
@@ -2304,7 +2311,7 @@
   {
    "name": "マルチエージェントの同計算量比較（arXiv 2611.17610）",
    "kind": "research",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-17",
    "mentions": 1,
@@ -2316,7 +2323,7 @@
   {
    "name": "足立区 議会答弁 AI・区民の声エージェント",
    "kind": "case-study",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-17",
    "mentions": 1,
@@ -2328,7 +2335,7 @@
   {
    "name": "Qwen4-Max",
    "kind": "model",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-18",
    "mentions": 2,
@@ -2338,7 +2345,7 @@
   {
    "name": "ChatGPT for Healthcare コンピューター操作エージェント",
    "kind": "agent-product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-17",
    "mentions": 1,
@@ -2361,7 +2368,7 @@
   {
    "name": "MAI Code 2 / MAI Code 2 Flash (Microsoft)",
    "kind": "model",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-19",
    "mentions": 2,
@@ -2387,7 +2394,7 @@
   {
    "name": "Gemini アプリ 履歴オフ時の保存期間（約2カ月）",
    "kind": "availability",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-18",
    "mentions": 1,
@@ -2399,7 +2406,7 @@
   {
    "name": "LayerX haro（アラート巡回エージェント）",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-18",
    "mentions": 1,
@@ -2411,7 +2418,7 @@
   {
    "name": "承認ゲートの監査（拒否後の停止・承認後の完了）",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-18",
    "mentions": 1,
@@ -2423,7 +2430,7 @@
   {
    "name": "Agent Host Protocol (GitHub / VS Code)",
    "kind": "standard",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-18",
    "mentions": 1,
@@ -2435,7 +2442,7 @@
   {
    "name": "外部サンドボックス（external sandboxes）",
    "kind": "agent-security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-18",
    "mentions": 1,
@@ -2447,7 +2454,7 @@
   {
    "name": "Copilot Managed Runtime",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "mentions": 1,
@@ -2459,7 +2466,7 @@
   {
    "name": "コンテキストの足し引きとキャッシュ費用（arXiv 2611.22238）",
    "kind": "method",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "mentions": 1,
@@ -2484,7 +2491,7 @@
   {
    "name": "JA共済連 支出判断エージェント",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "mentions": 1,
@@ -2496,7 +2503,7 @@
   {
    "name": "EY新日本 BrainHub / Document Explorer",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "mentions": 1,
@@ -2508,7 +2515,7 @@
   {
    "name": "curl の AI による Rust 書き直し（urlx / kov/curl）",
    "kind": "practice",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "mentions": 1,
@@ -2520,7 +2527,7 @@
   {
    "name": "Decision 1.1 (Microsoft)",
    "kind": "model",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "mentions": 1,
@@ -2574,7 +2581,7 @@
   {
    "name": "さくらのAI Engine 無償枠（GLM-5.3-Flash / DeepSeek-V4.1-Flash）",
    "kind": "service",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
    "mentions": 1,
@@ -2586,7 +2593,7 @@
   {
    "name": "EY新日本 AI スキル評価（4項目）",
    "kind": "case",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
    "mentions": 1,
@@ -2598,7 +2605,7 @@
   {
    "name": "ZOZO 開発 AI 展開（月200ドル上限・ツール自由選択）",
    "kind": "case",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
    "mentions": 1,
@@ -4565,11 +4572,12 @@
    "kind": "computer-use",
    "status": "watching",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "mentions": 1,
+   "last_seen": "2026-12-21",
+   "mentions": 2,
    "sources": [
     "https://openai.com/index/meet-skydive/",
-    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "https://zenn.dev/shizen/articles/openai-skydive-explained"
    ],
    "note": "Mac 限定、Pro/Business Premium。10倍超速い画面操作"
   },
@@ -5037,6 +5045,78 @@
     "https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/"
    ],
    "note": "LLM 安全性分類器による操作の自動承認。deny>ask>allow>evaluate。原文12/17で日付外のため見送り"
+  },
+  {
+   "name": "OpenAI ソフトウェア工場（Flow／notarized pull）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "mentions": 1,
+   "sources": [
+    "https://www.infoq.com/news/2026/12/openai-software-factory/"
+   ],
+   "note": "人のレビュー要否をチームが決め Flow で待ち行列化、AI レビュアーはシャドーモード、マージ前最小テスト＋マージ後全テスト。QCon AI NY 2026"
+  },
+  {
+   "name": "Remediation as a Service（Thoughtworks）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "mentions": 1,
+   "sources": [
+    "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship"
+   ],
+   "note": "共通チームが既知問題の修正をテスト済み PR にして届け、マージ権限はアプリチームに残す。指標は本番到達数など4つ"
+  },
+  {
+   "name": "AWS Ops Agent カスタムスキル",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/"
+   ],
+   "note": "運用ランブックを決定木として SKILL.md に書き、障害を再現して検証。原文12/7"
+  },
+  {
+   "name": "Muse Interests Connector（Meta）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "mentions": 1,
+   "sources": [
+    "https://muse.ai/blog/muse-interests-connector"
+   ],
+   "note": "エージェントとの会話から関心を要約し Instagram/Facebook の広告に利用（早くて2027-03-31）。新規利用者は既定オン。12/18で48h超のため見送り"
+  },
+  {
+   "name": "HiveForensics-AI/knolo-core",
+   "kind": "oss",
+   "status": "candidate",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "エージェント間で共有できる検証可能な知識パックを MCP でローカルにマウント。Trending +326"
+  },
+  {
+   "name": "sickn33/agentic-awesome-skills",
+   "kind": "oss",
+   "status": "candidate",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "Claude Code/Codex/Cursor/Gemini CLI 向け 3,800 超のスキル集。Trending +613"
   }
  ]
 }

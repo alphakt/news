@@ -2145,6 +2145,36 @@
    "date": "2026-12-20",
    "key": "copilot-fusion-qa-skip-date",
    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+  },
+  {
+   "date": "2026-12-21",
+   "key": "openai-software-factory-qcon-ai-ny",
+   "url": "https://www.infoq.com/news/2026/12/openai-software-factory/"
+  },
+  {
+   "date": "2026-12-21",
+   "key": "thoughtworks-remediation-as-a-service",
+   "url": "https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship"
+  },
+  {
+   "date": "2026-12-21",
+   "key": "aws-ops-agent-custom-skills-emr-mwaa-deepread",
+   "url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/"
+  },
+  {
+   "date": "2026-12-21",
+   "key": "claude-p-api-key-billing-zenn-brief",
+   "url": "https://zenn.dev/kuma_reborn_dev/articles/f703362856e3ce"
+  },
+  {
+   "date": "2026-12-21",
+   "key": "meta-muse-interests-connector-skip-date",
+   "url": "https://muse.ai/blog/muse-interests-connector"
+  },
+  {
+   "date": "2026-12-21",
+   "key": "ipa-nco-year-end-holiday-alert-skip-date",
+   "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
   }
  ]
 }

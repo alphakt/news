@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月21日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月21日（月）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は2件と深読み1件。週末を挟み、48時間以内の一次情報で大きな発表はなかった（Meta の Muse の会話を広告に使う「Interests Connector」は米国時間12月18日、IPA・国家サイバー統括室の年末年始の注意喚起は12月17日の公表で、いずれも収録範囲外）。すぐ試せるのは1件。OpenAI が QCon AI で話した「ソフトウェア工場」の運用で、人のレビューが要る変更の決め方と、AI レビュアーを影で並走させるやり方が具体的に分かる。追跡対象は、Thoughtworks の「修正をサービスとして提供する」体制（Remediation as a Service）。深読みは、AWS Ops Agent の事例から見る <b>Agent Skills（SKILL.md）</b>。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>OpenAI、社内の「ソフトウェア工場」の運用を QCon AI で公開——人のレビューが要る変更はチームごとに決め、AI レビュアーは信頼できるまで人と並走させる。2回目の100万 PR には6カ月しかかからなかった</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">QCon AI New York 2026 で、OpenAI の Jason Zhou 氏が、コードの保守と改善をエージェントに任せる社内の「ソフトウェア工場」について話した（InfoQ が12月19日に報告）。最初の100万件の PR には約6年かかったが、次の100万件は約6カ月だった。ボトルネックはコードを書く作業からその周りへ移り、移り続けるという。変更の多くは IDE を通らず、技術者は範囲と受け入れ条件の合意、エージェントの指示ファイルの調整に回る。どの変更に人のレビューが要るかはチームが決め、社内ツール「Flow」がその変更を並べる。レビュー用エージェントは、判断を信頼できるまで人と並走させる（シャドーモード）。エージェントの push でマージの成功率が9割を切ったため、git サーバーを10週間で作り直した。マージ前は最小限のテストだけを流し、全テストはマージ後に回す。main が壊れる頻度が上がることは受け入れたうえで、信頼できる基準点（notarized pull）を用意している。</p>
+      <ul class="sowhat"><li><b>PM</b>例題では、20件の変更のうち自動レビューが8割を通し、残り4件に対して人が見られたのは2件だった。AI の生産量に合わせて「人が見る変更の基準」を先に決めないと、レビュー待ちがそのまま納期の遅れになる。</li><li><b>DEV</b>個別にテストを通った3つの変更が、合わさると36件の失敗を起こした例が示された。並行するエージェントの変更は、まとめた状態での検証を別に用意する必要がある。</li><li><b>CONSULT</b>SOX などの規制で人の責任が求められる箇所には人を残す、という線引きは、日本企業の J-SOX 対象システムに AI 開発を入れる提案でもそのまま使える。</li></ul>
+      <div class="howto"><b>どう試す：</b>自チームの直近1カ月の PR を「人のレビュー必須／AI レビューで可」に分ける基準（変更箇所、規制対象、影響範囲）を1枚に書く。AI レビューツールは2週間ほど判断を人に見せずに並走させ、人の判断との一致率を測ってから任せる範囲を決める。</div>
+      <div class="source">出典：<a href="https://www.infoq.com/news/2026/12/openai-software-factory/" target="_blank" rel="noopener">InfoQ「OpenAI at QCon AI NY 2026: How AI Reshapes Organizations」（2026-12-19）</a></div>
+      <div class="note">講演の報告記事であり、数値は講演者の発言による。House Seats という架空の会社を使った例題を含む。講演者は文脈の設計（context engineering）がまだ大きな未解決課題だとも述べている。</div>
+      <div class="comment"><b>コメント：</b>エージェントを入れた組織の詰まりは「レビュー → マージ → テスト → リリース」と順に下流へ移る、という実例で、AI 導入計画は開発工程だけでなく下流の基盤まで含めて見積もるべきだ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Thoughtworks、脆弱性や保守の修正を「テスト済みの PR」として各チームに届ける体制「Remediation as a Service」を提案——AI で見つかる問題が増え、詰まりは「発見」から「修正」、さらに「マージ」へ移った</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Thoughtworks は12月20日、既存のソフトウェアの既知の問題を、共通の技術チームがテスト済みのプルリクエストに変えて届ける体制を紹介した。対象は既知の脆弱性、繰り返し出るコードの弱点、ランタイムやコンテナイメージの更新などの定型保守。背景には、AI による検査が修正の速さを超えて問題を見つけるようになったことがある。手順は、既存の検査ツールの結果を受け取り、重要度とアプリの重要性・露出度で優先順位を付ける。対象リポジトリの依存関係やテストの有無を確かめたうえで、予測できる変更はバージョン管理したレシピ、調整が要る更新は AI 支援、特殊なリポジトリは技術者の手作業と、方法を選ぶ。PR には変更内容・理由・テスト方法・切り戻し方を書き、マージとリリースの権限はアプリのチームに残す。AI は依存の使われ方を追う補助役で、自律的には動かさない。</p>
+      <ul class="sowhat"><li><b>PM</b>測る指標は、優先度の高い問題が開いている期間、手直しが要った修正の数、PR からマージまでの待ち時間、本番に届いた数の4つ。PR の件数ではなく「本番に届いた数」で進み具合を報告する点は、そのまま採用できる。</li><li><b>DEV</b>まず1つの繰り返し出る問題を、ビルド構成の違う数個のリポジトリで試し、拡大の判断基準を先に決めておく、という小さな始め方が示されている。</li><li><b>CONSULT</b>AI で脆弱性の発見が増えた顧客から「直す手が足りない」と相談されたとき、共通チームが修正を作り各チームが承認する分担は、保守運用の提案の型になる。</li></ul>
+      <div class="source">出典：<a href="https://www.thoughtworks.com/insights/blog/security/remediation-as-a-service-turning-security-findings-changes-teams-can-ship" target="_blank" rel="noopener">Thoughtworks「Remediation as a service: turning security findings into changes teams can ship」（2026-12-20）</a></div>
+      <div class="note">導入効果の数値は示されていない。体制の設計指針として読むのが適切。</div>
+      <div class="comment"><b>コメント：</b>上の OpenAI の話と同じく「AI が増やした仕事は下流で詰まる」という構図で、修正やレビューを誰が引き受けるかの体制設計が、来年の AI 導入相談の中心になりそうだ。</div>
+    </div>
+
+    <div class="section-title">深読み：Agent Skills（SKILL.md）——運用の知識を「エージェントが読む決定木」として書く</div>
+    <div class="card low">
+      <span class="badge low">候補プール</span>
+      <h2>関心対象「Agent Skills（SKILL.md）」は何を解き、どう書き、何に注意するか——AWS Ops Agent の EMR／MWAA 向けカスタムスキルの手順から</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail"><b>解く課題：</b>汎用のエージェントは AWS の一般的なサービスは理解していても、自社の EMR クラスターや MWAA 環境に固有の障害パターン、しきい値、ランブックは知らない。ZS Associates では MWAA の障害1件の原因分析に平均約2時間かかっていた。<b>書き方：</b>過去のインシデントとランブックから主な障害の種類を洗い出し、判断の分岐（決定木）、調査手順、サービス固有のしきい値を Markdown の SKILL.md に書く。AWS Ops Agent はオープンな Agent Skills 仕様のうち、実行コードを含まない形式（Markdown、PDF、画像、データファイル）に対応する。<b>動かし方：</b>CloudWatch アラームを EventBridge 経由で渡すと調査が自動で始まり、エージェントが合うスキルを選んで手順に従い、根本原因、証拠、優先度順の修復手順を返す。<b>検証：</b>既知の障害をわざと起こし、正しい原因にたどり着くかを確かめる。2つのスキルで全手順の目安は2〜3時間。<b>代替との比較：</b>ランブックを RAG で検索させる方法は「関連文書を渡す」だけだが、スキルは「どの順で何を見るか」まで渡せる。権限は指示で縛らず、読み取り専用の IAM ロールで最小にすることを推奨している。</p>
+      <ul class="sowhat"><li><b>DEV</b>スキルは仕様が共通なので、同じ SKILL.md を Claude Code など他のエージェントにも持ち回せる。まず自チームで最も頻度の高い障害1種類について、決定木を書いて試すのが早い。</li><li><b>PM</b>ベテランの頭の中にある切り分け手順を、ファイルとして残し検証できる形にする作業は、属人化の解消と引き継ぎの工数削減として計画に組める。</li><li><b>CONSULT</b>運用保守の顧客には「ランブックを SKILL.md に書き直し、障害を再現して検証する」作業を、AI 運用の最初の一歩として小さく提案できる。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/" target="_blank" rel="noopener">AWS ブログ「カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する」（日本語版 2026-12-20、原文 2026-12-07）</a>／<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending（2026-12-21 確認）</a></div>
+      <div class="note">原文は12月7日公開のため、新着記事ではなく深読みの素材として扱った。本日の Trending でも、Claude Code・Codex・Cursor・Gemini CLI 向けに3,800超のスキルを集めた <code>sickn33/agentic-awesome-skills</code>（+613）が上位に入り、スキルの流通は増え続けている。一方で、集めたスキルを入れるだけで効くとは限らない点は、12月18日号で紹介した研究（スキルが効く条件は選択・順守・適用範囲）も示している。</div>
+      <div class="comment"><b>コメント：</b>SKILL.md は「AI への指示書」から「チームの運用知識の保存形式」へと役割を広げつつあり、書いた後に障害を再現して確かめる手順まで含めて初めて資産になる。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>Claude Code を <code>claude -p</code> で定時実行している場合、定額プランにログインしていても環境に <code>ANTHROPIC_API_KEY</code> があればそちらが使われ API 料金がかかる、という注意。<code>claude auth status</code> の <code>authMethod</code> で確認でき、呼び出し時だけ <code>env -u ANTHROPIC_API_KEY</code> で外す方法も紹介されている（<a href="https://zenn.dev/kuma_reborn_dev/articles/f703362856e3ce" target="_blank" rel="noopener">Zenn・実践者の記録、2026-12-20</a>）。</li>
+      <li>GitHub Trending の上位は <code>Leonxlnx/cinetic</code>（+1,368、2日連続）、<code>sickn33/agentic-awesome-skills</code>（+613）、<code>fastrepl/anarlog</code>（+532、2日連続）、<code>google-research/harness2</code>（+357）、エージェント間で共有できる知識パックを MCP で読み込む <code>HiveForensics-AI/knolo-core</code>（+326）（<a href="https://github.com/trending" target="_blank" rel="noopener">GitHub Trending</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：OpenAI ソフトウェア工場（Flow／notarized pull）、Remediation as a Service（Thoughtworks）、AWS Ops Agent カスタムスキル、Muse Interests Connector（Meta）、HiveForensics-AI/knolo-core、sickn33/agentic-awesome-skills。</li>
+      <li>再言及：Agent Skills（SKILL.md）（本日深読み）、AI 生成 PR の人間レビュー枠組み（OpenAI・Qiita の実践記録）、SOUL.md / AGENTS.md / CLAUDE.md（Zenn の監査記事）、Harness engineering（google-research/harness2）、LLM-maintained wiki（knolo-core）、Copilot Fusion、Claude Duet、OpenAI Skydive。</li>
+      <li>退出（30日間言及なし）：Claude Code チームのレビュー体制（7層）、MCP 遅延ツール読み込み、LiteLLM 1.107.0 供給網攻撃、alibaba/open-code-review、ChatGPT Wallet ほか計58件。</li>
+      <li>見送り：Meta の Muse Interests Connector（会話から抽出した関心を Instagram・Facebook の広告に利用、早くて2027年3月31日から。新規利用者は初期設定で有効）は一次情報が米国時間12月18日で48時間超。IPA・国家サイバー統括室の年末年始の注意喚起（攻撃の調査・侵入に AI が使われた可能性に言及）も12月17日公表で境界外。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
