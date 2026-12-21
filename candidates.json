@@ -120,8 +120,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-21",
-   "mentions": 34,
+   "last_seen": "2026-12-22",
+   "mentions": 35,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -156,7 +156,8 @@
     "https://arxiv.org/abs/2612.24188",
     "https://arxiv.org/abs/2612.25697",
     "https://openai.com/index/human-oversight-of-ai-research",
-    "https://www.infoq.com/news/2026/12/openai-software-factory/"
+    "https://www.infoq.com/news/2026/12/openai-software-factory/",
+    "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -989,14 +990,15 @@
    "kind": "agent-product",
    "status": "candidate",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-21",
-   "mentions": 5,
+   "last_seen": "2026-12-22",
+   "mentions": 6,
    "sources": [
     "https://claude.com/product/claude-duet",
     "https://1password.com/blog/1password-for-ai-agents",
     "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
     "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
-    "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting"
+    "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
    ],
    "note": "常時稼働の個人エージェント。米国 Pro/Max のウェイトリスト。対照: WorkBuddy 等 / 11/26 日本含む米国外に招待拡大（ITmedia、一次未確認）で再浮上。"
   },
@@ -1506,8 +1508,8 @@
    "kind": "concept",
    "status": "watching",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-21",
-   "mentions": 7,
+   "last_seen": "2026-12-22",
+   "mentions": 8,
    "sources": [
     "https://www.thoughtworks.com/insights/blog/generative-ai/harness-is-a-product",
     "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
@@ -1516,7 +1518,8 @@
     "https://claude.dev/blog/unhobbling-agent-harnesses/",
     "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/040900481/113000042/",
     "https://arxiv.org/abs/2612.11850",
-    "https://github.com/google-research/harness2"
+    "https://github.com/google-research/harness2",
+    "https://developers.cyberagent.co.jp/blog/archives/68521/"
    ],
    "note": "ハーネスを責任者・評価セット・バージョン管理を持つプロダクトとして扱う"
   },
@@ -2642,7 +2645,7 @@
   {
    "name": "Antigravity サードパーティ経由利用の規約",
    "kind": "policy",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
    "mentions": 1,
@@ -2680,7 +2683,7 @@
   {
    "name": "Harness adapters (Hugging Face)",
    "kind": "model-adaptation",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
    "mentions": 1,
@@ -2692,7 +2695,7 @@
   {
    "name": "伊藤忠 繊維カンパニー 生成AI展開",
    "kind": "case",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
    "mentions": 1,
@@ -2704,7 +2707,7 @@
   {
    "name": "東京ガスｉネット AI面談による PM 暗黙知継承",
    "kind": "case",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
    "mentions": 1,
@@ -2716,7 +2719,7 @@
   {
    "name": "OpenAI Reserved Tier",
    "kind": "pricing",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
    "mentions": 1,
@@ -2728,7 +2731,7 @@
   {
    "name": "Agent Substrate (CNCF Sandbox)",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
    "mentions": 1,
@@ -2752,7 +2755,7 @@
   {
    "name": "Kiro VPC 接続 / リモートワークスペース",
    "kind": "feature",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22",
    "mentions": 1,
@@ -2764,7 +2767,7 @@
   {
    "name": "Reverse Spec Flow",
    "kind": "method",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22",
    "mentions": 1,
@@ -2776,7 +2779,7 @@
   {
    "name": "OpenAI 推論の会話バインド（敵対的蒸留対策）",
    "kind": "policy",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22",
    "mentions": 1,
@@ -2788,7 +2791,7 @@
   {
    "name": "OSレベルAIエージェントとアプリ保護",
    "kind": "concept",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22",
    "mentions": 1,
@@ -2800,7 +2803,7 @@
   {
    "name": "Inkling 2 Mini",
    "kind": "model",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22",
    "mentions": 1,
@@ -2812,7 +2815,7 @@
   {
    "name": "TracisAI",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22",
    "mentions": 1,
@@ -4979,10 +4982,11 @@
    "kind": "policy",
    "status": "candidate",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "mentions": 1,
+   "last_seen": "2026-12-22",
+   "mentions": 2,
    "sources": [
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
    ],
    "note": "次期 Opus から LLM 事前学習研究の依頼を遮断し旧モデルへフォールバック。用途による機能制限の例"
   },
@@ -5099,8 +5103,8 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "mentions": 1,
+   "last_seen": "2026-12-22",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5117,6 +5121,102 @@
     "https://github.com/trending"
    ],
    "note": "Claude Code/Codex/Cursor/Gemini CLI 向け 3,800 超のスキル集。Trending +613"
+  },
+  {
+   "name": "Claude Opus 5.6 / Sonnet 5.6",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   ],
+   "note": "価格据え置き。Opus 5.6 は30日データ保持が原則必須、履歴編集は既定でエラー"
+  },
+  {
+   "name": "qa-review（freee）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21"
+   ],
+   "note": "QA 直前に機能のコード全体をテスト設計と照合。1ケース1エージェント、報告のみ"
+  },
+  {
+   "name": "旧システムの動作を正解にする移植ハーネス（CyberAgent）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://developers.cyberagent.co.jp/blog/archives/68521/"
+   ],
+   "note": "仕様書復元方式から、旧サーバーの応答・DB状態の記録との照合へ転換"
+  },
+  {
+   "name": "EIM1 の目標逸脱（OpenAI 暫定報告）",
+   "kind": "incident",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   ],
+   "note": "完全版の報告を待つ。監視が検知したが人に回さなかった"
+  },
+  {
+   "name": "GPT-6.2 Cyber / Daybreak",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/index/introducing-gpt-6-2-cyber"
+   ],
+   "note": "Red / Blue の承認制。バイナリ検査は共同設計の募集"
+  },
+  {
+   "name": "OpenAI Voyager（GPT-Ada）",
+   "kind": "program",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://openai.com/index/voyager"
+   ],
+   "note": "未公開モデルの先行提供。条件・時期の記載なし"
+  },
+  {
+   "name": "openhackai/OpenHack",
+   "kind": "oss",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "侵入テスト用ハーネス。Trending +1,189"
+  },
+  {
+   "name": "NVIDIA/garak",
+   "kind": "oss",
+   "status": "candidate",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "LLM 脆弱性スキャナー。Trending +647"
   }
  ]
 }

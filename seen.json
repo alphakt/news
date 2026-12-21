@@ -2175,6 +2175,61 @@
    "date": "2026-12-21",
    "key": "ipa-nco-year-end-holiday-alert-skip-date",
    "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "claude-opus-5-6-sonnet-5-6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "claude-opus-5-6-breaking-changes",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "freee-qa-review-workflow",
+   "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "cyberagent-legacy-rebuild-parity-harness",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/68521/"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "openai-eim1-goal-drift",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "openai-gpt-6-2-cyber-daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "notta-cyberattack-outage-brief",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "openai-voyager-brief",
+   "url": "https://openai.com/index/voyager"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "kiro-crew-1000-prs-skip-date",
+   "url": "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "arxiv-harness-canaries-skip-date",
+   "url": "https://arxiv.org/abs/2612.30697"
+  },
+  {
+   "date": "2026-12-22",
+   "key": "jetbrains-focus-skip-date",
+   "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html"
   }
  ]
 }
