@@ -30,7 +30,7 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-12-21T23:06:10.553787+00:00"
+  "checked": "2026-12-22T23:05:45.270500+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
@@ -62,7 +62,7 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-12-21T23:06:10.750608+00:00"
+  "checked": "2026-12-22T23:05:45.522023+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
@@ -141,6 +141,9 @@
    "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/content-moderation",
    "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/legal-summarization",
    "https://docs.anthropic.com/docs/en/about-claude/use-case-guides/commerce-agents",
+   "https://docs.anthropic.com/docs/en/manage-claude/claude-tag-api/credentials",
+   "https://docs.anthropic.com/docs/en/manage-claude/claude-tag-api/domains",
+   "https://docs.anthropic.com/docs/en/build-with-claude/resumption",
    "https://docs.anthropic.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy",
    "https://docs.anthropic.com/docs/en/build-with-claude/claude-platform-on-aws",
    "https://docs.anthropic.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed",
@@ -208,12 +211,9 @@
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
    "https://docs.anthropic.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
    "https://docs.anthropic.com/docs/en/models/sonnet-5-5/overview",
-   "https://docs.anthropic.com/docs/en/models/sonnet-5-5/whats-new-sonnet-5-5",
-   "https://docs.anthropic.com/docs/en/models/sonnet-5-5/migration-guide",
    "https://docs.anthropic.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5",
    "https://docs.anthropic.com/docs/en/build-with-claude/refusals-and-fallback/pricing",
    "https://docs.anthropic.com/docs/en/build-with-claude/cache-diagnostics",
-   "https://docs.anthropic.com/docs/en/models/opus-5-5/whats-new-opus-5-5",
    "https://docs.anthropic.com/docs/en/build-with-claude/compaction-on-demand",
    "https://docs.anthropic.com/docs/en/models/fable-5-1/overview",
    "https://docs.anthropic.com/docs/en/build-with-claude/preserved-thinking",
@@ -278,7 +278,7 @@
    "https://docs.anthropic.com/docs/en/about-claude/pricing",
    "https://docs.anthropic.com/docs/en/release-notes/overview.md"
   ],
-  "checked": "2026-12-21T23:06:11.234280+00:00"
+  "checked": "2026-12-22T23:05:46.218550+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -670,7 +670,6 @@
    "https://developers.openai.com/community/codex-ambassadors/directory",
    "https://developers.openai.com/api/reference/resources/admin/subresources/organization/subresources/webhooks/methods/create",
    "https://developers.openai.com/api/reference/resources/admin/subresources/organization/subresources/webhooks/methods/test",
-   "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
    "https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra",
    "https://developers.openai.com/api/reference/resources/responses/methods/create",
    "https://developers.openai.com/api/reference/resources/files/methods/delete",
@@ -687,6 +686,7 @@
    "https://developers.openai.com/api/reference/resources/models/methods/list",
    "https://developers.openai.com/api/reference/resources/beta/subresources/agents/subresources/sessions/subresources/events/methods/create",
    "https://developers.openai.com/api/reference/resources/beta/subresources/agents/subresources/sessions/subresources/events/methods/stream",
+   "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
    "https://developers.openai.com/api/reference/resources/admin/subresources/organization/subresources/text_watermarking/methods/update/",
    "https://developers.openai.com/api/reference/resources/admin/subresources/organization/subresources/projects/subresources/text_watermarking/methods/update/",
    "https://developers.openai.com/api/reference/resources/admin/subresources/organization/subresources/service_tier_settings/methods/update",
@@ -763,7 +763,7 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-12-21T23:06:11.559566+00:00"
+  "checked": "2026-12-22T23:05:46.622447+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
@@ -784,11 +784,11 @@
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-12-21T23:06:11.734071+00:00"
+  "checked": "2026-12-22T23:05:46.849256+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-12-21T23:06:12.183684+00:00"
+  "checked": "2026-12-22T23:05:48.283941+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -1003,7 +1003,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-12-21T23:06:12.594534+00:00"
+  "checked": "2026-12-22T23:05:48.630030+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -1093,11 +1093,13 @@
    "https://www.ppc.go.jp/application/kisei_kaikaku/",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-12-21T23:06:13.145624+00:00"
+  "checked": "2026-12-22T23:05:49.164472+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
    "https://www.soumu.go.jp/english/index.html",
+   "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000489.html",
+   "https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000381.html",
    "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000312.html",
    "https://www.soumu.go.jp/menu_news/s-news/hyouka_261221000194444.html",
    "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000139.html",
@@ -1147,7 +1149,7 @@
    "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000309.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-12-21T23:06:14.129139+00:00"
+  "checked": "2026-12-22T23:05:50.033224+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1211,7 +1213,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-12-21T23:06:14.945363+00:00"
+  "checked": "2026-12-22T23:05:50.662917+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1474,7 +1476,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-12-21T23:06:15.272459+00:00"
+  "checked": "2026-12-22T23:05:51.115637+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1548,7 +1550,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-12-21T23:06:15.583551+00:00"
+  "checked": "2026-12-22T23:05:51.927622+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1562,7 +1564,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-12-21T23:06:15.729186+00:00"
+  "checked": "2026-12-22T23:05:52.700034+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1654,11 +1656,13 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-12-21T23:06:16.180177+00:00"
+  "checked": "2026-12-22T23:05:53.008646+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
    "https://www.kpmg.com/jp/ja/misc/generic-contact-page.html",
+   "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kc-eu-supplychaindd.html",
+   "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kc-mobility-kotsukuhaku.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/kpmg-cyber-launch.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/iar2026.html",
    "https://www.kpmg.com/jp/ja/media/press-releases/2026/12/gaes-2026-japan.html",
@@ -2208,7 +2212,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-12-21T23:06:17.992077+00:00"
+  "checked": "2026-12-22T23:05:54.258829+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2316,11 +2320,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-12-21T23:06:18.512681+00:00"
+  "checked": "2026-12-22T23:05:54.581069+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-12-21T23:06:18.690822+00:00"
+  "checked": "2026-12-22T23:05:54.772156+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2400,11 +2404,11 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-12-21T23:06:18.967008+00:00"
+  "checked": "2026-12-22T23:05:55.047768+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-12-21T23:06:19.129954+00:00"
+  "checked": "2026-12-22T23:05:55.209769+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
@@ -2439,7 +2443,7 @@
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-12-21T23:06:19.416081+00:00"
+  "checked": "2026-12-22T23:05:55.487397+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2459,7 +2463,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-12-21T23:06:19.625845+00:00"
+  "checked": "2026-12-22T23:05:55.683845+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2485,6 +2489,6 @@
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-12-21T23:06:19.804805+00:00"
+  "checked": "2026-12-22T23:05:55.868350+00:00"
  }
 }

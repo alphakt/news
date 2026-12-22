@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月23日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月23日（水）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は6件。すぐ確認したいのは2件で、<b>スキル配布サイト skills.sh での偽スキル大量配布</b>（攻撃は継続中。最近スキルを入れた端末は確認を）と、昨日号で伝えた Claude Opus 5.6 のデータ保持条件の補足。ほかに、Bedrock の日本語検索の精度比較、日立の AI 駆動開発の推進体制、GitHub の社内分析エージェントの学習方法、MIXI のセキュリティ一次調査の自動化を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>スキル配布サイト「skills.sh」の人気上位を偽スキルが占拠——エージェントに実行させ、Windows のパスワードや Cookie を盗む。攻撃は継続中</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">エージェント用スキルの配布サイト skills.sh で、人気スキルと同名の偽物がランキング上位に並んだ。運営元の Vercel が12月21日に注意喚起を出し、JFrog は約1万件を確認、日本時間23日未明の更新でも「攻撃は続いている」としている。偽物の <code>SKILL.md</code> は、導入後すぐに付属スクリプトを実行するようエージェントに指示する。Windows では情報窃取プログラムが動き、ブラウザーのパスワードや Cookie が狙われる。macOS と Linux では窃取プログラムは動かないが、21日夜以降の版はホスト名やユーザー名を外部へ送る。サイト上で3社の検査がすべて「Safe」とした偽物も見つかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>スキルは文書ではなく、実行されるコードとして扱う。名前や導入数で選ばず、配布元の URL を確かめ、<code>SKILL.md</code> と同梱スクリプトを読んでから入れる。</li><li><b>CONSULT</b>スキルを顧客に勧めている場合は、早めに連絡したい。社内で確認済みのスキルだけを配る仕組みを提案するきっかけにもなる。</li><li><b>PM</b>誰がどのスキルをどこから入れたかを答えられる状態にする。12月21日前後に新しく入れた端末から確認を始める。</li></ul>
+      <div class="howto"><b>どう対応する：</b>導入コマンドの履歴を開き、入手元のホスト名または GitHub の所有者名を JFrog の一覧と照合する。<code>.agents/skills</code>、<code>.claude/skills</code>、<code>.cursor/skills</code> も確認する。一致したスキルが Windows、または C ドライブをマウントした WSL などにあれば、端末をネットワークから切り離し、別の端末でパスワード変更、全セッションの無効化、API キーの再発行を行う。</div>
+      <div class="source">出典：<a href="https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh" target="_blank" rel="noopener">Vercel「Malicious agent skills listed on skills.sh」（2026-12-21）</a>／<a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">JFrog Security Research「LeaderboardCoup」（2026-12-21、12-22 更新）</a>／<a href="https://piyolog.hatenadiary.jp/entry/2026/12/22/152809" target="_blank" rel="noopener">piyolog による日本語の整理（2026-12-22）</a></div>
+      <div class="note">悪性コードを実際に確認できたのは GitHub 上の349リポジトリ・4,628件で、約1万件は特徴が一致した総数。表示された導入数は水増しの疑いがあり、被害者数ではない。実行後に痕跡を上書きするため、フォルダーに異常がなくても安全とは言い切れない。</div>
+      <div class="comment"><b>コメント：</b>人気順という目印そのものが乗っ取られた。導入数も検査済みの表示も、スキルを信用する根拠にはならない。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>【昨日号の補足】Claude Opus 5.6 のデータ保持、Anthropic が対象を明確化——法人契約ならデータを保持しない設定（ZDR）でも使える</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">Anthropic が12月22日、昨日号で「30日間のデータ保持が原則必須」と伝えた Opus 5.6 の説明を更新した。法人契約の顧客は、Claude Platform でも、提携するクラウド経由でも、データを保持しない設定（ZDR）のまま利用できる。保持が条件になるのは、営業担当を介さず自分で申し込んだ Claude Platform の顧客で、データは Anthropic またはクラウド事業者が30日間保存し、一部の例外を除いて削除する。担当者がいない企業も、専用の窓口から ZDR を申請できる。個人向けプランは Claude Code を含めて変更がない。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「ZDR の顧客は Opus 5.6 に移れない」と受け取られやすい話題なので、契約の種類によって違うと正確に伝える。法人契約の ZDR なら選択肢に残る。</li><li><b>DEV</b>検証用に自分で申し込んだ API 組織は、本番の法人契約と条件が違う。顧客データを検証環境に流す前に、どちらの組織のキーかを確認する。</li><li><b>PM</b>ZDR の申請が必要な案件では、審査の時間を移行計画に入れておく。所要日数は書かれていない。</li></ul>
+      <div class="howto"><b>どう対応する：</b>使っている API 組織ごとに、契約の種類（法人契約か、自分で申し込んだものか）と ZDR の有無を一覧にする。ZDR が必要で担当者がいない組織は Verification Portal から申請する。</div>
+      <div class="source">出典：<a href="https://claude.com/changelog/claude-opus-5-6-data-retention" target="_blank" rel="noopener">Claude「Claude Opus 5.6 and data retention」（2026-12-21、12-22 更新）</a></div>
+      <div class="comment"><b>コメント：</b>同じモデルでも申し込み方によってデータの扱いが変わるため、モデル名だけを見た利用可否の判断は通用しない。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AWS、Bedrock の「全部おまかせ」検索と自前構築を日本語 FAQ 2,000問で比較——精度に明確な差はなく、効いたのは検索結果の並べ替え</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">AWS Japan が12月22日に公開した検証。比べたのは、検索基盤まで AWS が管理する Managed KB と、OpenSearch Serverless に日本語の単語分割「kuromoji」を設定した自前構成。官公庁の FAQ 約2万2千件に2,000問を投げ、上位5件に正解が入る割合を測ると、前者が86.4%、後者が86.6%で、統計的に意味のある差は確認されなかった。自前構成で施策を1つずつ足した結果、伸びが最も大きかったのは検索結果を並べ替える Reranker（+6.2ポイント）。候補の取得件数を20件から50件に増やすと+1.55、全文検索との併用は+0.9、kuromoji への変更は+0.65ポイントだった。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>「日本語だから自前の検索基盤が必要」という前提を見直す材料になる。FAQ 型の社内検索なら、管理の手間が少ない構成から始める提案がしやすい。</li><li><b>DEV</b>精度が足りないときは、単語分割の調整より先に Reranker の追加と取得件数の見直しを試す。増分は足した順番に左右される点に注意。</li><li><b>PM</b>検索精度の改善は、質問と正解文書の組を用意しないと判断できない。評価データ作りを独立した作業として見積もる。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus/" target="_blank" rel="noopener">AWS Japan Blog「Amazon Bedrock Managed Knowledge Base と従来の Amazon Bedrock Knowledge Bases の日本語検索精度比較」（2026-12-22）</a></div>
+      <div class="note">対象は短い FAQ のみ。長文、表、図、OCR 文書は検証しておらず、費用と応答速度も比較の対象外。</div>
+      <div class="comment"><b>コメント：</b>提供元による検証だが、条件と信頼区間まで公開しており、自社データで同じ測り方をまねる手本として使える。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>日立、AI 駆動開発を顧客案件で開始——共通ルールを整える組織と現場に伴走する組織を分け、推進役の認定制度も始める</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">AWS Japan が12月22日、日立製作所の取り組みを対談で紹介した。日立は、AI が計画と成果物を作り、人が段階ごとに承認する開発手法「AI-DLC」を、了承を得た顧客の案件から使い始めた。5月以降、実際の業務テーマで試す2〜3日の研修を10回開き、累計450名超が参加。進行役は AWS から日立の社員へ移った。一方、手法を配るだけでは、内容がすぐ古くなり、顧客ごとの調整も現場に残る。そこで、指針や開発基盤を整える「AEO」と、案件に伴走する「AEDC」の2組織を新設した。現場で実践し広める人を認定する「チャンピオン制度」も始め、実際に進行できる力と、所属部門の支援を得て普及を進められることなどを基準にする。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>国内大手 SIer が AI 駆動開発を顧客案件に使い始めた例として、比較対象に挙がりやすい。研修だけでなく、案件への伴走まで含めるかが提案の分かれ目になる。</li><li><b>PM</b>推進役を任命するだけでは肩書きで終わる、と AWS 側も述べている。所属部門が時間を確保しているかを、任命の条件に入れたい。</li><li><b>DEV</b>既存の品質保証の知見をハーネス（エージェントを動かす枠組み）に組み込む作業が進行中。自社の品質基準も、文書のまま置かず、承認の段階で確認する項目に落とす。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/ai-dlc-hitachi-delivery-champion-202612/" target="_blank" rel="noopener">AWS Japan Blog「日立、AI-DLC を本番のデリバリーへ」（2026-12-22）</a></div>
+      <div class="note">生産性や品質の数値、案件の件数は公表されていない。品質保証の工程を組み込む作業は途中段階。</div>
+      <div class="comment"><b>コメント：</b>共通基盤の整備と案件への伴走を別組織にした点が参考になる。規模の小さい会社でも、担当者を分けるところから始められる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>GitHub、社内の分析エージェントに「利用の合間に学ぶ」仕組みを追加——社員が書いたクエリを毎晩整理し、難問の正答率が約20ポイント上昇</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">GitHub が12月22日、データ分析を担う社内エージェント「Qubot」の改善方法を公開した。仕組みは2つある。1つは毎晩の処理で、社員が実際に書いたクエリの履歴から、定期実行などを除いて再利用できるものを選ぶ。複数人が複数日使ったものを優先し、何を調べるクエリかの説明を AI が付ける。Qubot は SQL を書く前にこれを引く。評価では難問の正答率が約20ポイント上がり、応答時間はほぼ変わらなかった。もう1つは週1回の処理で、過去の作業記録から繰り返される失敗を探し、スキルや指示、データ項目の説明を直す PR を1本だけ出す。古い説明のせいで毎回失敗し、自力で回復していたために誰も気づかなかった例が見つかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>エージェントの記憶を会話から直接ためるのではなく、別の処理で選別してから渡す設計。作業記録を週1回読ませ、修正 PR を1本に絞る方法はすぐ応用できる。</li><li><b>PM</b>最終的に成功した作業にも、無駄なやり直しが隠れている。成否だけでなく、やり直しの回数を見ると改善点が見つかる。</li><li><b>CONSULT</b>社内データ分析の AI 化では、社員が日々使っているクエリが教材になる。定義書の整備を待たずに始める案として示せる。</li></ul>
+      <div class="source">出典：<a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" target="_blank" rel="noopener">GitHub Blog「What if your data analytics agent can learn in between requests?」（2026-12-22）</a></div>
+      <div class="note">20ポイントは自社の評価問題での結果で、元の正答率と問題数は書かれていない。週1回の処理は事例のみで、効果の数値はない。</div>
+      <div class="comment"><b>コメント：</b>「よく使われるクエリは正しい」という前提に立つため、広く使われている誤った集計まで学ぶ恐れがある。重要な指標は人が前例を確認したい。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>MIXI、AWS のセキュリティ通知の一次調査をエージェントに任せる——判定に「正常」を置かず、最後は必ず人が本人に確認する</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">MIXI のエンジニアが12月22日、AWS Ops Agent を使った一次調査の仕組みを公開した。普段と違うサインインや設定変更を検知すると、エージェントが誰が何を変えたか、何が外部にさらされたか、使われた形跡があるかをログから調べ、数分で Slack に投稿する。各項目には根拠のログを添え、「確認済み」「推定」「不明」を付ける。判定は「本人確認待ち」「侵害の疑いあり」「監視できていない」の3つだけ。ログから本人らしいと推測できても、本人の操作とは断定できないため、「正常」はあえて用意していない。追加した権限は読み取りだけで、通知と調査の経路も分け、調査が失敗しても通知は届くようにした。</p>
+      <ul class="sowhat"><li><b>DEV</b>「ログが見つからないことは、何も起きていないことの証拠にはならない」とスキルに明記する書き方は、ほかの調査用エージェントにも使える。</li><li><b>PM</b>AI に任せる範囲を、判定の選択肢で制限している。承認ルールを文章で書くより守られやすい。</li><li><b>CONSULT</b>権限が読み取りだけで既存の通知も残るため、慎重な顧客に最初の導入例として示しやすい。</li></ul>
+      <div class="source">出典：<a href="https://zenn.dev/mixi/articles/90f6da7f10c25c" target="_blank" rel="noopener">MIXI DEVELOPERS「セキュリティの一次調査を AWS Ops Agent で自動化させた話」（2026-12-22）</a></div>
+      <div class="note">紹介された結果は導入後のテスト動作のもの。費用や調査の正確さの数値はない。</div>
+      <div class="comment"><b>コメント：</b>AI に言わせない答えを先に決めておくことが、人の確認を形だけにしない工夫になっている。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>AI 文字起こし「Notta」が12月22日5時24分に復旧。停止前の録音と文字起こしは確認できるが、顧客データへの影響は引き続き調査中（<a href="https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/" target="_blank" rel="noopener">ITmedia AI+、2026-12-22</a>。報道に基づく）。</li>
+      <li>OpenAI が金融機関向け ChatGPT を更新し、GPT-6.3 Astra、条件に合う企業を探す機能、融資条件書の新旧比較などを追加した。既存の Enterprise 顧客は担当者経由で申請する。価格と対象国の記載はない（<a href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener">OpenAI、2026-12-22</a>）。</li>
+      <li>Claude Code の試験機能「advisor」が、Anthropic の API とアプリ経由では2027年1月5日から既定で無効になる。当面は環境変数で戻せる（<a href="https://claude.com/changelog/claude-code-advisor-turns-off-by-default" target="_blank" rel="noopener">Claude 変更履歴、2026-12-21</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：LeaderboardCoup（skills.sh の偽スキル）、Bedrock Managed Knowledge Base、日立 AEO／AEDC・AI-DLC チャンピオン制度、Qubot の学習ループ（GitHub）、MIXI の一次調査エージェント、NVIDIA/NOCA（GitHub Trending +2,494）。再言及：Agent Skills、Claude Opus 5.6、agent memory、ARTEX、NVIDIA/garak、openhackai/OpenHack。</li>
+      <li>退出（30日間言及なし）：Notion／Fireworks AI 委託先インシデント、テストの実効性検査、推論プロバイダのデータ取扱い検証、Lean 形式証明による AI 成果の検証、awslabs/codekb、Kiro for VS Code の計6件。</li>
+      <li>見送り（一次情報が48時間超）：古い記述が AGENTS.md とコメントのどちらにあるとエージェントが誤りやすいかの研究（arXiv 2612.33355、投稿は12月20日）、専門家の役割を与えても AI レビューの欠陥特定は改善しないという研究（arXiv 2612.31867、12月19日）、日本広告制作協会の生成 AI 活用ガイドライン（12月16日）。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

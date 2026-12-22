@@ -2230,6 +2230,71 @@
    "date": "2026-12-22",
    "key": "jetbrains-focus-skip-date",
    "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "skills-sh-leaderboardcoup-vercel",
+   "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "skills-sh-leaderboardcoup-jfrog",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "skills-sh-leaderboardcoup-piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "claude-opus-5-6-data-retention-clarified",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "bedrock-managed-kb-japanese-comparison",
+   "url": "https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus/"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "hitachi-ai-dlc-delivery-champion",
+   "url": "https://aws.amazon.com/jp/blogs/news/ai-dlc-hitachi-delivery-champion-202612/"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "github-qubot-learning-loops",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "mixi-aws-ops-agent-triage",
+   "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "notta-restored-brief",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "chatgpt-financial-services-brief",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "arxiv-stale-context-carrier-skip-date",
+   "url": "https://arxiv.org/abs/2612.33355"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "arxiv-expert-persona-review-skip-date",
+   "url": "https://arxiv.org/abs/2612.31867"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "oac-genai-guideline-skip-date",
+   "url": "https://www.oac.or.jp/news/6116/"
   }
  ]
 }

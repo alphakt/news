@@ -798,13 +798,14 @@
    "kind": "threat",
    "status": "watching",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-23",
-   "mentions": 5,
+   "last_seen": "2026-12-23",
+   "mentions": 6,
    "sources": [
     "https://gmo-cybersecurity.com/blog/20261019/",
     "https://aws.amazon.com/jp/blogs/news/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
     "https://dev.classmethod.jp/articles/cognito-self-signup-agentic-attack/",
-    "https://aws.amazon.com/jp/blogs/news/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
+    "https://aws.amazon.com/jp/blogs/news/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00676/121300242/"
    ],
    "note": "国内約20社を標的、8社が漏えい公表。CrowdStrike が韓国金融機関での使用を報道。2026-11-17 TechCrunch が FBI の注意喚起を報道（未検証）"
   },
@@ -958,8 +959,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-21",
-   "mentions": 24,
+   "last_seen": "2026-12-23",
+   "mentions": 25,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -981,7 +982,8 @@
     "https://arxiv.org/abs/2612.26833",
     "https://github.com/google-gemini/gemini-skills",
     "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
-    "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/"
+    "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
+    "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1589,15 +1591,16 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
-   "mentions": 6,
+   "last_seen": "2026-12-23",
+   "mentions": 7,
    "sources": [
     "https://www.anthropic.com/research/components-of-agent-memory",
     "https://www.lorekit.io/blog/open-agent-memory-format",
     "https://claude.com/resources/articles/building-always-on-agents",
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
     "https://huggingface.co/blog/recall-eval",
-    "https://aws.amazon.com/jp/blogs/news/memory-evals/"
+    "https://aws.amazon.com/jp/blogs/news/memory-evals/",
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
    ],
    "note": "記憶5層（記録・ノート・表現・注入文脈・dreaming）。注入層は小さく、定期見直しで誤りを訂正"
   },
@@ -1726,7 +1729,7 @@
   {
    "name": "Notion／Fireworks AI 委託先インシデント",
    "kind": "security-incident",
-   "status": "watching",
+   "status": "retired",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-23",
    "mentions": 5,
@@ -2289,7 +2292,7 @@
   {
    "name": "テストの実効性検査（1行壊して確かめる）",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-23",
    "mentions": 2,
@@ -2865,7 +2868,7 @@
   {
    "name": "推論プロバイダのデータ取扱い検証（OpenRouter / Dragos）",
    "kind": "governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-23",
    "mentions": 1,
@@ -2877,7 +2880,7 @@
   {
    "name": "Lean 形式証明による AI 成果の検証（リーマン予想）",
    "kind": "concept",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-23",
    "mentions": 1,
@@ -2889,7 +2892,7 @@
   {
    "name": "awslabs/codekb",
    "kind": "knowledge-base",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-23",
    "mentions": 1,
@@ -2901,7 +2904,7 @@
   {
    "name": "Kiro for VS Code",
    "kind": "dev-tool",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-23",
    "mentions": 1,
@@ -5127,10 +5130,11 @@
    "kind": "model",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "mentions": 1,
+   "last_seen": "2026-12-23",
+   "mentions": 2,
    "sources": [
-    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://claude.com/changelog/claude-opus-5-6-data-retention"
    ],
    "note": "価格据え置き。Opus 5.6 は30日データ保持が原則必須、履歴編集は既定でエラー"
   },
@@ -5199,8 +5203,8 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "mentions": 1,
+   "last_seen": "2026-12-23",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5211,12 +5215,86 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "mentions": 1,
+   "last_seen": "2026-12-23",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
    "note": "LLM 脆弱性スキャナー。Trending +647"
+  },
+  {
+   "name": "LeaderboardCoup（skills.sh の偽スキル）",
+   "kind": "threat",
+   "status": "candidate",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "mentions": 1,
+   "sources": [
+    "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809"
+   ],
+   "note": "人気順の乗っ取り。12-22 時点で継続中"
+  },
+  {
+   "name": "Amazon Bedrock Managed Knowledge Base",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus/"
+   ],
+   "note": "日本語 FAQ で自前構成と Hit@5 同等"
+  },
+  {
+   "name": "日立 AEO／AEDC・AI-DLC チャンピオン制度",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/ai-dlc-hitachi-delivery-champion-202612/"
+   ],
+   "note": "共通基盤と案件伴走を分離"
+  },
+  {
+   "name": "Qubot 学習ループ（GitHub）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "mentions": 1,
+   "sources": [
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+   ],
+   "note": "夜間のクエリ前例集と週次の修正 PR"
+  },
+  {
+   "name": "MIXI 一次調査エージェント（AWS Ops Agent）",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/mixi/articles/90f6da7f10c25c"
+   ],
+   "note": "判定に「正常」を置かない"
+  },
+  {
+   "name": "NVIDIA/NOCA",
+   "kind": "oss",
+   "status": "candidate",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "コンピューター操作エージェント。Trending +2,494"
   }
  ]
 }
