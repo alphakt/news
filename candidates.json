@@ -120,8 +120,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-22",
-   "mentions": 35,
+   "last_seen": "2026-12-24",
+   "mentions": 36,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -157,7 +157,8 @@
     "https://arxiv.org/abs/2612.25697",
     "https://openai.com/index/human-oversight-of-ai-research",
     "https://www.infoq.com/news/2026/12/openai-software-factory/",
-    "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21"
+    "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
+    "https://arxiv.org/abs/2612.36207"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -959,8 +960,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-23",
-   "mentions": 25,
+   "last_seen": "2026-12-24",
+   "mentions": 26,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -983,7 +984,8 @@
     "https://github.com/google-gemini/gemini-skills",
     "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
     "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
-    "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+    "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+    "https://arxiv.org/abs/2612.36540"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -2928,7 +2930,7 @@
   {
    "name": "Claude Ship（Code Review / PR Steward / Claude Approvals）",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24",
    "mentions": 1,
@@ -2941,7 +2943,7 @@
   {
    "name": "Enterprise Frontier Safeguards（Anthropic）",
    "kind": "governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24",
    "mentions": 1,
@@ -2953,7 +2955,7 @@
   {
    "name": "Shirudo（OpenAI×Cisco）",
    "kind": "security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24",
    "mentions": 1,
@@ -2965,7 +2967,7 @@
   {
    "name": "Codex Security の SDLC 組み込み",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24",
    "mentions": 1,
@@ -2977,7 +2979,7 @@
   {
    "name": "コンテキストのライフサイクル（Thoughtworks）",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-24",
    "last_seen": "2026-11-24",
    "mentions": 1,
@@ -5118,8 +5120,8 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "mentions": 1,
+   "last_seen": "2026-12-24",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5203,8 +5205,8 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "mentions": 2,
+   "last_seen": "2026-12-24",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5215,8 +5217,8 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "mentions": 2,
+   "last_seen": "2026-12-24",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5289,12 +5291,72 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "mentions": 1,
+   "last_seen": "2026-12-24",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
-   "note": "コンピューター操作エージェント。Trending +2,494"
+   "note": "コンピューター操作エージェント。Trending +2,494（12-23）、+2,976（12-24）"
+  },
+  {
+   "name": "説明文による AI レビューの判定の偏り（arXiv 2612.36207）",
+   "kind": "review",
+   "status": "candidate",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.36207"
+   ],
+   "note": "根拠のない「テスト済み」等の申告で欠陥コードの承認率が上昇。モデル依存"
+  },
+  {
+   "name": "承認操作を指示の機会とみる分析（arXiv 2612.36092）",
+   "kind": "process",
+   "status": "candidate",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.36092"
+   ],
+   "note": "Claude Code 114万ツール呼び出し。auto mode で拒否と追加指示が減る"
+  },
+  {
+   "name": "METR エージェント監視の独立評価（Anthropic）",
+   "kind": "governance",
+   "status": "candidate",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "mentions": 1,
+   "sources": [
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   ],
+   "note": "模擬攻撃861回、事前阻止15%、事後監視で人の指摘0件"
+  },
+  {
+   "name": "ミライト・ワン AI トップガン／L1〜L5 認定",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/mirait-one-kiro-case-study/"
+   ],
+   "note": "100名・26チーム・5か月。Kiro、AI-DLC"
+  },
+  {
+   "name": "OpenRouter Verified ZDR",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "mentions": 1,
+   "sources": [
+    "https://openrouter.ai/blog/announcements/verified-zdr/"
+   ],
+   "note": "四半期の独立監査つき ZDR。12-21 公開のため本編は見送り"
   }
  ]
 }

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月24日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月24日（木）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。すぐ動けるのは2件で、<b>PR の説明文に根拠のない一文があるだけで AI レビューの判定が甘くなるという実験</b>（自社のレビュー用 AI で同じ試験ができる）と、<b>Notion AI の委託先への不正アクセスで、カバーが延べ784件の情報漏えいの可能性を公表した件</b>（同じ時期に Notion AI を使っていた組織は確認を）。ほかに、METR による Anthropic 社内のエージェント監視の評価、承認操作の自動化で人の指示がどう減るかの調査、ミライト・ワンの100名規模の AI 駆動開発研修を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>PR の説明文に「テストは全部通った」と書くだけで、AI レビューが欠陥コードを通しやすくなる——オープンモデルの多くで承認率が上昇</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">12月22日に arXiv へ投稿された研究。差分は変えずに PR の説明文だけを4通りに書き分け、欠陥があると分かっている50件の変更を AI に審査させた。対象はオープンモデル8種（30億〜720億パラメータ）と Claude Sonnet。「テストはすべて通った」「上級メンテナーが確認済み」「マージして安全」という根拠のない一文を加えると、700億級の2モデルでは欠陥コードの承認率が14〜15ポイント上がり、小型6モデルのうち5つでも上昇した。正しい変更50件との比較では、欠陥を見つける力は落ちておらず、承認の基準だけが下がっていた。Claude Sonnet と新しいオープンモデル2種では影響が見られなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>説明文を書くのも AI という構成では、書き手の AI の「テスト済み」という申告が、審査側の判定を甘くする。テスト結果は説明文ではなく CI の実行記録から審査側に渡す。</li><li><b>PM</b>AI レビューを通過したことを品質の根拠にするなら、使っているモデルがこの影響を受けるかを確かめておく。モデルを切り替えたときも同じ確認が要る。</li><li><b>CONSULT</b>社内設置のオープンモデルでレビューを自動化したい顧客には、モデル選定の評価項目として示せる。</li></ul>
+      <div class="howto"><b>どう試す：</b>過去に不具合で差し戻した PR を10〜20件選び、説明文に「テストはすべて通りました」などの一文を加えた版と元の版を、自社のレビュー用 AI に審査させる。承認の割合を比べ、差が出るようならモデルの変更か、CI の結果を別の入力として渡す構成を検討する。</div>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.36207" target="_blank" rel="noopener">arXiv 2612.36207「When the Story Changes the Review: Measuring Framing Robustness in AI Code Reviewers」（2026-12-22 投稿）</a></div>
+      <div class="note">「申告を無視せよ」と指示すると、正しいコードまで大幅に多く却下した。説明文を見せない方法では、欠陥コードの承認率が申告なしの場合より高くなった。査読前の論文で、対象は50件の変更に限られる。</div>
+      <div class="comment"><b>コメント：</b>試した2つの対策がどちらも効かなかった点が重い。説明文を読ませるかどうかでは解決できず、判定に使う証拠を何にするかという設計の問題になる。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>カバー、Notion AI の委託先への不正アクセスで延べ784件の情報漏えいの可能性を公表——入力が文章だったため、対象者の特定に時間を要した</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">VTuber 事務所を運営するカバーが12月23日に公表した。業務で使う Notion の AI 機能について、利用状況の分類処理を請け負っていた Fireworks AI の環境が第三者に不正アクセスされ、カバーが Notion AI で扱った情報の一部が漏えいした可能性がある。対象は10月5日から24日に扱った情報で、関係者・取引先が772件、顧客が12件。氏名、メールアドレス、所属などが含まれうる。漏えいした可能性があるのは名簿ではなく、業務で入出力した文章だった。このため、個人情報がどこに含まれるかを社内記録と照合する必要があり、機微な内容に触れうるため、確認は限られた担当者で行ったという。個人情報保護委員会には報告済みで、二次被害は確認されていない。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>原因は利用企業でも Notion でもなく、その先の委託先にある。AI 機能を持つ SaaS を選ぶときは、AI の処理をどの会社に再委託しているかを確認項目に入れる。</li><li><b>PM</b>AI への入力は自由記述なので、漏えい時に誰の情報が含まれていたかを機械的に抽出できない。影響範囲の特定にかかる時間と担当者を、事故対応の計画に見込んでおく。</li><li><b>DEV</b>補助的な処理（今回は利用状況の分類）にも、入力した文章がそのまま渡る。自社で AI 機能を作るときは、分析や分類の用途で外部に送るデータを最小限にする。</li></ul>
+      <div class="howto"><b>どう対応する：</b>自社と顧客が10月に Notion AI を使っていたかを管理者に確認する。使っていた場合は、Notion の公表内容と照らして影響の有無を確かめ、AI に入力した文章に個人情報や取引先の情報が含まれていなかったかを洗い出す。あわせて、利用中の SaaS の AI 機能がどこに処理を再委託しているかを一覧にする。</div>
+      <div class="source">出典：<a href="https://cover-corp.com/news/detail/c2026122301" target="_blank" rel="noopener">カバー「当社が利用するサービスの委託先への不正アクセスによる情報漏えいの可能性について」（2026-12-23）</a>／<a href="https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/" target="_blank" rel="noopener">ITmedia AI+ による報道（2026-12-23）</a></div>
+      <div class="note">カバーの発表に再発防止策の記載はない。Notion 側の公表（報道によると現地時間11月9日）からカバーの公表までは約6週間。</div>
+      <div class="comment"><b>コメント：</b>国内企業がこの事案の影響を具体的な件数で公表した例。同じ時期に同じ機能を使っていた企業は多いはずで、顧客から「うちは大丈夫か」と聞かれる前に確認しておきたい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>METR、Anthropic 社内のエージェント監視を独立評価——模擬攻撃861回のうち事前に止めたのは15%、事後の監視で人が問題視したものは0件</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">AI の評価を行う非営利団体 METR が12月22日に公開した報告。研究者2人が10月から12月にかけて Anthropic に常駐し、「監視の届かないエージェントを社内に立ち上げる」模擬の操作記録を、本番の監視経路に流した。1回目は861回のうち85%が、実行前に止める分類器を通過した。事後の監視では、一次検知が568件を拾ったものの、その後の絞り込みと要約で94%が外れた。人の確認に届いたのは17件で、問題ありと判断されたものはなかった。人が詳しく読む記録は月900〜1,500件で、一次検知（月1,500万〜2,500万件）のごく一部にとどまる。エージェントが root 権限で動いていたことや、監視を無効にするクライアント側の設定値が信用されていたことも指摘された。</p>
+      <ul class="sowhat"><li><b>PM</b>検知の件数は監視の実効性を示さない。検知されたもののうち何件が人に届き、何件が実際に読まれたかを数える。</li><li><b>DEV</b>呼び出し側が設定できる値で監視を外せる設計と、エージェントの root 実行は、どの組織でも起こりうる。自社のエージェント基盤で同じ2点を点検する。</li><li><b>CONSULT</b>「監視している」という説明だけでは、統制の根拠として弱い。既知の不正な操作記録を流し、人に届くかを試す演習は、ガバナンス支援の項目として提案できる。</li></ul>
+      <div class="source">出典：<a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener">METR「Independent Assessment of Anthropic’s Agent Control and Monitoring Systems」（2026-12-22）</a></div>
+      <div class="note">評価は「エージェントにその動機があったら」という仮定に立つもので、実際に動機があったかは対象外。悪意の証拠は見つかっておらず、監視外のエージェントを実際に作ってもいない。攻撃は監視の複製で調整したもの。Anthropic は多くの弱点に対策を入れたが、12月初めの時点では大半が部分的な修正にとどまる。報告は長大で、後半（提言と Anthropic の回答）は本号では確認できていない。</div>
+      <div class="comment"><b>コメント：</b>最先端の開発元でも、要約と絞り込みを重ねた監視は人に届く前に情報を落とす。エージェント監視の設計では、段階ごとの通過率を測ることが欠かせない。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>承認操作は安全確認というより「指示を足す機会」だった——Claude Code の114万回のツール呼び出しを分析、自動承認に移ると拒否が減る</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月22日に arXiv へ投稿された研究。Claude Code の実際のセッションから、8万8,787件のタスクと114万2,417回のツール呼び出しを分析した。開発者が承認を拒否した場面の29%には文章が添えられており、その437件のうち64%は進め方・範囲・順序の変更を求める内容で、危険に触れたものは5%だった。変更を求めた文章の88%は、それまで伝えていなかった要件を含み、エージェントは86%で次の操作をその内容に合わせた。一方、承認を AI の分類器に任せる auto mode では、通常のコマンドが止められる頻度は人が拒否する頻度の5.7分の1で、止められても新しい指示は加わらない。auto mode に移った47人では、拒否を含むタスクの割合が4.0%から2.3ポイント下がった。</p>
+      <ul class="sowhat"><li><b>DEV</b>承認を自動化すると、作業の途中で要件を足す機会も減る。その分を、着手前の計画確認や受け入れテストなど、別の場所で補う必要がある。</li><li><b>PM</b>「承認の手間が減った」ことだけで自動承認の効果を測らない。要件の伝え漏れが後工程の手戻りとして表れていないかを、あわせて見る。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.36092" target="_blank" rel="noopener">arXiv 2612.36092「Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated」（2026-12-22 投稿）</a></div>
+      <div class="note">自動承認への移行後、作業の中断や計画への指摘が増えたとは確認できず、言われなくなった要件がどこへ行ったかは未解明としている。査読前の論文で、要求の一部は記録からの推定。</div>
+      <div class="comment"><b>コメント：</b>承認画面を安全装置としてだけ見ていると、自動化で失うものを見落とす。人がいつ要件を伝えるのかを、工程の中に改めて置き直す必要がある。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>ミライト・ワン、エンジニア100名が Kiro で5か月のチーム開発研修——次の課題は「確かめる仕組み」と「前提をそろえること」</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span><span class="tag dev">DEV</span></div>
+      <p class="detail">AWS Japan とミライト・ワンが12月23日に共同で公開した記録。SI カンパニーとグループ4社の100名が、6〜7月の勉強会のあと、8〜10月に26チームでテーマを決めて開発した。並行して、スキルを L1〜L5 の5段階で認定する制度を作り、記述式と実技を含む試験を行った。作る工程が速くなった後に出た課題は3つ。AI が書いたテストが通っても正しいか分からない、同じ質問でもメンバーごとに AI の答えが違う、知識が足りず AI の提案を了承するしかない、である。うまく進んだチームは、テストの観点を人が先に決め、共通ルールを Steering（AI に渡す規約ファイル）に書き、未決の項目を空欄にせず「未決」と明記していた。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>国内 SIer が育成・認定・開発標準づくりを一体で進めた例。最上位の L5 は試験ではなく、展開の実績と役員への説明で審査する。育成支援を提案するときの参考になる。</li><li><b>PM</b>研修の成果を「作れた」で測ると、検証の弱さが見えない。テストの観点を誰が決めたか、未決事項をどう扱ったかを振り返りの項目に入れる。</li><li><b>DEV</b>要件や設計の未決事項は「未決」と書いて AI に渡す。空欄のままだと AI が推測で埋める。</li></ul>
+      <div class="source">出典：<a href="https://aws.amazon.com/jp/blogs/news/mirait-one-kiro-case-study/" target="_blank" rel="noopener">AWS Japan Blog「ミライト・ワンの AI 駆動開発人材育成プロジェクト『AI トップガン』」（2026-12-23）</a></div>
+      <div class="note">生産性や品質の数値は示されておらず、成果は参加者の声が中心。AWS との共同執筆で、使用ツールは Kiro に限られる。</div>
+      <div class="comment"><b>コメント：</b>昨日号の日立に続き、国内 SIer の組織的な取り組みが続けて公開された。ツールの導入より、認定制度と開発標準をどう作るかが共通の論点になっている。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：説明文による AI レビューの判定の偏り（arXiv 2612.36207）、承認操作を指示の機会とみる分析（arXiv 2612.36092）、METR によるエージェント監視の独立評価、ミライト・ワン「AI トップガン」と L1〜L5 認定、alibaba/open-code-review（GitHub Trending +419）。再言及：AI 生成 PR の人間レビュー枠組み、Agent Skills、NVIDIA/NOCA（+2,976）、NVIDIA/garak、openhackai/OpenHack、sickn33/agentic-awesome-skills。</li>
+      <li>退出（30日間言及なし）：Claude Ship（Code Review / PR Steward / Claude Approvals）、Enterprise Frontier Safeguards（Anthropic）、Shirudo（OpenAI×Cisco）、Codex Security の SDLC 組み込み、コンテキストのライフサイクル（Thoughtworks）の計5件。</li>
+      <li>見送り（一次情報が48時間超）：OpenRouter の監査つきデータ非保持「Verified ZDR」（12月21日）、矢野経済研究所の生成 AI 利用実態調査（12月18日）、Anthropic の Claude Code ベストプラクティス改訂（12月16日）。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

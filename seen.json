@@ -2295,6 +2295,51 @@
    "date": "2026-12-23",
    "key": "oac-genai-guideline-skip-date",
    "url": "https://www.oac.or.jp/news/6116/"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "arxiv-framing-robustness-ai-code-reviewers",
+   "url": "https://arxiv.org/abs/2612.36207"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "cover-notion-ai-leak-784",
+   "url": "https://cover-corp.com/news/detail/c2026122301"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "cover-notion-ai-leak-itmedia",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "metr-anthropic-control-assessment",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "arxiv-who-is-watching-approval-automated",
+   "url": "https://arxiv.org/abs/2612.36092"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "mirait-one-ai-topgun-kiro",
+   "url": "https://aws.amazon.com/jp/blogs/news/mirait-one-kiro-case-study/"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "openrouter-verified-zdr-skip-date",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "yano-genai-survey-2026-skip-date",
+   "url": "https://www.yano.co.jp/press-release/show/press_id/4276"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "claude-code-best-practices-rethink-skip-date",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
   }
  ]
 }
