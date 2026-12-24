@@ -2340,6 +2340,76 @@
    "date": "2026-12-24",
    "key": "claude-code-best-practices-rethink-skip-date",
    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "zenn-main-push-guard-22-patterns",
+   "url": "https://zenn.dev/bestaitools/articles/190ce7eb49db96"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "arxiv-skillspector",
+   "url": "https://arxiv.org/abs/2612.38115"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "nvidia-skillspector-repo",
+   "url": "https://github.com/NVIDIA/SkillSpector"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "sompo-japan-vertical-integration",
+   "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "litalico-basecamp",
+   "url": "https://zenn.dev/litalico/articles/5786dbd400afee"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "databricks-software-factory-qcon-ai-ny",
+   "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "thoughtworks-everyone-has-ai-nobody-can-price-it",
+   "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "arxiv-repodiet-delete-code",
+   "url": "https://arxiv.org/abs/2612.39207"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "openai-eim1-sonnet-for-another-machine-brief",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "kyuden-copilot-agent-builder-skip-date",
+   "url": "https://prtimes.com/main/html/rd/p/000000085.000082266.html"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "kyuden-copilot-agent-builder-itmedia-skip-date",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "aws-dogwood-skip-unfetchable",
+   "url": "https://aws.amazon.com/jp/blogs/news/introducing-dogwood-runtime-verification-for-ai-agents/"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "aws-agentcore-temporal-policies-skip-unfetchable",
+   "url": "https://aws.amazon.com/jp/blogs/news/securing-ai-agents-with-temporal-policies-in-amazon-bedrock-agentcore/"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "latent-space-greptile-skip-thin",
+   "url": "https://latent.space/p/greptile/"
   }
  ]
 }

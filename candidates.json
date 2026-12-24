@@ -62,8 +62,8 @@
    "kind": "knowledge",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-21",
-   "mentions": 10,
+   "last_seen": "2026-12-25",
+   "mentions": 11,
    "sources": [
     "https://cognition.com/agent-memory-repo",
     "https://github.com/AgentMemoryRepo/agentmemoryrepo",
@@ -75,7 +75,8 @@
     "https://aaif.io/blog/karpathys-llm-wiki-as-agent-memory",
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
     "https://langchain.com/blog/wiki-memory",
-    "https://github.com/HiveForensics-AI/knolo-core"
+    "https://github.com/HiveForensics-AI/knolo-core",
+    "https://zenn.dev/litalico/articles/5786dbd400afee"
    ],
    "note": "LLM が一次資料から wiki を継続的に編集・維持する知識蓄積の方式。対照: Obsidian+agent、各社 memory 機能"
   },
@@ -120,8 +121,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-24",
-   "mentions": 36,
+   "last_seen": "2026-12-25",
+   "mentions": 37,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -158,7 +159,8 @@
     "https://openai.com/index/human-oversight-of-ai-research",
     "https://www.infoq.com/news/2026/12/openai-software-factory/",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
-    "https://arxiv.org/abs/2612.36207"
+    "https://arxiv.org/abs/2612.36207",
+    "https://www.infoq.com/news/2026/12/databricks-software-factory/"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -960,8 +962,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-24",
-   "mentions": 26,
+   "last_seen": "2026-12-25",
+   "mentions": 27,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -985,7 +987,8 @@
     "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent/",
     "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
     "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
-    "https://arxiv.org/abs/2612.36540"
+    "https://arxiv.org/abs/2612.36540",
+    "https://arxiv.org/abs/2612.38115"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -2066,8 +2069,8 @@
    "kind": "code-review",
    "status": "retired",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-18",
-   "mentions": 5,
+   "last_seen": "2026-12-25",
+   "mentions": 6,
    "sources": [
     "https://github.com/alibaba/open-code-review"
    ],
@@ -2486,7 +2489,7 @@
   {
    "name": "Reversibility Classes（エージェント操作の可逆性分類）",
    "kind": "governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-25",
    "mentions": 2,
@@ -2991,7 +2994,7 @@
   {
    "name": "コンテキストファイルの規則と実コードの照合（arXiv 2611.29916）",
    "kind": "method",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "mentions": 1,
@@ -3003,7 +3006,7 @@
   {
    "name": "MCP 設定ファイルの平文キー（claude mcp add --header）",
    "kind": "risk",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "mentions": 1,
@@ -3015,7 +3018,7 @@
   {
    "name": "iFood Remote Agents Platform",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "mentions": 1,
@@ -3027,7 +3030,7 @@
   {
    "name": "Kiro Steering／Hooks による判断記録（NEC）",
    "kind": "method",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "mentions": 1,
@@ -3051,7 +3054,7 @@
   {
    "name": "Pando（OpenAI の Git 基盤）",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "mentions": 1,
@@ -3063,7 +3066,7 @@
   {
    "name": "AWS×SAP A2A 相互運用（AgentCore × Joule）",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "mentions": 1,
@@ -5169,10 +5172,11 @@
    "kind": "incident",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "mentions": 1,
+   "last_seen": "2026-12-25",
+   "mentions": 2,
    "sources": [
-    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1"
    ],
    "note": "完全版の報告を待つ。監視が検知したが人に回さなかった"
   },
@@ -5229,8 +5233,8 @@
    "kind": "threat",
    "status": "candidate",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "mentions": 1,
+   "last_seen": "2026-12-25",
+   "mentions": 2,
    "sources": [
     "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
     "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
@@ -5291,8 +5295,8 @@
    "kind": "oss",
    "status": "candidate",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
-   "mentions": 2,
+   "last_seen": "2026-12-25",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5357,6 +5361,91 @@
     "https://openrouter.ai/blog/announcements/verified-zdr/"
    ],
    "note": "四半期の独立監査つき ZDR。12-21 公開のため本編は見送り"
+  },
+  {
+   "name": "SkillSpector（NVIDIA）",
+   "kind": "oss",
+   "status": "watching",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.38115",
+    "https://github.com/NVIDIA/SkillSpector"
+   ],
+   "note": "Skill の公開前スキャナー。16分類64ルール、SARIF 出力。主要ベンダーの公開物のため watching"
+  },
+  {
+   "name": "main への push を止めるフックの検証（22通り）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/bestaitools/articles/190ce7eb49db96"
+   ],
+   "note": "手元フックは迂回が残り、全件阻止はサーバー側のみ"
+  },
+  {
+   "name": "損保ジャパン 仕様・実装・テストの垂直統合",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856"
+   ],
+   "note": "仕様書変更の80%をエンジニアが担当。次の詰まりはレビュー"
+  },
+  {
+   "name": "LITALICO basecamp（文脈共有リポジトリ）",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/litalico/articles/5786dbd400afee"
+   ],
+   "note": "submodule で80超を束ねる。wiki＋意思決定チェーン＋hook"
+  },
+  {
+   "name": "Databricks ソフトウェア工場（Omnigent／smart routing）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "mentions": 1,
+   "sources": [
+    "https://www.infoq.com/news/2026/12/databricks-software-factory/"
+   ],
+   "note": "委任範囲（mandate）、費用中央値10倍、振り分けで約30%減"
+  },
+  {
+   "name": "RepoDiet（コード削除ベンチ, arXiv 2612.39207）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.39207"
+   ],
+   "note": "安全に消せた修正の約82%に余計な削除"
+  },
+  {
+   "name": "AI 投資の4つの価値観点（Thoughtworks）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "mentions": 1,
+   "sources": [
+    "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it"
+   ],
+   "note": "change / cost / ownership / durability。実績欄の追加"
   }
  ]
 }
