@@ -2410,6 +2410,66 @@
    "date": "2026-12-25",
    "key": "latent-space-greptile-skip-thin",
    "url": "https://latent.space/p/greptile/"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "zenn-ai-reviewer-false-rejections",
+   "url": "https://zenn.dev/kensaurus/articles/d9d2201ea93f0e"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "zenn-claude-code-token-273-runs",
+   "url": "https://zenn.dev/mimet/articles/claude-code-token-benchmark"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "arxiv-ephemeral-software",
+   "url": "https://arxiv.org/abs/2612.41217"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "tabelog-2026-retrospective",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261225"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "digital-agency-gennai-agent-usage",
+   "url": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "nii-llm-jp-4-2-8b",
+   "url": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "nii-llm-jp-4-2-8b-gigazine",
+   "url": "https://gigazine.net/news/20261225-llm-jp-4-2/"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "ey-work-reimagined-skip-date",
+   "url": "https://www.ey.com/ja_jp/newsroom/2026/12/ey-japan-news-release-2026-12-25"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "arxiv-diffscope-skip-date",
+   "url": "https://arxiv.org/abs/2612.39844"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "microsoft-behind-the-prompts-skip-date",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "microsoft-behind-the-prompts-itmedia-skip-date",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/"
+  },
+  {
+   "date": "2026-12-26",
+   "key": "aws-strands-box-skip-unfetchable",
+   "url": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/"
   }
  ]
 }

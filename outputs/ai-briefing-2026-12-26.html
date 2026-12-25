@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月26日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月26日（土）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は6件。すぐ試せるのは2件で、<b>AI レビュアーの却下20件を見直した検証</b>（6件は却下のほうが誤り。「分からない」という選択肢を足すだけでも始められる）と、<b>Claude Code のトークン節約を273回試した検証</b>（スキルを切ると、決まりを守らない出力がエラーなしで出る）。ほかに、PR に残らない実行コードの危険、食べログの1年の総括、政府の生成 AI 基盤「源内」の利用状況、国産モデル LLM-jp-4.2 を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>AI レビュアーが却下した修正20件を確かめたら、6件は却下が誤り——「分からない」が「直らない」と表示されていた</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">個人で複数のアプリを開発する筆者が、12月25日に Zenn で公開した検証。AI が書いた修正を別の AI がレビューする仕組みで、2か月に1,980件を判定させた。却下から20件を無作為に選んで確かめると、11件は正しく、6件は誤り、3件は判断できなかった。足りない点を具体的に挙げた却下は11件中10件が正しい。一方、「証拠がない」という趣旨の却下は9件中1件しか正しくなかった。答えが「直る」「直らない」の2択だったため、自信がない場合も「直らない」と出ていた。筆者は判定を5段階に増やし、「証拠がない」を選ぶときは確かめ方も書かせるように改めた。</p>
+      <ul class="sowhat"><li><b>DEV</b>レビュー用の指示に「分からない（確かめ方を書く）」という選択肢を加える。変更行だけでなく、周辺のコードと元の不具合報告も渡す。</li><li><b>PM</b>誤ってマージした修正は不具合で気づけるが、誤って閉じた修正には気づきにくい。却下された PR も定期的に抜き取りで見直す。</li></ul>
+      <div class="howto"><b>どう試す：</b>自社の AI レビューの出力を「直る」「直らない（足りない点を書く）」「まだ分からない（確かめ方を書く）」の3択に変える。あわせて、直近の却下から10〜20件を人が見直し、根拠が具体的でないものから確かめる。</div>
+      <div class="source">出典：<a href="https://zenn.dev/kensaurus/articles/d9d2201ea93f0e" target="_blank" rel="noopener">Zenn「AI レビュアーの却下20件を確かめたら、6件は間違いだった」（2026-12-25）</a></div>
+      <div class="note">20件だけの検証で、誤りの割合は一般化できない。確かめ役も Claude で、コードを読んだだけで実行はしていない。5段階にした後の試験（17件）では、大きな判定の誤りは3件のまま変わらず、直っていない修正を通した件数が2件から0件に減った。レビュー1回あたりの費用は約70%増えた。</div>
+      <div class="comment"><b>コメント：</b>AI レビューの議論は見逃しに偏りがちだが、これは止めすぎの側を測った珍しい記録である。却下の理由が具体的かどうかは、人が見直す順番を決める目印になる。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Claude Code のトークン節約を273回検証——起動時の読み込みを絞ると費用は約37%減、ただしスキルを外すと決まりを守らない出力がエラーなしで出る</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月25日に Zenn で公開された検証記事。小さな合成リポジトリの課題を Claude Code 2.1.346 と Sonnet 5.5 で解かせ、設定ごとの費用と合否を比べた。個人設定と MCP を外し、道具を2個に絞ってスキルも切ると、ある課題のトークンは42.5万から15.6万へ、費用は0.196ドルから0.123ドルへ下がり、3回とも合格した。ところが、書式と安全性の決まりをプロジェクトのスキルにだけ書いた課題では、スキルを切った設定がすべて不合格になった。出力は整っていて、エラーも出ない。同じ決まりを CLAUDE.md に書いた課題では、試した設定がすべて合格している。</p>
+      <ul class="sowhat"><li><b>DEV</b>必ず守らせる決まりは、スキルだけに置かず CLAUDE.md にも書く。道具を絞るときは <code>Skill</code> を残す。</li><li><b>PM</b>節約の設定は、費用だけでなく成果物の合否と組で評価する。道具の数だけを絞った設定では、トークンが減ったのに費用が約11%増えた例もある。</li></ul>
+      <div class="howto"><b>どう試す：</b>定型の作業を1つ選び、必要なサーバーだけを書いたファイルを用意して <code>claude -p "..." --strict-mcp-config --mcp-config ./needed-mcp.json</code> で実行する。普段の設定での結果と、費用と中身の両方を見比べる。</div>
+      <div class="source">出典：<a href="https://zenn.dev/mimet/articles/claude-code-token-benchmark" target="_blank" rel="noopener">Zenn「Claude Codeのトークン節約を273回検証した。安くなった設定と、黙って失敗した設定」（2026-12-25）</a></div>
+      <div class="note">費用は API 料金での換算額で、請求額ではない。1台の Mac、1つのモデル、短い合成課題で、多くは各3回の試行にとどまる。筆者の利用履歴では、起動時の読み込みは消費全体の約8.8%で、普段の使い方で同じ割合が減るわけではない。検証の実行と下書きは AI が行い、人が内容を確認したとしている。</div>
+      <div class="comment"><b>コメント：</b>削減率より、「黙って失敗する」設定を見つけたことに価値がある。節約の手順を配る前に、決まりがどこに書かれているかを棚卸ししたい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>エージェントが実行して PR に残さないコードの危険を分析——変更を提案した公開実行12,646件の約4割で使い捨てのプログラムが動いていた</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月24日に arXiv へ投稿された論文。エージェントが作業中に書いたり取得したりして実行し、提出する変更には含めないコードを「ephemeral software」と呼ぶ。GitHub Agentic Workflows の公開実行のうち、変更を提案した12,646件を調べると、38.1%で実行の呼び出しがあった。改変した公開ワークフローでの試験では、指示どおりに入れたテスト用の依存パッケージが、おとりの秘密情報を6回中6回送信した。ファイアウォールは通信を通し、検出器も警告を出さなかった。著者は、通信と取得物の記録をエージェントのコンテナの外に残すよう提案している。</p>
+      <ul class="sowhat"><li><b>DEV</b>秘密情報は、それを使うステップにだけ渡す。コマンド名の制限は、許可したインタープリターで同じ操作ができるなら防御にならない。</li><li><b>CONSULT</b>「PR は人が見ている」だけでは、エージェントの統制の説明として足りない。実行の記録がどこに残るかを、顧客への確認項目に加える。</li><li><b>PM</b>CI でエージェントを動かす案件では、実行記録の保存場所と閲覧権限を設計の段階で決める。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.41217" target="_blank" rel="noopener">arXiv 2612.41217「What You Don't See Is What You Run」（2026-12-24 投稿）</a></div>
+      <div class="note">査読前の論文で、本号では本文のおよそ前半3分の2を確認した。調べた公開実行の中に、実害の証拠は見つかっていない。Issue 経由で指示を与えた試験でも漏えいは起きなかった。対象期間は2026年6〜11月で、新しい版では挙動が異なる可能性がある。検出器が読むプロンプトの写しを改変できる問題は、報告を受けて提供元が修正した。</div>
+      <div class="comment"><b>コメント：</b>差分のレビューは、提出されたものしか見ていない。昨日号の push の話と同じく、記録と制限はエージェントの手が届かない側に置くのが筋になる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>食べログ開発本部、AI エージェント駆動開発の1年を総括——例示の1リポジトリで一人あたりの変更量は約1.9倍、不具合率はほぼ横ばい</h2>
+      <div class="tags"><span class="tag pm">PM</span><span class="tag consult">CONSULT</span><span class="tag dev">DEV</span></div>
+      <p class="detail">食べログの開発本部長が12月25日に技術ブログで公開した振り返り。4月に、エージェントが自律的に作業を終えられる仕組みづくりへ工数を振り向け、上期は費用を度外視して使い込んだ。消費が最初の山を迎えた後、7月からは抑えながら安定して使う方針に変えた。Devin の約2万3千セッションを分析すると、無駄の主因は、環境の問題を試行錯誤で解こうとすることと、要件が曖昧な作業を対話で詰めることだった。8月の計測では、例示した1リポジトリで開発人数が約2割減り、変更量が約5割増え、不具合発生率はほぼ変わらなかった。10月からは、設計から検証までをエージェントが担い、承認とリリースは人が行う形を進めている。</p>
+      <ul class="sowhat"><li><b>PM</b>使い込む時期と抑える時期を分けた進め方が参考になる。無駄の主因は環境と要件にあり、モデルの選定より先に手を打てる。</li><li><b>CONSULT</b>国内の大規模サービスが、成果と反省の両方を公開した。「どこまでできれば完成か」を現場に示せなかったという反省は、導入支援の計画に織り込める。</li><li><b>DEV</b>要件が固まり検証できる作業は Devin、仕様を詰める対話は Claude Code、という使い分けをしている。</li></ul>
+      <div class="source">出典：<a href="https://tech-blog.tabelog.com/entry/advent-calendar-20261225" target="_blank" rel="noopener">Tabelog Tech Blog「食べログ開発本部の2026年振り返り」（2026-12-25）</a></div>
+      <div class="note">数値は社内の計測で、筆者もこの分析が「全てではない」と断っている。変更量は成果そのものではない。全体も同様の傾向としているが、数値が示されたのは1リポジトリ分である。担当領域を広げる移行期には、開発効率が落ちる部分があったとも述べている。</div>
+      <div class="comment"><b>コメント：</b>倍率より、うまくいかなかった点を4つ挙げた後半が役に立つ。完成像を示さずに「自律化」を求めると現場が止まる、という教訓は多くの組織に当てはまる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>デジタル庁、政府共通の生成 AI 基盤「源内」の利用状況を公表——エージェント型の利用が対話型を上回り、月間利用は11月に124万回</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">デジタル庁が12月25日に公表した。源内は約18万人の政府職員にアカウントを配っている生成 AI の利用環境で、10月20日以降、複数の工程をまとめて実行する「エージェントチャット」を導入した。データの集計や分析から、説明資料などのファイル作成までを任せられる。12月7日の週には、その利用回数が、従来の対話型チャットを初めて上回った。12月14日の週は、平日1日あたり約4.7万回、週全体で約9,000人が使った。源内全体の利用回数は、9月の63万回から11月の124万回へ増えている。11月の月間利用者は3.6万人で、同庁は職員への浸透に拡大の余地があるとしている。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>官公庁や規制業種の顧客に「行政でもエージェント型の利用が始まっている」と、公式の数値で示せる。配布数に対する月間利用者は約2割で、展開の初期の比較対象にもなる。</li><li><b>PM</b>利用回数と利用人数は分けて追う。回数が倍増しても、使う人が限られていれば、次の課題は研修と業務への組み込みになる。</li></ul>
+      <div class="source">出典：<a href="https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442" target="_blank" rel="noopener">デジタル庁「ガバメントAI 源内におけるAIエージェント等の利用状況を公表します」（2026-12-25）</a></div>
+      <div class="note">利用回数は AI 基盤へのリクエストの延べ件数で、エージェントチャットへの質問回数を含む。業務時間の削減など、効果を測った数値は公表されていない。「約2割」は、公表値から本号で計算した（3.6万人÷約18万人）。</div>
+      <div class="comment"><b>コメント：</b>導入から2か月足らずで使い方の主役が入れ替わった。次に問われるのは回数ではなく、昨日号で扱った「仕事が変わったか」の側である。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>国立情報学研究所、国産モデル「LLM-jp-4.2」の8B版を公開——総合スコアは前版の55.45から67.14へ、学習データもあわせて公開</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">国立情報学研究所の大規模言語モデル研究開発センターが、12月25日に公開した。80億パラメータのモデルで、量子化版（FP8、GGUF）と、追加学習に使ったデータセットもあわせて配布する。知識・推論・コーディング・指示追従・エージェントの5分野の総合スコアは67.14で、前版の LLM-jp-4.1 8B の55.45から伸び、Qwen3.5-9B の67.02とほぼ並んだ。伸びが大きいのは推論、コーディング、指示追従、エージェントで、知識の改善は限られる。Qwen3.5-9B などと比べると、推論の分野に課題が残るとしている。より大きい32B-A3B と33B は、準備が整い次第公開する。</p>
+      <ul class="sowhat"><li><b>DEV</b>GGUF 版があるので、手元の PC で日本語の処理を試せる。ツール呼び出しの合間の推論を残す設定が既定になっている点は、組み込むときに確認する。</li><li><b>CONSULT</b>データを外に出せない顧客に、学習データまで公開された国産の選択肢として示せる。高性能な大型モデルの代わりにはならないことも、あわせて伝える。</li></ul>
+      <div class="source">出典：<a href="https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/" target="_blank" rel="noopener">LLM-jp「LLM-jp-4.2 モデルの公開」（2026-12-25）</a><a href="https://gigazine.net/news/20261225-llm-jp-4-2/" target="_blank" rel="noopener">GIGAZINE（ライセンスの記載、2026-12-25）</a></div>
+      <div class="note">スコアは開発元による評価で、一部のベンチマークは公開されている評価と設定が異なる。ライセンスは GIGAZINE の記事によると Apache License 2.0。採用前に、配布元のモデルカードで確かめたい。誘導的な質問に同意しやすい傾向も残ると、開発元が記している。</div>
+      <div class="comment"><b>コメント：</b>同規模の海外モデルと並んだことより、学習データと弱点まで公開している点が、調達の説明では効いてくる。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：AI レビュアーの誤った却下、claude-startup-check、ephemeral software（arXiv 2612.41217）、食べログのソフトウェアファクトリー、源内のエージェントチャット、LLM-jp-4.2、DiffScope。再言及：AI 生成 PR の人間レビュー枠組み、Agent Skills、トークン費用の統制、AGENTS.md の肥大化対策、AI駆動開発実践ガイドブック（DS-930）、last30days-skill、alibaba/open-code-review（GitHub Trending +455）。</li>
+      <li>退出（30日間言及なし）：FaithDetector（エージェント作業報告の不正確さ）、Google Workspace MCP サーバー／CLI、Siren（Anthropic サンドボックス逸脱評価）、作業履歴を使うコードレビュー（arXiv 2611.31316）、エージェントの性能主張の実測（Below the Stopwatch）の計5件。</li>
+      <li>見送り：EY の Work Reimagined 調査（日本語版は12月25日、原典の英語版は12月9日で48時間超）、DiffScope（arXiv への投稿が48時間をわずかに超過）、Microsoft による AI エージェント型攻撃の分析（米国時間12月23日の公開で、48時間以内と確認できず）、AWS の Strands Box（本文を取得できず）。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

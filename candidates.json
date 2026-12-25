@@ -85,8 +85,8 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-21",
-   "mentions": 25,
+   "last_seen": "2026-12-26",
+   "mentions": 26,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -112,7 +112,8 @@
     "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired",
     "https://zenn.dev/holidai/articles/2af3a7cb11bfa3",
     "https://www.air.security/blog-posts/ai-hulud",
-    "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit"
+    "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit",
+    "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -121,8 +122,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-25",
-   "mentions": 37,
+   "last_seen": "2026-12-26",
+   "mentions": 38,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -160,7 +161,8 @@
     "https://www.infoq.com/news/2026/12/openai-software-factory/",
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
     "https://arxiv.org/abs/2612.36207",
-    "https://www.infoq.com/news/2026/12/databricks-software-factory/"
+    "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+    "https://zenn.dev/kensaurus/articles/d9d2201ea93f0e"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -962,8 +964,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-25",
-   "mentions": 27,
+   "last_seen": "2026-12-26",
+   "mentions": 28,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -988,7 +990,8 @@
     "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/",
     "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
     "https://arxiv.org/abs/2612.36540",
-    "https://arxiv.org/abs/2612.38115"
+    "https://arxiv.org/abs/2612.38115",
+    "https://zenn.dev/mimet/articles/claude-code-token-benchmark"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -1471,8 +1474,8 @@
    "kind": "cost-governance",
    "status": "candidate",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-20",
-   "mentions": 9,
+   "last_seen": "2026-12-26",
+   "mentions": 10,
    "sources": [
     "https://www.thoughtworks.com/insights/articles/the-token-bleed-reality",
     "https://arxiv.org/abs/2611.13396",
@@ -1481,7 +1484,8 @@
     "https://arxiv.org/abs/2611.22238",
     "https://arxiv.org/abs/2612.11850",
     "https://arxiv.org/abs/2612.15434",
-    "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "https://zenn.dev/mimet/articles/claude-code-token-benchmark"
    ],
    "note": "エージェント単位の予算・遮断器・キャッシュ・モデル使い分け。2026-11-17 Cloudera 調査（11/4公開、窓外）で89%がトークン消費を理由に用途を再設計と報道"
   },
@@ -2067,10 +2071,10 @@
   {
    "name": "alibaba/open-code-review",
    "kind": "code-review",
-   "status": "retired",
+   "status": "candidate",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-25",
-   "mentions": 6,
+   "last_seen": "2026-12-26",
+   "mentions": 7,
    "sources": [
     "https://github.com/alibaba/open-code-review"
    ],
@@ -2643,10 +2647,11 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-04",
-   "mentions": 11,
+   "last_seen": "2026-12-26",
+   "mentions": 12,
    "sources": [
-    "https://github.com/trending"
+    "https://github.com/trending",
+    "https://zenn.dev/matsushima_a/articles/day-086-last30days-research-skill"
    ],
    "note": "複数プラットフォーム横断の調査スキル"
   },
@@ -2665,7 +2670,7 @@
   {
    "name": "FaithDetector（エージェント作業報告の不正確さ）",
    "kind": "method",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-26",
    "mentions": 2,
@@ -3078,7 +3083,7 @@
   {
    "name": "Google Workspace MCP サーバー／CLI",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
    "mentions": 1,
@@ -3103,7 +3108,7 @@
   {
    "name": "Siren（Anthropic サンドボックス逸脱評価）",
    "kind": "evaluation",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
    "mentions": 1,
@@ -3115,7 +3120,7 @@
   {
    "name": "作業履歴を使うコードレビュー（arXiv 2611.31316）",
    "kind": "review",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
    "mentions": 1,
@@ -3127,7 +3132,7 @@
   {
    "name": "エージェントの性能主張の実測（Below the Stopwatch）",
    "kind": "review",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-26",
    "mentions": 1,
@@ -4814,10 +4819,11 @@
    "kind": "policy-jp",
    "status": "candidate",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "mentions": 1,
+   "last_seen": "2026-12-26",
+   "mentions": 2,
    "sources": [
-    "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
+    "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+    "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02"
    ]
   },
   {
@@ -5446,6 +5452,90 @@
     "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/everyone-has-ai-nobody-can-price-it"
    ],
    "note": "change / cost / ownership / durability。実績欄の追加"
+  },
+  {
+   "name": "AI レビュアーの誤った却下（判定の選択肢設計）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/kensaurus/articles/d9d2201ea93f0e"
+   ],
+   "note": "却下20件中6件が誤り。「分からない」を選択肢に"
+  },
+  {
+   "name": "claude-startup-check（起動時読み込みの計測）",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/mimet/articles/claude-code-token-benchmark"
+   ],
+   "note": "273回の検証。スキルを切ると黙って失敗"
+  },
+  {
+   "name": "ephemeral software（arXiv 2612.41217）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.41217"
+   ],
+   "note": "12,646実行の38.1%。実行記録をコンテナ外に残す"
+  },
+  {
+   "name": "食べログのソフトウェアファクトリー",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "mentions": 1,
+   "sources": [
+    "https://tech-blog.tabelog.com/entry/advent-calendar-20261225"
+   ],
+   "note": "一人あたり変更量 約1.9倍（1リポジトリ）"
+  },
+  {
+   "name": "源内（ガバメントAI）エージェントチャット",
+   "kind": "case",
+   "status": "candidate",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "mentions": 1,
+   "sources": [
+    "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442"
+   ],
+   "note": "11月124万回、月間3.6万人／約18万人"
+  },
+  {
+   "name": "LLM-jp-4.2",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "mentions": 1,
+   "sources": [
+    "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/"
+   ],
+   "note": "8B 公開。32B-A3B と 33B は準備中"
+  },
+  {
+   "name": "DiffScope（過剰行動の差分試験, arXiv 2612.39844）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.39844"
+   ],
+   "note": "投稿時刻が48時間超のため見送り"
   }
  ]
 }
