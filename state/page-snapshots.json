@@ -30,7 +30,7 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-12-25T23:05:53.521119+00:00"
+  "checked": "2026-12-26T23:05:40.209299+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
@@ -62,7 +62,7 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-12-25T23:05:53.778072+00:00"
+  "checked": "2026-12-26T23:05:40.409251+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
@@ -278,7 +278,7 @@
    "https://docs.anthropic.com/docs/en/about-claude/pricing",
    "https://docs.anthropic.com/docs/en/release-notes/overview.md"
   ],
-  "checked": "2026-12-25T23:05:54.380328+00:00"
+  "checked": "2026-12-26T23:05:40.961963+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -761,7 +761,7 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-12-25T23:05:54.803259+00:00"
+  "checked": "2026-12-26T23:05:41.278857+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
@@ -782,11 +782,11 @@
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-12-25T23:05:55.080776+00:00"
+  "checked": "2026-12-26T23:05:41.465489+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-12-25T23:05:55.689888+00:00"
+  "checked": "2026-12-26T23:05:41.973722+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -1001,7 +1001,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-12-25T23:05:56.356264+00:00"
+  "checked": "2026-12-26T23:05:42.287591+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -1091,7 +1091,7 @@
    "https://www.ppc.go.jp/application/kisei_kaikaku/",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-12-25T23:05:57.433245+00:00"
+  "checked": "2026-12-26T23:05:43.810678+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
@@ -1176,7 +1176,7 @@
    "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000309.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-12-25T23:05:58.454864+00:00"
+  "checked": "2026-12-26T23:05:44.851045+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1240,7 +1240,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-12-25T23:05:59.149719+00:00"
+  "checked": "2026-12-26T23:05:45.649515+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1503,7 +1503,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-12-25T23:05:59.598372+00:00"
+  "checked": "2026-12-26T23:05:45.986470+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1577,7 +1577,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-12-25T23:06:00.141241+00:00"
+  "checked": "2026-12-26T23:05:46.524056+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1591,7 +1591,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-12-25T23:06:00.935990+00:00"
+  "checked": "2026-12-26T23:05:47.257819+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1683,7 +1683,7 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-12-25T23:06:01.271728+00:00"
+  "checked": "2026-12-26T23:05:47.793748+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
@@ -2242,7 +2242,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-12-25T23:06:02.547000+00:00"
+  "checked": "2026-12-26T23:05:48.868159+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2350,11 +2350,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-12-25T23:06:02.889101+00:00"
+  "checked": "2026-12-26T23:05:49.422636+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-12-25T23:06:03.071792+00:00"
+  "checked": "2026-12-26T23:05:49.551509+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2434,11 +2434,11 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-12-25T23:06:03.324889+00:00"
+  "checked": "2026-12-26T23:05:49.813682+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-12-25T23:06:03.525702+00:00"
+  "checked": "2026-12-26T23:05:49.966238+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
@@ -2473,7 +2473,7 @@
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-12-25T23:06:03.871803+00:00"
+  "checked": "2026-12-26T23:05:50.202942+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2493,7 +2493,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-12-25T23:06:04.112165+00:00"
+  "checked": "2026-12-26T23:05:50.462324+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2512,13 +2512,13 @@
    "https://digital-strategy.ec.europa.eu/en/news/sns-ju-set-support-next-generation-6g-technologies-eur225-million-funding",
    "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
    "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026",
-   "https://digital-strategy.ec.europa.eu/en/news/2026-eu-industrial-research-development-investment-scoreboard-shows-eu-companies-are-stepping",
    "https://digital-strategy.ec.europa.eu/en/news/commission-and-high-representative-present-blueprint-counter-foreign-information-manipulation-and",
-   "https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london",
+   "https://digital-strategy.ec.europa.eu/en/news/2026-eu-industrial-research-development-investment-scoreboard-shows-eu-companies-are-stepping",
+   "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
    "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-12-25T23:06:04.504283+00:00"
+  "checked": "2026-12-26T23:05:50.739177+00:00"
  }
 }

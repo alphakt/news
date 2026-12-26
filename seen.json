@@ -2470,6 +2470,61 @@
    "date": "2026-12-26",
    "key": "aws-strands-box-skip-unfetchable",
    "url": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "opus-5-6-rule-paranoia-sholto",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "zenn-stop-rules-before-allow",
+   "url": "https://zenn.dev/aiworkcanvas/articles/stop-rules-before-allow-rules"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "qiita-claude-md-external-import",
+   "url": "https://qiita.com/supportapp3/items/d7c31e66919d6886d810"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "digital-agency-ministry-genai-report-305",
+   "url": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "zenn-ai-review-chain-7-conditions",
+   "url": "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "zenn-423-page-site-incidents",
+   "url": "https://zenn.dev/ai_banzuke/articles/fef39fe46920e4"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "epoch-laptop-open-models-skip-date",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "wharton-ai-adoption-itmedia-skip-date",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "coding-agents-rct-zenn-skip-date",
+   "url": "https://zenn.dev/miyan/articles/coding-agents-rct-social-sciences"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "gcp-knowledge-compiler-skip-date",
+   "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler"
+  },
+  {
+   "date": "2026-12-27",
+   "key": "metr-anthropic-alignment-assessment-background",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
   }
  ]
 }

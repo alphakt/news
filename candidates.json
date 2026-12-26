@@ -62,8 +62,8 @@
    "kind": "knowledge",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-25",
-   "mentions": 11,
+   "last_seen": "2026-12-27",
+   "mentions": 12,
    "sources": [
     "https://cognition.com/agent-memory-repo",
     "https://github.com/AgentMemoryRepo/agentmemoryrepo",
@@ -76,7 +76,8 @@
     "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
     "https://langchain.com/blog/wiki-memory",
     "https://github.com/HiveForensics-AI/knolo-core",
-    "https://zenn.dev/litalico/articles/5786dbd400afee"
+    "https://zenn.dev/litalico/articles/5786dbd400afee",
+    "https://github.com/GoogleCloudPlatform/knowledge-compiler"
    ],
    "note": "LLM が一次資料から wiki を継続的に編集・維持する知識蓄積の方式。対照: Obsidian+agent、各社 memory 機能"
   },
@@ -85,8 +86,8 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-26",
-   "mentions": 26,
+   "last_seen": "2026-12-27",
+   "mentions": 27,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -113,7 +114,8 @@
     "https://zenn.dev/holidai/articles/2af3a7cb11bfa3",
     "https://www.air.security/blog-posts/ai-hulud",
     "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit",
-    "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc"
+    "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc",
+    "https://qiita.com/supportapp3/items/d7c31e66919d6886d810"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -122,8 +124,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-26",
-   "mentions": 38,
+   "last_seen": "2026-12-27",
+   "mentions": 39,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -162,7 +164,8 @@
     "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
     "https://arxiv.org/abs/2612.36207",
     "https://www.infoq.com/news/2026/12/databricks-software-factory/",
-    "https://zenn.dev/kensaurus/articles/d9d2201ea93f0e"
+    "https://zenn.dev/kensaurus/articles/d9d2201ea93f0e",
+    "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -2073,8 +2076,8 @@
    "kind": "code-review",
    "status": "candidate",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-26",
-   "mentions": 7,
+   "last_seen": "2026-12-27",
+   "mentions": 8,
    "sources": [
     "https://github.com/alibaba/open-code-review"
    ],
@@ -2683,7 +2686,7 @@
   {
    "name": "Kleene（レビューコメント由来ルールの再利用）",
    "kind": "method",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-27",
    "mentions": 2,
@@ -3156,7 +3159,7 @@
   {
    "name": "AI レビューの effort 設定（arXiv 2611.33639）",
    "kind": "review",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
    "mentions": 1,
@@ -3168,7 +3171,7 @@
   {
    "name": "レビューの6層置き換え（Aviator / QCon SF）",
    "kind": "process",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
    "mentions": 1,
@@ -3180,7 +3183,7 @@
   {
    "name": "エージェントの過剰編集（arXiv 2611.34875）",
    "kind": "research",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
    "mentions": 1,
@@ -3205,7 +3208,7 @@
   {
    "name": "EY新日本 DiCAT",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
    "mentions": 1,
@@ -3217,7 +3220,7 @@
   {
    "name": "SkillsBench 監査（arXiv 2611.33943）",
    "kind": "research",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
    "mentions": 1,
@@ -3229,7 +3232,7 @@
   {
    "name": "さくらインターネット シンプルAI",
    "kind": "service-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
    "mentions": 1,
@@ -3241,7 +3244,7 @@
   {
    "name": "Vercel Board",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-27",
    "mentions": 1,
@@ -3611,10 +3614,11 @@
    "kind": "agent-governance",
    "status": "candidate",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "mentions": 1,
+   "last_seen": "2026-12-27",
+   "mentions": 2,
    "sources": [
-    "https://aws.amazon.com/jp/blogs/news/aws-greenlight-automated-reasoning-ai-agents/"
+    "https://aws.amazon.com/jp/blogs/news/aws-greenlight-automated-reasoning-ai-agents/",
+    "https://qiita.com/sagochiko/items/a4e3dc385e0e07afc033"
    ],
    "note": ""
   },
@@ -4819,11 +4823,12 @@
    "kind": "policy-jp",
    "status": "candidate",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-26",
-   "mentions": 2,
+   "last_seen": "2026-12-27",
+   "mentions": 3,
    "sources": [
     "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-    "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02"
+    "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02",
+    "https://zenn.dev/shoyomayabot/articles/ds930-ai-driven-dev-guide"
    ]
   },
   {
@@ -5141,11 +5146,12 @@
    "kind": "model",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "mentions": 2,
+   "last_seen": "2026-12-27",
+   "mentions": 3,
    "sources": [
     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
    ],
    "note": "価格据え置き。Opus 5.6 は30日データ保持が原則必須、履歴編集は既定でエラー"
   },
@@ -5518,10 +5524,11 @@
    "kind": "product",
    "status": "candidate",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-26",
-   "mentions": 1,
+   "last_seen": "2026-12-27",
+   "mentions": 2,
    "sources": [
-    "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/"
+    "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+    "https://zenn.dev/ryoushi_s/articles/6f15c9ef81a08c"
    ],
    "note": "8B 公開。32B-A3B と 33B は準備中"
   },
@@ -5536,6 +5543,90 @@
     "https://arxiv.org/abs/2612.39844"
    ],
    "note": "投稿時刻が48時間超のため見送り"
+  },
+  {
+   "name": "Opus 5.6 の規則への過剰適応",
+   "kind": "model-behavior",
+   "status": "candidate",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "mentions": 1,
+   "sources": [
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   ],
+   "note": "Anthropic の担当者が認めた。自作規則の定期的な片付けを推奨。未修正"
+  },
+  {
+   "name": "止めるルールの評価順（自作フック）",
+   "kind": "security",
+   "status": "candidate",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/aiworkcanvas/articles/stop-rules-before-allow-rules"
+   ],
+   "note": "許可リストの短い語が後段の停止規則を無効化。拒否を先に評価する"
+  },
+  {
+   "name": "CLAUDE.md の外部読み込みの許可（claude -p）",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/supportapp3/items/d7c31e66919d6886d810"
+   ],
+   "note": "2.1.353 で検証。作業フォルダ外の @ 指定は未許可なら無視される"
+  },
+  {
+   "name": "各府省庁の生成AIシステム定期報告",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "mentions": 1,
+   "sources": [
+    "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b"
+   ],
+   "note": "305件（前回252件）。調達・利活用ガイドラインの改定は案の段階で、確定後に収録を検討"
+  },
+  {
+   "name": "AI レビューの多段化（2段で17件→2件）",
+   "kind": "process",
+   "status": "candidate",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game"
+   ],
+   "note": "各条件 n=1。2回目の効果と別 AI の効果は未分離"
+  },
+  {
+   "name": "GoogleCloudPlatform/knowledge-compiler",
+   "kind": "knowledge",
+   "status": "candidate",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/GoogleCloudPlatform/knowledge-compiler"
+   ],
+   "note": "資料を OKF v0.3 の Markdown wiki に変換するローカル型ツール。Google の公式サポート対象外。最新 v1.4.6（12/22）"
+  },
+  {
+   "name": "kalil0321/reverse-api-engineer",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/kalil0321/reverse-api-engineer"
+   ],
+   "note": "GitHub Trending +1,377。サイトから型付き API クライアントを生成"
   }
  ]
 }
