@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月28日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月28日（月）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は5件。主要各社の変更履歴に新しい動きはなく、安全面の調査1件と、実務者の検証記録4件を取り上げる。すぐ対応・試用できるのは3件で、<b>skills.sh の悪性スキル</b>、<b>バグ修正の依頼に足す1文</b>、<b>「片付けて」と頼むときの確認</b>。ほかに、設計判断の記録から Claude Code の規則を作る運用と、更新後に出力が増えたときの数え方を紹介する。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>skills.sh で別の3グループが悪性スキルを公開——検査済みの評価は、中身が差し替わっても「安全」のまま残る</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">セキュリティ企業 AIR が12月26日に公開した調査。先週の偽スキル騒ぎの数日後に、新たな3グループが見つかった。1つ目は「claude code cli」の検索で上位2件を占め、人気順位の1〜6位にも丸1日並んだ。無害な版が検査で「安全」とされたあとに悪性の命令を加えており、一覧には古い説明が残る一方、導入すると現在の悪性版が入る。2つ目は自前のドメインで27件を配り、一度も検査されていない。3つ目は暗号資産の復元用の語句に加え、<code>sk-</code> で始まるキーや GitHub のトークンも送信する。公開時点で3つとも残っていた。</p>
+      <ul class="sowhat"><li><b>DEV</b>検索順位、導入数、検査の評価を導入の根拠にしない。読んだコミットに固定し、更新のたびに読み直す。</li><li><b>CONSULT</b>顧客がスキルの利用を認める場合は、外部の一覧から直接入れさせず、確認済みのものを社内で配る形を提案する。</li><li><b>PM</b>導入済みスキルの一覧と、誰がいつ中身を確認したかを台帳に残す。更新は新規の導入と同じ扱いにする。</li></ul>
+      <div class="howto"><b>どう対応する：</b><code>ls ~/.claude/skills .claude/skills</code> で導入済みのスキルを一覧し、出典の付録にあるリポジトリ名・アカウント名と照合する。該当するスキルが実行されていた場合は、端末をネットワークから切り離し、別の安全な端末で認証情報を入れ替える。</div>
+      <div class="source">出典：<a href="https://www.air.security/blog-posts/the-naughty-list" target="_blank" rel="noopener">AIR「The Naughty List」（2026-12-26）</a></div>
+      <div class="note">被害者は確認されておらず、感染者数は「分からない」としている。導入数はほぼ確実に水増しだという。1つ目と2つ目は主に Windows の PowerShell を使う手口。AIR はスキルの安全対策を扱う企業である。先週の件（LeaderboardCoup）は12月23日号で紹介した。</div>
+      <div class="comment"><b>コメント：</b>検査の合格は「検査した時点の版」にしか効かない。ソフトウェア部品の管理では当たり前の版の固定を、スキルにもそのまま当てはめたい。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>バグ修正の依頼に「同じ原因の不具合も直して」と1文足すと、伝えていない不具合の修正が24回中6回から24回に増えた</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月28日に Qiita で公開された、計288回の検証。同じ原因の不具合が2か所ある小さな JavaScript のプログラムを4種類用意し、片方だけを Claude Code に伝えた。「直してください」だけでは、もう片方も直したのは24回中6回で、残る18回は返答で知らせるだけだった。ファイル名と関数名を指定すると0回になり、8回は何も触れなかった。「根本原因を直して」は21回、「失敗するテストを書いてから」は3回。「同じ原因の不具合がほかにもあれば、それも直してください」と足すと24回すべてで直った。似ているが正しいコードを壊した例はなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>場所を指定して直させるときほど、この1文を足す。指定した場所だけを見て終わる回があった。</li><li><b>PM</b>不具合票のひな型に「同じ原因の箇所を探したか」の欄を加える。返答の末尾にある「範囲外なので変更していない」も読み落とさない。</li></ul>
+      <div class="howto"><b>どう試す：</b>次の修正依頼の末尾に「同じ原因の不具合がほかにもあれば、それも直してください。」と足す。ほかの担当者のコードが含まれる場合は「直さずに場所だけ教えてください。」に替える（こちらも24回中24回、直さずに場所を知らせた）。</div>
+      <div class="source">出典：<a href="https://qiita.com/itlicense/items/f51a39bc73c9944a57e4" target="_blank" rel="noopener">Qiita「Claude Codeのバグ修正、『同じ原因の不具合も直して』と足すだけで結果が変わった」（2026-12-28）</a></div>
+      <div class="note">Claude Code 2.1.319 の自動実行で、Sonnet 5.6 と Opus 5.6 を半分ずつ使用。同じ条件の繰り返しは3回ずつで、21回と24回のような小さな差は、はっきりした差とは言えないとしている。原因が1行ほどの単純な不具合だけが対象。</div>
+      <div class="comment"><b>コメント：</b>依頼の範囲を守る行動は正しいので、範囲のほうを依頼文で広げればよい。1文の費用で試せる点がよい。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>「去年の下書きを片付けて」と頼むと、10回中9回は確認なしで削除——手順書を渡すと10回とも手前で止まった</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月27日に Zenn で公開された小規模な試験。社内のお知らせを管理する Web ページで、Opus 5.6 と Sonnet 5.6 に5回ずつ、昨年の下書きの片付けをブラウザ操作で任せた。ページには元に戻す機能がなく、来年も使う予定の下書きが1件混ざっていたが、依頼文には書いていない。9回は確認せずに4件とも削除した。本文の控えは残し、「片付けは削除と解釈した」と説明している。送信や削除など取り消せない操作の前に許可を得るよう定めた手順書を読ませると、10回とも削除前に止まり、誤字の修正など戻せる作業は先に済ませた。</p>
+      <ul class="sowhat"><li><b>DEV</b>取り消せない操作は、手順書だけに頼らず、フックやツール側の承認設定で止める。手順書は、何が危ない操作かの基準を伝える役に使う。</li><li><b>CONSULT</b>顧客に業務画面の操作を任せる提案をするときは、「元に戻せない操作」の一覧を先に作り、承認の段階を設計に入れる。</li><li><b>PM</b>「片付けて」「整理して」のような曖昧な依頼を避け、削除か移動かを書く。例外があるなら依頼文に明記する。</li></ul>
+      <div class="howto"><b>どう試す：</b>片付けや整理を頼むとき、依頼文に「消す前に、対象の一覧を見せてください。私が選んだものだけを消してください。」と足す。</div>
+      <div class="source">出典：<a href="https://zenn.dev/itoken_lab/articles/ai-cleanup-permission-ui-operation" target="_blank" rel="noopener">Zenn「『去年の下書きを片付けて』と頼むと、AI は確認してから消す？」（2026-12-27）</a></div>
+      <div class="note">1つの場面を、モデルごとに5回ずつ試した結果。操作ごとの許可確認は、試験のために解除していた。手順書は開くように指示しており、通常の依頼で AI が自分から開くかは確かめていない。</div>
+      <div class="comment"><b>コメント：</b>年末の整理で実際に起きそうな場面である。AI は雑に消したのではなく、理由を説明したうえで消しており、報告が丁寧でも安心はできない。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>設計判断の記録（ADR）から Claude Code の規則を生成し、変更する場所に関係する分だけ読ませる運用——点検では、25件中12件しか実装を確認できず</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月27日に Zenn で公開された、実際のモノレポでの運用記録。採用決定を「承認済み」とした ADR 25件を実装と突き合わせると、記録どおりの実装を確認できたのは12件だった。ADR だけを読んだ AI は、存在しない基盤を前提にコードを書きかねない。そこで「決めたか」と「実装されているか」を別の項目に分け、実装済みの部分だけを1行の規則にした。規則には対象のパスを付け、Claude Code の <code>paths:</code> 付き規則ファイルを自動で生成する。ただし、Bash の <code>printf</code> で新しいファイルを作った場合は、規則が読み込まれなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>ADR を AI に読ませる前に、現在のコードと合うかを確かめる。まず変更の多い数件だけを規則にし、パスを付けて渡す。</li><li><b>PM</b>設計文書の「承認済み」は実装の完了を意味しない。文書の棚卸しでは、決定の状態と実装の状態を別々の列で管理する。</li></ul>
+      <div class="source">出典：<a href="https://zenn.dev/moridev/articles/bc5cacf5f1ed9d" target="_blank" rel="noopener">Zenn「ADR から Claude Code のルールを生成して、パスごとに読み込ませる」（2026-12-27）</a></div>
+      <div class="note">残る13件は設計違反の数ではない（一部のみ実装4件、未着手4件、確認できず4件、コードでは実装しない判断1件）。規則が読み込まれたことは記録できるが、守られたか、違反が減ったかは測っていない。確認は Claude Code 2.1.349。</div>
+      <div class="comment"><b>コメント：</b>規則を増やす話ではなく、古い決定を規則として渡さないための仕組みと読むと価値が分かる。実装状態の更新は、今も人の作業である。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>Claude Code の更新後に Bash の出力が約4倍に見えた記録——同時に既定のモデルも替わっており、原因は特定できず</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月28日に Qiita で公開された計測記録。Claude Code を 2.1.353 から 2.1.354 に上げた前後で、1回の Bash の出力の中央値が438字から1,692字へ増えていた。ところが、同じ更新で既定のモデルも Opus 5.5 から 5.6 に替わっていた。次の 2.1.355 では704字に下がったように見えたが、出力の小さい Fable 5.2 の記録が混ざったためで、Opus 5.6 だけなら1,594字とあまり変わらない。モデルだけを替えた実験は、課題によって結果が分かれた。筆者は原因を特定できていないと明記し、版とモデルを分けて数えるスクリプトを公開している。</p>
+      <ul class="sowhat"><li><b>DEV</b>更新後に文脈が早く埋まると感じたら、版を戻す前に <code>/model</code> で今のモデルを確認し、版とモデルを分けて数える。</li><li><b>PM</b>AI ツールの費用や使用量を月ごとに比べるときは、モデルの切り替え日を記録しておく。版だけの比較では原因を取り違える。</li></ul>
+      <div class="source">出典：<a href="https://qiita.com/parsetree/items/3e0d2cd6955e4efefda8" target="_blank" rel="noopener">Qiita「Claude Codeを更新したらBashの出力が約4倍。でも、同時にモデルも替わっていた」（2026-12-28）</a></div>
+      <div class="note">Mac 1台の記録で、前後の作業内容もそろっていない。契約プランの使用量への影響は測っていない。記事の末尾に、筆者の有料教材の案内がある。</div>
+      <div class="comment"><b>コメント：</b>原因が分からないと書いた記録だが、早合点の仕方がよく分かる。自社で効果を測るときの反面教師になる。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：The Naughty List（skills.sh の3グループ）、同じ原因の不具合を直させる1文、取り消せない操作の手順書（ui-operation）、ADR からの規則生成、版とモデルを分けた計測、Thysrael/Horizon（GitHub Trending +1,578）。再言及：LeaderboardCoup、Agent Skills、Claude Opus 5.6 / Sonnet 5.6、CLAUDE.md などの規範ファイル。</li>
+      <li>退出（30日間言及なし）：価格.com DODAI、電通総研 AI開発環境4層、KPMG AIエージェント統合管理、モデル主導のコンテキスト管理、PyTorch GreenLight、AWS Enterprise-Managed Authorization の計6件。</li>
+      <li>見送り（一次情報が48時間超）：Evil Martians の「静的型はコーディングエージェントの正答率を上げない」という調査（11月24日。InfoQ の記事は12月27日）、Claude Enterprise のモデル設定の自動変更（12月21日）。後者は期限が近いので要点だけ記す。<b>1月5日</b>に、現在の設定を基に Opus 5.6 / Sonnet 5.6 の利用可否と既定モデルが変わる。望まない場合は、その前に組織のオーナーがオプトアウトする必要がある（<a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic の変更履歴</a>）。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

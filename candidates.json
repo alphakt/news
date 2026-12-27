@@ -86,8 +86,8 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
-   "mentions": 27,
+   "last_seen": "2026-12-28",
+   "mentions": 28,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -115,7 +115,8 @@
     "https://www.air.security/blog-posts/ai-hulud",
     "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit",
     "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc",
-    "https://qiita.com/supportapp3/items/d7c31e66919d6886d810"
+    "https://qiita.com/supportapp3/items/d7c31e66919d6886d810",
+    "https://zenn.dev/moridev/articles/bc5cacf5f1ed9d"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -967,8 +968,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-26",
-   "mentions": 28,
+   "last_seen": "2026-12-28",
+   "mentions": 29,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -994,7 +995,8 @@
     "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
     "https://arxiv.org/abs/2612.36540",
     "https://arxiv.org/abs/2612.38115",
-    "https://zenn.dev/mimet/articles/claude-code-token-benchmark"
+    "https://zenn.dev/mimet/articles/claude-code-token-benchmark",
+    "https://www.air.security/blog-posts/the-naughty-list"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -3257,7 +3259,7 @@
   {
    "name": "価格.com DODAI（AI駆動の全面刷新）",
    "kind": "case-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "mentions": 1,
@@ -3269,7 +3271,7 @@
   {
    "name": "電通総研 AI開発環境4層（隔離・コンテキスト・ガードレール・検証）",
    "kind": "practice",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "mentions": 1,
@@ -3281,7 +3283,7 @@
   {
    "name": "KPMG AIエージェント統合管理ソリューション",
    "kind": "service-jp",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "mentions": 1,
@@ -3294,7 +3296,7 @@
   {
    "name": "モデル主導のコンテキスト管理（context API）",
    "kind": "concept",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "mentions": 1,
@@ -3306,7 +3308,7 @@
   {
    "name": "PyTorch GreenLight（AIによるPR自動承認）",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "mentions": 1,
@@ -3319,7 +3321,7 @@
   {
    "name": "AWS Enterprise-Managed Authorization（ID-JAG）",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "mentions": 1,
@@ -5146,12 +5148,13 @@
    "kind": "model",
    "status": "candidate",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
-   "mentions": 3,
+   "last_seen": "2026-12-28",
+   "mentions": 4,
    "sources": [
     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
     "https://claude.com/changelog/claude-opus-5-6-data-retention",
-    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
    ],
    "note": "価格据え置き。Opus 5.6 は30日データ保持が原則必須、履歴編集は既定でエラー"
   },
@@ -5245,12 +5248,13 @@
    "kind": "threat",
    "status": "candidate",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
-   "mentions": 2,
+   "last_seen": "2026-12-28",
+   "mentions": 3,
    "sources": [
     "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
     "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-    "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809"
+    "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809",
+    "https://www.air.security/blog-posts/the-naughty-list"
    ],
    "note": "人気順の乗っ取り。12-22 時点で継続中"
   },
@@ -5627,6 +5631,78 @@
     "https://github.com/kalil0321/reverse-api-engineer"
    ],
    "note": "GitHub Trending +1,377。サイトから型付き API クライアントを生成"
+  },
+  {
+   "name": "The Naughty List（skills.sh の3グループ, AIR）",
+   "kind": "security",
+   "status": "candidate",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "mentions": 1,
+   "sources": [
+    "https://www.air.security/blog-posts/the-naughty-list"
+   ],
+   "note": "検査後の差し替え、自前ドメインの未検査配布、説明文の書き換え。被害者は未確認"
+  },
+  {
+   "name": "同じ原因の不具合も直させる依頼文（288回検証）",
+   "kind": "process",
+   "status": "candidate",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/itlicense/items/f51a39bc73c9944a57e4"
+   ],
+   "note": "「直して」6/24→1文追加で24/24。場所の指定だけだと0/24"
+  },
+  {
+   "name": "取り消せない操作の手順書（ui-operation）",
+   "kind": "process",
+   "status": "candidate",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/itoken_lab/articles/ai-cleanup-permission-ui-operation"
+   ],
+   "note": "確認なし削除 9/10→手順書で0/10。Opus 5.6 / Sonnet 5.6"
+  },
+  {
+   "name": "ADR からの規則生成（path-scoped rules）",
+   "kind": "context-engineering",
+   "status": "candidate",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/moridev/articles/bc5cacf5f1ed9d"
+   ],
+   "note": "決定状態と実装状態を分離。Bash 経由の作成では規則が読み込まれない。順守は未測定"
+  },
+  {
+   "name": "版とモデルを分けた計測（Claude Code の Bash 出力）",
+   "kind": "process",
+   "status": "candidate",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/parsetree/items/3e0d2cd6955e4efefda8"
+   ],
+   "note": "2.1.354 で約4倍に見えたが、モデルも同時に変更。原因は未特定"
+  },
+  {
+   "name": "Thysrael/Horizon",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/Thysrael/Horizon"
+   ],
+   "note": "GitHub Trending +1,578。AI によるニュース収集と日次簡報の生成"
   }
  ]
 }

@@ -2525,6 +2525,66 @@
    "date": "2026-12-27",
    "key": "metr-anthropic-alignment-assessment-background",
    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "air-naughty-list-skills-sh",
+   "url": "https://www.air.security/blog-posts/the-naughty-list"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "air-naughty-list-qiita",
+   "url": "https://qiita.com/mii2026/items/f23285fa787f0bd76bf3"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "qiita-same-cause-bugfix-288",
+   "url": "https://qiita.com/itlicense/items/f51a39bc73c9944a57e4"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "zenn-ai-cleanup-permission",
+   "url": "https://zenn.dev/itoken_lab/articles/ai-cleanup-permission-ui-operation"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "zenn-adr-to-claude-rules",
+   "url": "https://zenn.dev/moridev/articles/bc5cacf5f1ed9d"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "qiita-bash-output-version-vs-model",
+   "url": "https://qiita.com/parsetree/items/3e0d2cd6955e4efefda8"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "claude-enterprise-jan5-model-defaults-brief",
+   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "claude-enterprise-jan5-itmedia",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "evilmartians-static-types-skip-date",
+   "url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "evilmartians-static-types-infoq-skip-date",
+   "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "kirin-looker-skip-no-primary",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/"
+  },
+  {
+   "date": "2026-12-28",
+   "key": "zenn-readonly-db-user-skip-date",
+   "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383"
   }
  ]
 }
