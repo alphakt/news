@@ -86,8 +86,8 @@
    "kind": "context-engineering",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-28",
-   "mentions": 28,
+   "last_seen": "2026-12-29",
+   "mentions": 29,
    "sources": [
     "https://zenn.dev/fukorohouse/articles/e2659fcd7c530f",
     "https://arxiv.org/abs/2610.08875",
@@ -116,7 +116,8 @@
     "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit",
     "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc",
     "https://qiita.com/supportapp3/items/d7c31e66919d6886d810",
-    "https://zenn.dev/moridev/articles/bc5cacf5f1ed9d"
+    "https://zenn.dev/moridev/articles/bc5cacf5f1ed9d",
+    "https://zenn.dev/kuma_reborn_dev/articles/17937b23096e23"
    ],
    "note": ".md でエージェントの振る舞いを規定する手法。効果の実証研究・ベストプラクティスを追う / 2026-11-18: arXiv 2611.18582（指示ファイルのレビュー研究）は初回投稿 7/31 のため収録見送り"
   },
@@ -1202,8 +1203,8 @@
    "kind": "model",
    "status": "watching",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-10",
-   "mentions": 7,
+   "last_seen": "2026-12-29",
+   "mentions": 8,
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
     "https://www.itmedia.co.jp/news/article/2611/11/2000003083/",
@@ -1211,7 +1212,8 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "https://ai.google.dev/gemini-api/docs/changelog",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
    ],
    "note": "限定提供、導入期間後に価格2倍"
   },
@@ -2585,8 +2587,8 @@
    "kind": "model",
    "status": "watching",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
-   "mentions": 6,
+   "last_seen": "2026-12-29",
+   "mentions": 7,
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
@@ -2594,7 +2596,8 @@
     "https://zenn.dev/myura_jp/articles/3d641dfbca3784",
     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "https://ai.google.dev/gemini-api/docs/changelog",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
    ],
    "note": "Gemini 4 中位。$3/$15、キャッシュ入力95%引き。Hydrogen サブエージェントの司令役。対照: Carbon, GPT-6.2 Sol"
   },
@@ -3333,7 +3336,7 @@
   {
    "name": "GGUF チャットテンプレート汚染（gguf-radar）",
    "kind": "security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "mentions": 1,
@@ -3345,7 +3348,7 @@
   {
    "name": "逆さの信頼ピラミッド（決定的検証を先に）",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "mentions": 1,
@@ -3357,7 +3360,7 @@
   {
    "name": "Claude「妨害」疑惑と用途提示の影響",
    "kind": "evaluation",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "mentions": 1,
@@ -3370,7 +3373,7 @@
   {
    "name": "コード駆動のAI図版（SVG/HTML）",
    "kind": "practice",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "mentions": 1,
@@ -4741,10 +4744,11 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
-   "mentions": 3,
+   "last_seen": "2026-12-29",
+   "mentions": 4,
    "sources": [
-    "https://github.com/trending"
+    "https://github.com/trending",
+    "https://github.com/BitterSecurity/Decepticon"
    ],
    "note": "自律型レッドチームエージェント"
   },
@@ -5697,12 +5701,84 @@
    "kind": "dev-tool",
    "status": "candidate",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "mentions": 1,
+   "last_seen": "2026-12-29",
+   "mentions": 2,
    "sources": [
     "https://github.com/Thysrael/Horizon"
    ],
    "note": "GitHub Trending +1,578。AI によるニュース収集と日次簡報の生成"
+  },
+  {
+   "name": "Umber Finch（Claude Desktop の端末調査）",
+   "kind": "security",
+   "status": "candidate",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/LayoutXML/Umber-Finch-check"
+   ],
+   "note": "20.3155.2 / 19.39161.8 で削除。担当者は再販・大量アカウント対策の試験と説明"
+  },
+  {
+   "name": "AI レビューの終了条件（583巡）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/kojisumiyoshi/articles/ai-review-loop-when-to-stop"
+   ],
+   "note": "3巡で終わらなければ流れを見直す"
+  },
+  {
+   "name": "源内 基盤モデル公募（AI ソブリンティ）",
+   "kind": "policy",
+   "status": "candidate",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "mentions": 1,
+   "sources": [
+    "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e"
+   ],
+   "note": "締切 2027-01-27、評価テスト2月中下旬、選定3月"
+  },
+  {
+   "name": "idle compaction（Claude Code）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/parsetree/items/74398ff59f6c544e5714"
+   ],
+   "note": "放置後の自動要約。idleCompaction: false"
+  },
+  {
+   "name": "Gemini の暗号解読の制限",
+   "kind": "policy",
+   "status": "candidate",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "mentions": 1,
+   "sources": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   ],
+   "note": "Carbon / Neon に適用開始"
+  },
+  {
+   "name": "Panniantong/Agent-Reach",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/Panniantong/Agent-Reach"
+   ],
+   "note": "GitHub Trending +2,228"
   }
  ]
 }

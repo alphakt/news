@@ -2585,6 +2585,81 @@
    "date": "2026-12-28",
    "key": "zenn-readonly-db-user-skip-date",
    "url": "https://zenn.dev/datahashi/articles/1bbe3af5961383"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "umber-finch-check",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "umber-finch-liteloadercc",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "umber-finch-osmani-x",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "umber-finch-tnw",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "zenn-ai-review-when-to-stop-583",
+   "url": "https://zenn.dev/kojisumiyoshi/articles/ai-review-loop-when-to-stop"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "digital-agency-gennai-sovereign-model-rfp",
+   "url": "https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "digital-agency-gennai-sovereign-model-policy",
+   "url": "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "qiita-idle-compaction-103",
+   "url": "https://qiita.com/parsetree/items/74398ff59f6c544e5714"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "zenn-claude-md-load-timing",
+   "url": "https://zenn.dev/kuma_reborn_dev/articles/17937b23096e23"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "deepmind-gemini-cryptanalysis",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "gemini-cryptanalysis-itmedia",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "gemini-cryptanalysis-techcrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "opus-5-6-silent-changes-skip-unverified",
+   "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "daikin-oracle-skip-no-primary",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/"
+  },
+  {
+   "date": "2026-12-29",
+   "key": "zenn-regex-guard-hook-skip-overlap",
+   "url": "https://zenn.dev/devlog/articles/regex-guard-hook-bypass"
   }
  ]
 }

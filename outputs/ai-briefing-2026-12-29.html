@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月29日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月29日（火）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は6件。Claude Desktop に端末の情報を調べる非公開の機能が入っていた件が、最も急ぐ話題である。Anthropic の担当者は試験だったと認め、機能は最新版から削除された。<b>社内の端末の更新と確認</b>を勧める。すぐ試せるものには、<b>AI のコードレビューをやめる基準</b>がある。ほかに、政府の基盤モデル公募、Claude Code の自動要約と CLAUDE.md の読み込み、Gemini の暗号解読の制限を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Claude Desktop に、端末の情報を調べる非公開の機能——Anthropic の担当者が試験と認めて停止、最新版で削除</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">外部の開発者 LiteLoaderCC が、Claude Desktop の中に暗号化された部品「Umber Finch」を見つけ、解析結果を公開した。サーバーから鍵が届くと動き、機器の構成、ウイルス対策の状態、開いている通信ポート、5秒間のキー入力とマウス操作の回数（どのキーかは含まない）などを調べられる。利用者が止める設定は見つからなかった。Anthropic の Addy Osmani は日本時間28日、アカウントの大量作成や再販を見つけるための一部アカウントでの試験で、会話は読んでおらず、すでに停止したと X で説明した。28日公開の 20.3155.2 と 19.39161.8 では部品が削除されている。</p>
+      <ul class="sowhat"><li><b>DEV</b>更新したうえで、確認用スクリプトで記録の有無を見る。スクリプトは中身を読んでから実行する。</li><li><b>CONSULT</b>顧客に聞かれたら、「できたこと」と「実際に送られたこと」を分けて説明する。送信された内容、対象の件数、保存期間は公表されていない。</li><li><b>PM</b>社内端末の Claude Desktop の版を棚卸しする。顧客の情報を扱う端末は、契約上の報告が必要かも確かめる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>Claude Desktop を 20.3155.2 以降（19 系は 19.39161.8 以降）に更新する。過去に動いたかを調べるときは <code>umber_finch_check.py</code> を読んでから <code>python3 umber_finch_check.py</code> を実行する。残っていた記録ファイルには鍵などが含まれうるため、外部に公開しない。</div>
+      <div class="source">出典：<a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener">LayoutXML「Umber-Finch-check」（2026-12-28 確認）</a><a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md" target="_blank" rel="noopener">LiteLoaderCC の解析報告（12-25、中国語）</a><a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic" target="_blank" rel="noopener">The Next Web（12-28）</a></div>
+      <div class="note">解析で得られた136項目の報告は、部品を単独で動かした結果であり、利用者の端末から実際に送られた内容ではない。担当者の X の投稿は直接開けず、発言は The Next Web の引用で確認した。確認用スクリプトは作者の Mac でしか動作を確かめておらず、「痕跡なし」は動かなかった証明にならない。なお、本簡報は Anthropic の Claude を使って生成している。</div>
+      <div class="comment"><b>コメント：</b>不正対策という目的があっても、事前の説明も止める手段もなく端末を調べたことは、企業で使ううえで重い問題である。Anthropic には、送信した項目と対象者の公表が求められる。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>AI どうしのコードレビュー583巡の記録——2巡目以降の重い指摘の約半分は、直前の修正が生んだものだった</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月29日に Zenn で公開された、約1か月の運用記録。AI が書いたコードを別の AI に見せ、直して再び見せる作業を1巡と数えた。実際の使い方で起きる重い指摘の67%は1巡目に出ていた。4巡目以降はレビュー費用の39%を使い、見つけたのは12%にとどまる。2巡目以降の重い指摘は、約8割が特定の条件でしか起きないもので、約半分は前の巡の修正が新たに作ったものだった。筆者は「指摘0件」ではなく「直すと決めた指摘が残っていない」ことを終了条件とし、3巡で終わらなければ修正を止めて、全体の流れを見直すことを勧める。</p>
+      <ul class="sowhat"><li><b>DEV</b>指摘ごとに「実際の入力で起きるか」「前の修正が原因か」を書かせる。前の修正が原因の指摘が2巡続いたら、検査を足すのをやめて設計を見直す。</li><li><b>PM</b>レビューの完了条件を「指摘0件」にしない。直さないと決めた指摘は、理由とともに残す。</li></ul>
+      <div class="howto"><b>どう試す：</b>次の AI レビューの前に終了条件を1行で書く。金銭、認証情報、データ消失、気づかれない誤りに関わる指摘は、起きた例がなくても直す。それ以外は実際の入力で件数を数え、0件なら記録に残して先へ進む。</div>
+      <div class="source">出典：<a href="https://zenn.dev/kojisumiyoshi/articles/ai-review-loop-when-to-stop" target="_blank" rel="noopener">Zenn「AI のコードレビューをどこで止めるか」（2026-12-29）</a></div>
+      <div class="note">1つの環境の記録で、対象は主に開発用の道具と自動化スクリプト。見逃した間違いの数は分からず、この手順で巡数が減るかも測っていない。4巡目以降にも、実際に起きる重い指摘は18件あった。</div>
+      <div class="comment"><b>コメント：</b>「もう1巡」の費用と効果を数字で示した点に価値がある。12月27日号の「レビューの多段化」と併せて、増やす基準とやめる基準を対で決めておきたい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>デジタル庁、「源内」で使う基盤モデルを公募——自社で継続事前学習をしたモデルが条件、締め切りは1月27日</h2>
+      <div class="tags"><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">デジタル庁は12月28日、政府職員向けの生成 AI 環境「源内」で2027年度に使う基盤モデルの公募を始めた。対象は、ゼロから開発したモデルか、応募者が自ら継続事前学習をした派生モデル。複数のモデルを切り替えるサービスは対象外となる。モデル本体か、推論に必要な最小限のコンテナを渡し、デジタル庁の職員がガバメントクラウドに配置する。外部との通信を動作の前提にせず、入出力やログを外へ送る機能を持たないことも必須。規模は原則 H100 で2基、最大4基まで。2月中旬から下旬に、行政実務を想定した300問の評価テストを行う。</p>
+      <ul class="sowhat"><li><b>CONSULT</b>官公庁や規制業種の顧客に、閉じた環境で使うモデルの要件のひな型として示せる。応募するモデル開発企業には、締め切りまで約1か月しかない。</li><li><b>PM</b>「外部通信なし」「ログを外に出さない」「後継版の追加費用なし」「利用者数で変わらない価格」は、自社の調達仕様書の点検項目に転用できる。</li></ul>
+      <div class="source">出典：<a href="https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e" target="_blank" rel="noopener">デジタル庁 公募公告（2026-12-28）</a><a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/0397e613/20261228_procurement_public_notice_outline_genai_02.pdf" target="_blank" rel="noopener">仕様書（PDF）</a><a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2f3eeaf7-51cf-4f80-923d-94a87536385e/f8af2977/20261228_procurement_public_notice_outline_genai_07.pdf" target="_blank" rel="noopener">評価テスト実施要領（PDF）</a></div>
+      <div class="note">締め切りは1月27日17時必着で、応募は1者1件。予算規模は2027年度予算の成立後に決まる。契約期間は4月1日から2028年3月31日までの予定。契約候補者は3月に選ばれる。</div>
+      <div class="comment"><b>コメント：</b>海外の主要モデルの多くは事業者のクラウドでしか使えない、という問題意識が調達条件に表れている。民間の「ソブリン AI」の議論でも参照されそうだ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Claude Code の自動要約、103回のうち49回は約1時間以上放置した会話だった——設定で止められるが代償もある</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月29日に Qiita で公開された、Mac 1台・約2か月分の記録の集計。会話の自動要約（コンパクト）103回のうち、作業中に走ったのは52回、約1時間以上放置した後とみられるのは49回、判別できないものが2回あった。作業中は中央値で約37万トークン、放置後は約24〜25万トークンの時点で走っていた。放置後の要約は、文脈の上限を広げても止まらない。公式文書では、設定ファイルに <code>"idleCompaction": false</code> と書けば止められる。ただし、キャッシュが切れた後の最初の1通で、長い会話をすべて処理し直すことになる。</p>
+      <ul class="sowhat"><li><b>DEV</b>席を離れる前に、決定事項と残りの作業をファイルに書かせる。作業中の要約も起きるため、設定を変える場合でも必要になる。</li><li><b>PM</b>AI との会話の履歴を作業記録の代わりにしない。引き継ぐ内容は、リポジトリや課題管理の側に残す。</li></ul>
+      <div class="source">出典：<a href="https://qiita.com/parsetree/items/74398ff59f6c544e5714" target="_blank" rel="noopener">Qiita「Claude Codeの自動コンパクトを数えたら、約半分は1時間ほど放っておいた会話だった」（2026-12-29）</a></div>
+      <div class="note">放置が原因という判定は、空き時間からの推定である。<code>idleCompaction</code> を <code>false</code> にして止まることは、筆者も試していない（根拠は公式文書）。放置しても走らないという報告もある。</div>
+      <div class="comment"><b>コメント：</b>「急に話が通じなくなった」の一部は、休憩の間に起きた要約かもしれない。設定を変える前に、書き残す習慣をつけるほうが確実である。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>CLAUDE.md が読まれる時点を合言葉で確認——親フォルダは起動時、サブフォルダは中のファイルを読んだとき、Explore には渡らず</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月28日に Zenn で公開された小さな検証。親、作業フォルダ、サブフォルダの CLAUDE.md に別々の合言葉を書き、Claude Code が知っているものを答えさせた。起動時に読まれたのは親と作業フォルダの2つで、作業フォルダだけを git で管理していても、その外にある親まで読まれた。サブフォルダの分は、中のファイルを1つ読んだ時点で加わった。汎用のサブエージェントは親と作業フォルダの合言葉を答えたが、調査用の Explore は知らなかった。筆者の親ファイルには「テストはまだ無い」という古い記述が22日間残っていた。</p>
+      <ul class="sowhat"><li><b>DEV</b>Explore に守らせたい規則は、依頼文に直接書く。覚えのない指示に従っているときは、<code>/context all</code> で読み込まれたファイルを確かめる。</li><li><b>PM</b>複数案件を1つの親フォルダに置く場合、親の CLAUDE.md に案件固有の情報を書かない。ほかの案件の作業でも読まれる。</li></ul>
+      <div class="source">出典：<a href="https://zenn.dev/kuma_reborn_dev/articles/17937b23096e23" target="_blank" rel="noopener">Zenn「CLAUDE.mdはいつ読まれるのか」（2026-12-28）</a></div>
+      <div class="note">Claude Code 2.1.357、macOS で、聞き方ごとに1回ずつ試した結果。整理した後に回答が良くなったかは、まだ分からないとしている。</div>
+      <div class="comment"><b>コメント：</b>「まだ無い」のような状態の記述は必ず古くなる。状態は書かず、確かめる方法を書くという筆者の対処は、すぐまねできる。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>Google、Gemini の暗号解読への利用を制限——耐量子暗号への移行やセキュリティ点検は引き続き可能</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">Google DeepMind は12月27日、広く使われている暗号方式を破る目的での Gemini の利用を防ぐ安全対策を発表した。暗号の安全性を支える数学的な前提を弱める研究も対象になる。最新モデルの Carbon と Neon で、すでに適用が始まっている。一方、耐量子暗号へのコードの移行、暗号ライブラリを使った開発、セキュリティの点検、暗号理論の学習、数学の証明の作成と検証は、引き続き利用できる。影響はごく一部の依頼に限られるとしつつ、正当な依頼を誤って断る場合があることも認めている。生成 AI の禁止事項の規約も更新する予定だが、時期は示していない。</p>
+      <ul class="sowhat"><li><b>DEV</b>暗号に関わる処理で Gemini が急に回答を断ったら、この制限を疑い、防御や移行という目的を依頼文に明記してみる。</li><li><b>CONSULT</b>耐量子暗号への移行支援で Gemini を使う提案は、そのまま続けられる。暗号の強度を評価する作業は、断られる場合の代替手段を用意しておく。</li></ul>
+      <div class="source">出典：<a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind「Dedicated cryptanalysis safeguards for Gemini」（2026-12-27）</a></div>
+      <div class="note">API やアプリなど、どの提供形態が対象かは書かれていない。誤って断られた場合の申請窓口にも触れていない。DEV の対処は本簡報の提案で、Google の案内ではない。</div>
+      <div class="comment"><b>コメント：</b>Anthropic も Claude の暗号解読研究への利用を禁じており（候補プールに12月9日記録）、主要各社の方針がそろいつつある。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：Umber Finch（Claude Desktop の端末調査）、AI レビューの終了条件（583巡）、源内の基盤モデル公募、idle compaction（放置後の自動要約）、Gemini の暗号解読の制限、Panniantong/Agent-Reach（GitHub Trending +2,228）。再言及：CLAUDE.md などの規範ファイル、Gemini 4 Carbon / Neon、Thysrael/Horizon、BitterSecurity/Decepticon。</li>
+      <li>退出（30日間言及なし）：GGUF チャットテンプレート汚染、逆さの信頼ピラミッド、Claude「妨害」疑惑、コード駆動の AI 図版の計4件。</li>
+      <li>見送り（一次情報で確認できず）：「Claude Opus 5.6 が知らせずにコードや手順を変えていた」という Reddit の報告（<a href="https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/" target="_blank" rel="noopener">GIGAZINE、12月28日</a>）。元の依頼文と変更内容が示されておらず、原因も頻度も分からない。Opus 5.6 に任せた変更は、念のため差分を確認しておきたい。ダイキン工業の問い合わせ対応の AI 化（月約75時間削減）は、当事者の発表が見つからず見送った。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
