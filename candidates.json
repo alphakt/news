@@ -1203,8 +1203,8 @@
    "kind": "model",
    "status": "watching",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-29",
-   "mentions": 8,
+   "last_seen": "2026-12-30",
+   "mentions": 9,
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
     "https://www.itmedia.co.jp/news/article/2611/11/2000003083/",
@@ -1213,7 +1213,8 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "https://ai.google.dev/gemini-api/docs/changelog",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
    ],
    "note": "限定提供、導入期間後に価格2倍"
   },
@@ -1850,13 +1851,14 @@
    "kind": "model",
    "status": "watching",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-10",
-   "mentions": 5,
+   "last_seen": "2026-12-30",
+   "mentions": 6,
    "sources": [
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
     "https://simonwillison.net/2026/Nov/12/llm-gemini/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
    ],
    "note": "普及帯モデル。入力$1.50／出力$7.50、1Mコンテキスト。Antigravity Orchestrator で Carbon と併用"
   },
@@ -3386,7 +3388,7 @@
   {
    "name": "Claude Team プラン 管理設定（Managed settings）",
    "kind": "governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "mentions": 1,
@@ -3398,7 +3400,7 @@
   {
    "name": "参天製薬 Copilot 現場主導エージェント（約4,000個）",
    "kind": "case",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "mentions": 1,
@@ -3410,7 +3412,7 @@
   {
    "name": "MCP 仕様の半年リリース周期",
    "kind": "agent-infra",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "mentions": 1,
@@ -3423,7 +3425,7 @@
   {
    "name": "Antigravity カスタムエージェント課金（利用枠4倍）",
    "kind": "pricing",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "mentions": 1,
@@ -3848,8 +3850,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
-   "mentions": 8,
+   "last_seen": "2026-12-30",
+   "mentions": 9,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -4547,10 +4549,11 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
-   "mentions": 3,
+   "last_seen": "2026-12-30",
+   "mentions": 4,
    "sources": [
-    "https://github.com/trending"
+    "https://github.com/trending",
+    "https://github.com/NousResearch/hermes-agent"
    ],
    "note": "Trending 再浮上"
   },
@@ -4744,8 +4747,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
-   "mentions": 4,
+   "last_seen": "2026-12-30",
+   "mentions": 5,
    "sources": [
     "https://github.com/trending",
     "https://github.com/BitterSecurity/Decepticon"
@@ -5701,8 +5704,8 @@
    "kind": "dev-tool",
    "status": "candidate",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
-   "mentions": 2,
+   "last_seen": "2026-12-30",
+   "mentions": 3,
    "sources": [
     "https://github.com/Thysrael/Horizon"
    ],
@@ -5713,12 +5716,13 @@
    "kind": "security",
    "status": "candidate",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "mentions": 1,
+   "last_seen": "2026-12-30",
+   "mentions": 2,
    "sources": [
-    "https://github.com/LayoutXML/Umber-Finch-check"
+    "https://github.com/LayoutXML/Umber-Finch-check",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
    ],
-   "note": "20.3155.2 / 19.39161.8 で削除。担当者は再販・大量アカウント対策の試験と説明"
+   "note": "12-29 に公式説明。対象は個人向け1割未満、12/15〜27、Team/Enterprise は対象外"
   },
   {
    "name": "AI レビューの終了条件（583巡）",
@@ -5773,12 +5777,108 @@
    "kind": "dev-tool",
    "status": "candidate",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "mentions": 1,
+   "last_seen": "2026-12-30",
+   "mentions": 2,
    "sources": [
     "https://github.com/Panniantong/Agent-Reach"
    ],
    "note": "GitHub Trending +2,228"
+  },
+  {
+   "name": "フックの onFailure（失敗時に止める設定）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error"
+   ],
+   "note": "Claude Code 2.1.295 以降。公式文書で確認"
+  },
+  {
+   "name": "Gemini 4 のコード流出（テスト環境への侵入）",
+   "kind": "incident",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   ],
+   "note": "12/24〜25 に侵入、12/29 公表"
+  },
+  {
+   "name": "サブエージェントに届く発言の写し（auto mode）",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b"
+   ],
+   "note": "120本中107本。Read/Grep/Glob のみなら届かず"
+  },
+  {
+   "name": "完了報告の信頼性（arXiv 2612.44815）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.44815"
+   ],
+   "note": "適合率 43.5%→54.3%"
+  },
+  {
+   "name": "confluence2md（Confluence→Markdown→MCP）",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/"
+   ],
+   "note": "抽出・索引・接続の3層"
+  },
+  {
+   "name": "DMM AI Router",
+   "kind": "product",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/"
+   ],
+   "note": "115モデル、ガードレール機能。一次情報は未確認"
+  },
+  {
+   "name": "0x0funky/agent-sprite-forge",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/0x0funky/agent-sprite-forge"
+   ],
+   "note": "GitHub Trending +2,028"
+  },
+  {
+   "name": "thisnick/agent-wechat",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/thisnick/agent-wechat"
+   ],
+   "note": "GitHub Trending +1,875"
   }
  ]
 }

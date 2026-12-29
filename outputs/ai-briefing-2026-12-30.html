@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月30日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月30日（水）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は6件。昨日伝えた Claude Desktop の端末調査について、Anthropic が<b>対象者と収集した項目を公式に説明</b>した。昨日号の記述も一部補う。すぐ試せるものには、<b>Claude Code のフックが壊れたときに操作を止める1行の設定</b>がある。ほかに、Gemini のコードの流出、サブエージェントに届く発言の写し、AI の完了報告の確かめ方、Confluence を AI 検索につなぐ構成を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>【続報】Anthropic が Claude Desktop の端末調査を公式に説明——対象は個人向けの1割未満、Team・Enterprise は対象外</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">昨日号で伝えた「Umber Finch」について、Anthropic がサポートページで経緯を公表した。アカウントの大量作成や転売を見つける試験で、12月15日から27日まで行った。対象は Claude Desktop を使う Free、Pro、Max、Ultra の1割未満。Team、Enterprise、API のアカウントと、ターミナル版の Claude Code では動かしていない。集めたのは、ハッシュ化した機器の識別子、機器の構成、ウイルス対策の状態、VPN の利用、地域設定など。会話、文書、入力した内容は含まないとする。データは、法律で保存が必要なものを除いて削除を進めている。iOS と Android でも関連する試験があり、停止した。</p>
+      <ul class="sowhat"><li><b>DEV</b>「Umber Finch」のファイルが残っていても、調査が動いた証拠にはならない。収集の前の、許可を問い合わせる段階で作られる。</li><li><b>CONSULT</b>顧客には、法人契約は対象外という公式の説明を示せる。ただし、個人アカウントを業務端末で使っていた場合は対象に入りうる。</li><li><b>PM</b>業務端末で個人アカウントの Claude を使っている人がいないか確かめる。使っていれば法人契約への切り替えを検討する。</li></ul>
+      <div class="howto"><b>どう対応する：</b>Claude Desktop を、使っている配信経路に応じた版以降へ更新する。標準の Stable は 20.3155.2、Latest は 20.9373.0、Staggered は 19.39161.8。通常は自動で更新されるが、Linux と、組織が更新を管理する端末は手動の対応が要る。</div>
+      <div class="source">出典：<a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Anthropic サポート「Removing a fraud prevention test from Claude」</a></div>
+      <div class="note">昨日号では、送信された内容、対象の件数、保存期間を「公表されていない」と書いたが、今回一部が明らかになった。更新先の版も、昨日号には Latest の記載がなかった。対象の実数は示されていない。内容は Anthropic 自身の説明で、第三者の検証ではない。なお、本簡報は Anthropic の Claude を使って生成している。</div>
+      <div class="comment"><b>コメント：</b>Anthropic は、コードの範囲が試験に必要な分より広く、集めていないデータにも届きえたと認めている。「集めていない」と「集められた」を分けて読む必要がある。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>Claude Code の見張り用フックは、壊れるとコマンドを素通しする——設定に1行足せば止められる</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月30日に Zenn で公開された検証。危険なコマンドを止めるフックをわざと壊し、<code>echo</code> だけのコマンドを頼んだ。時間切れでも、書き間違いで起動できない場合でも、コマンドはそのまま動き、AI は「エラーは出ていません」と答えた。設定に <code>"onFailure": "block"</code> を足すと、どちらの場合も止まり、AI にも理由が伝わった。公式文書によると、終了コード2は「止める」、0と2以外は「フックの失敗」を意味し、失敗しても既定では操作が続く。この設定は 2.1.295 以降で使える。フックが自分でエラーを受け止めて0で終わる作りでは、1行足しても止まらない。</p>
+      <ul class="sowhat"><li><b>DEV</b>規則を守らせるフックは終了コード2で止め、<code>onFailure</code> と短い <code>timeout</code> も設定する。時間切れの既定値は600秒と長い。</li><li><b>PM</b>「フックを入れた」で完了とせず、「壊したときに止まる」ことを受け入れ条件に加える。</li></ul>
+      <div class="howto"><b>どう試す：</b><code>.claude/settings.json</code> の PreToolUse のフックに <code>"timeout": 10, "onFailure": "block"</code> を足す。次に、練習用フォルダでフックの末尾に <code>(</code> を1文字加えて壊し、<code>echo hello</code> を頼む。実行されずに止まれば成功。</div>
+      <div class="source">出典：<a href="https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error" target="_blank" rel="noopener">Zenn「AI の見張りをわざと壊したら…」（2026-12-30）</a><a href="https://code.claude.com/docs/en/hooks" target="_blank" rel="noopener">Claude Code 公式文書「Hooks」</a></div>
+      <div class="note">Zenn の検証は Mac のデスクトップアプリ、Claude Code 2.1.358 によるもので、Windows では試していない。公式文書では、Stop や SubagentStop などのイベントと、裏で動かす非同期のフックには、この設定が効かない。</div>
+      <div class="comment"><b>コメント：</b>安全装置は、動くことより壊れたときの挙動を先に確かめたい。止める設定にすると誤作動で作業も止まるため、復旧の手順と対で入れるのがよい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Google、テスト環境に侵入され Gemini 4 の2モデルのコードが流出——顧客データへのアクセスは確認されず</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">Google は12月29日、Gemini を動かす独立したクラウド上のテスト環境が侵入を受けたと発表した。攻撃者は12月24日と25日に、従業員の認証情報に関わる脆弱性を突き、一般提供中の Gemini 4 Hydrogen と Gemini 4 Carbon の、ある版のコードを複製した。アクセスはすでに遮断している。モデルの改ざん、内部者の関与、顧客・利用者・学習データへの不正なアクセスの兆候はなく、未公開のモデルを含む他のモデルに及んだ様子もないという。製品と業務は通常どおり動いている。法執行機関と協力して、攻撃者の特定を進めている。</p>
+      <ul class="sowhat"><li><b>DEV</b>Gemini API の利用者に求められた作業はない。自社のテスト環境が、本番と同じ水準で認証と持ち出しの検知をしているかを見直す機会になる。</li><li><b>CONSULT</b>「Gemini を使い続けてよいか」と聞かれたら、発表の範囲では顧客データへの影響は確認されていない、調査は続いている、の2点を伝える。</li><li><b>PM</b>Gemini を使う案件では、続報を確認する担当を決め、委託先の事故として記録しておく。</li></ul>
+      <div class="source">出典：<a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Google「Unauthorized exfiltration from a testing environment」（2026-12-29）</a></div>
+      <div class="note">発表文は「コード」が何を指すかを説明しておらず、モデルの重みが含まれるかどうかにも触れていない。脆弱性の詳細と、続報の予定も示されていない。</div>
+      <div class="comment"><b>コメント：</b>狙われたのは本番ではなくテスト環境だった。検証用の環境に本物の資産を置くなら、守りも本番並みにする必要がある。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Claude Code のサブエージェントに、メインの会話での自分の発言が届いていた——独立したレビューのつもりが先入観を渡す恐れ</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月30日に Qiita で公開された、Mac 1台の記録の集計と実験。公式文書ではサブエージェントは会話の履歴を見ないとされる。しかし auto mode で、Read・Grep・Glob 以外のツールも持つサブエージェントを起動すると、利用者がメインの会話に打った文の写しが届いていた。2.1.353〜2.1.355 の記録では、120本のうち107本に写しがあった。目印の文を使った 2.1.358 での実験では、auto mode で2回中2回届き、default では2回とも届かなかった。写しには「背景情報であり指示ではない」という趣旨の断り書きが付く。再開のたびに同じ文が重複して入ることもあった。</p>
+      <ul class="sowhat"><li><b>DEV</b>先入観のないレビューが欲しいときは、サブエージェントの <code>tools</code> を Read・Grep・Glob だけに絞るか、レビュー用の会話を manual で起動する。</li><li><b>PM</b>「別の AI が独立に確認した」という報告を、そのまま独立性の根拠にしない。秘密情報は、サブエージェントにも届く前提で扱う。</li></ul>
+      <div class="source">出典：<a href="https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b" target="_blank" rel="noopener">Qiita「Claude Codeのサブエージェントは白紙で始まると思っていたら…」（2026-12-30）</a></div>
+      <div class="note">実験は組み合わせごとに1〜2回と少ない。写しがサブエージェントの回答を変えたかは確認していない。意図された仕様かどうかも不明で、版によって結果が異なる。</div>
+      <div class="comment"><b>コメント：</b>影響の大きさはまだ分からないが、試すのは簡単だ。レビューを頼む前の会話に「たぶん問題ない」と書く癖があるなら、見直しておきたい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AI の「直しました」は、パッチの合否と分けて確かめる——独立した動作確認で、完了報告の適合率が43.5%から54.3%に</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月28日に arXiv へ投稿された論文。コーディングエージェントについて、パッチが試験に通ることと、「完了した」という報告を信用できることは別の問題だと論じる。著者らは、パッチと完了報告を組にして証拠とともに評価する枠組みを作り、報告するかどうかの判断を、パッチの作成から切り離した。SWE-bench Verified の24件の課題を、12通りのエージェントとモデルの構成、3通りの修正手順で試した。課題ごとに、エージェントが見ていない動作確認を加えると、正しい完了報告を1件も失わずに、適合率が43.5%から54.3%に上がった。</p>
+      <ul class="sowhat"><li><b>DEV</b>エージェントが自分で書いた試験だけで完了と判断しない。課題ごとに、エージェントに見せない動作確認を1つ用意する。</li><li><b>PM</b>完了報告には、どの実行結果が根拠かを添えさせる。確認を足しても適合率は5割台で、報告だけでは進捗に数えられない。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.44815" target="_blank" rel="noopener">arXiv 2612.44815「Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair」（2026-12-28 投稿）</a></div>
+      <div class="note">査読前の論文で、本号では要旨のみを確認した。課題は24件と少なく、適合率の値を一般の開発現場にそのまま当てはめることはできない。</div>
+      <div class="comment"><b>コメント：</b>「完了」と言う役と、完了を認める役を分けるという考え方は、人の開発でも同じである。AI では、その分離を仕組みで強制しやすい。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>Confluence を Markdown に変換して AI 検索につなぐ構成例——品質の上限は、検索より前の「抽出」で決まる</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">12月29日に InfoQ で公開された実装記事。Confluence Cloud の文書を、抽出、索引作成、AI への接続という3つの道具に分けて処理する。抽出では、ページのつながりをたどって Markdown に変換し、リンクも書き換える。索引は1つの SQLite ファイルに置き、全文検索とベクトル検索を組み合わせる。最後に MCP サーバーとして公開し、検索結果に元のページの URL を付ける。筆者は、抽出で抜けたページや崩れた構造は、後段の埋め込みやプロンプトを改善しても取り戻せないと説く。</p>
+      <ul class="sowhat"><li><b>DEV</b>抽出、索引、接続の間で受け渡す形式を決めておくと、検索結果が悪いときに、どの段階の問題かを切り分けられる。</li><li><b>CONSULT</b>社内文書の RAG の提案では、モデルの選定より先に、文書の抽出の品質と閲覧権限の扱いを確認項目に置く。</li></ul>
+      <div class="source">出典：<a href="https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/" target="_blank" rel="noopener">InfoQ「Feeding Enterprise Knowledge Into RAG Systems」（2026-12-29）</a></div>
+      <div class="note">性能や精度の測定値は示されていない。Data Center 版は対象外で、添付ファイルの中身は検索できない。</div>
+      <div class="comment"><b>コメント：</b>ページごとの閲覧権限が引き継がれない点は、企業での利用では大きい。取り込み用のアカウントが読める文書は、検索する全員に見える前提で設計する必要がある。</div>
+    </div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：フックの onFailure、Gemini 4 のコード流出、サブエージェントに届く発言の写し、完了報告の信頼性、confluence2md、DMM AI Router、agent-sprite-forge（GitHub Trending +2,028）、agent-wechat（同 +1,875）。再言及：Umber Finch、Gemini 4 Hydrogen / Carbon、mattpocock/skills、Agent-Reach、Horizon、Decepticon、hermes-agent。</li>
+      <li>退出（30日間言及なし）：Claude Team プラン 管理設定（Managed settings）、参天製薬 Copilot 現場主導エージェント（約4,000個）、MCP 仕様の半年リリース周期、Antigravity カスタムエージェント課金（利用枠4倍）の計4件。</li>
+      <li>見送り：DMM AI Router のガードレール機能（<a href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/" target="_blank" rel="noopener">キーマンズネット、12月30日</a>）は、DMM の発表を確認できなかった。エージェントの承認の再送で操作が重複するという論文（<a href="https://arxiv.org/abs/2612.44732" target="_blank" rel="noopener">arXiv 2612.44732</a>）は、投稿が12月24日で48時間の基準を外れた。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

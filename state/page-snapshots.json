@@ -30,7 +30,7 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-12-28T23:05:36.901216+00:00"
+  "checked": "2026-12-29T23:05:46.734114+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
@@ -62,7 +62,7 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-12-28T23:05:37.170669+00:00"
+  "checked": "2026-12-29T23:05:46.942071+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
@@ -278,7 +278,7 @@
    "https://docs.anthropic.com/docs/en/about-claude/pricing",
    "https://docs.anthropic.com/docs/en/release-notes/overview.md"
   ],
-  "checked": "2026-12-28T23:05:37.832422+00:00"
+  "checked": "2026-12-29T23:05:47.432444+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -333,7 +333,6 @@
    "https://developers.openai.com/api/docs/guides/prompt-generation",
    "https://developers.openai.com/api/docs/guides/frontend-prompt",
    "https://developers.openai.com/api/docs/guides/reasoning",
-   "https://developers.openai.com/api/docs/guides/reasoning-best-practices",
    "https://developers.openai.com/api/docs/guides/images-vision",
    "https://developers.openai.com/api/docs/guides/image-cost-calculator",
    "https://developers.openai.com/api/docs/guides/image-generation",
@@ -654,11 +653,12 @@
    "https://developers.openai.com/training/walkthroughs",
    "https://developers.openai.com/training/roles/at-work",
    "https://developers.openai.com/training/api",
+   "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
    "https://developers.openai.com/blog/webmcp-with-dots",
    "https://developers.openai.com/blog/building-afterlight-with-astra",
    "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
    "https://developers.openai.com/blog/production-monitoring-with-codex",
-   "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+   "https://developers.openai.com/blog/topic/audio-codex",
    "https://developers.openai.com/blog/topic/life-sciences",
    "https://developers.openai.com/cookbook/topic/sign-in-with-chatgpt",
    "https://developers.openai.com/cookbook/topic/optimization",
@@ -761,7 +761,7 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-12-28T23:05:38.258173+00:00"
+  "checked": "2026-12-29T23:05:47.745069+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
@@ -782,11 +782,11 @@
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-12-28T23:05:38.515045+00:00"
+  "checked": "2026-12-29T23:05:47.946037+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-12-28T23:05:39.255369+00:00"
+  "checked": "2026-12-29T23:05:48.428243+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -1001,7 +1001,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-12-28T23:05:39.665711+00:00"
+  "checked": "2026-12-29T23:05:48.720797+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -1092,7 +1092,7 @@
    "https://www.ppc.go.jp/enquete/enquete",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-12-28T23:05:41.063845+00:00"
+  "checked": "2026-12-29T23:05:50.264157+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
@@ -1181,7 +1181,7 @@
    "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000309.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-12-28T23:05:42.020008+00:00"
+  "checked": "2026-12-29T23:05:51.198479+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1245,7 +1245,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-12-28T23:05:42.895250+00:00"
+  "checked": "2026-12-29T23:05:51.714941+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1508,7 +1508,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-12-28T23:05:43.317940+00:00"
+  "checked": "2026-12-29T23:05:52.057356+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1582,7 +1582,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-12-28T23:05:43.945976+00:00"
+  "checked": "2026-12-29T23:05:52.333547+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1596,7 +1596,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-12-28T23:05:44.165354+00:00"
+  "checked": "2026-12-29T23:05:53.032765+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1688,7 +1688,7 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-12-28T23:05:44.631782+00:00"
+  "checked": "2026-12-29T23:05:53.419822+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
@@ -2247,7 +2247,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-12-28T23:05:45.963470+00:00"
+  "checked": "2026-12-29T23:05:55.327540+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2355,11 +2355,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-12-28T23:05:46.422132+00:00"
+  "checked": "2026-12-29T23:05:55.918781+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-12-28T23:05:46.561952+00:00"
+  "checked": "2026-12-29T23:05:56.050237+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2439,11 +2439,11 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-12-28T23:05:46.765918+00:00"
+  "checked": "2026-12-29T23:05:56.223030+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-12-28T23:05:46.934914+00:00"
+  "checked": "2026-12-29T23:05:56.369551+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
@@ -2478,7 +2478,7 @@
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-12-28T23:05:47.229660+00:00"
+  "checked": "2026-12-29T23:05:56.641896+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2498,7 +2498,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-12-28T23:05:47.699564+00:00"
+  "checked": "2026-12-29T23:05:56.831788+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2524,6 +2524,6 @@
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-12-28T23:05:47.930555+00:00"
+  "checked": "2026-12-29T23:05:57.245496+00:00"
  }
 }
