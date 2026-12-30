@@ -2577,8 +2577,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-06",
-   "mentions": 13,
+   "last_seen": "2026-12-31",
+   "mentions": 14,
    "sources": [
     "https://github.com/trending"
    ],
@@ -2644,8 +2644,8 @@
    "kind": "repo",
    "status": "watching",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-19",
-   "mentions": 16,
+   "last_seen": "2026-12-31",
+   "mentions": 17,
    "sources": [
     "https://github.com/trending",
     "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
@@ -3156,8 +3156,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04",
-   "mentions": 6,
+   "last_seen": "2026-12-31",
+   "mentions": 7,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3437,7 +3437,7 @@
   {
    "name": "Grok Build（旧 Cursor）",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "mentions": 1,
@@ -3449,7 +3449,7 @@
   {
    "name": "Copilot コードレビュー複数モデル合議",
    "kind": "method",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "mentions": 1,
@@ -3461,7 +3461,7 @@
   {
    "name": "AWS Quick Docs/Sheets/Slides",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "mentions": 1,
@@ -3473,7 +3473,7 @@
   {
    "name": "Obsidian 公式コネクター（obsidian-skills）",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "mentions": 1,
@@ -3682,16 +3682,18 @@
    "kind": "policy",
    "status": "watching",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "mentions": 2,
+   "last_seen": "2026-12-31",
+   "mentions": 3,
    "sources": [
     "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
     "https://openai.com/index/joint-statement-post-quantum-cryptography/",
     "https://aws.amazon.com/jp/blogs/news/accelerating-the-adoption-of-post-quantum-cryptography/",
     "https://www.thoughtworks.com/insights/blog/security/anthropic-cryptography-papers-breakthrough-panic",
     "https://www.anthropic.com/news/joint-statement-cryptography",
-    "https://openai.com/index/joint-statement-recent-advances-cryptography"
-   ]
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+   ],
+   "note": "12-30 の続報で対象方式を名指し（DSA、旧DH、ペアリング、P-256/Ed25519 等）"
   },
   {
    "name": "Gemini 会話途中のシステム指示（system_input）",
@@ -3850,8 +3852,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-30",
-   "mentions": 9,
+   "last_seen": "2026-12-31",
+   "mentions": 10,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -4549,8 +4551,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-30",
-   "mentions": 4,
+   "last_seen": "2026-12-31",
+   "mentions": 5,
    "sources": [
     "https://github.com/trending",
     "https://github.com/NousResearch/hermes-agent"
@@ -4747,8 +4749,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-30",
-   "mentions": 5,
+   "last_seen": "2026-12-31",
+   "mentions": 6,
    "sources": [
     "https://github.com/trending",
     "https://github.com/BitterSecurity/Decepticon"
@@ -5789,10 +5791,11 @@
    "kind": "method",
    "status": "candidate",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "mentions": 1,
+   "last_seen": "2026-12-31",
+   "mentions": 2,
    "sources": [
-    "https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error"
+    "https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error",
+    "https://zenn.dev/cruizlab/articles/c9c99b22e92d41"
    ],
    "note": "Claude Code 2.1.295 以降。公式文書で確認"
   },
@@ -5801,10 +5804,11 @@
    "kind": "incident",
    "status": "candidate",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "mentions": 1,
+   "last_seen": "2026-12-31",
+   "mentions": 2,
    "sources": [
-    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://simonwillison.net/2026/Dec/30/helen-toner/"
    ],
    "note": "12/24〜25 に侵入、12/29 公表"
   },
@@ -5861,10 +5865,11 @@
    "kind": "dev-tool",
    "status": "candidate",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "mentions": 1,
+   "last_seen": "2026-12-31",
+   "mentions": 2,
    "sources": [
-    "https://github.com/0x0funky/agent-sprite-forge"
+    "https://github.com/0x0funky/agent-sprite-forge",
+    "https://github.com/trending"
    ],
    "note": "GitHub Trending +2,028"
   },
@@ -5873,12 +5878,110 @@
    "kind": "dev-tool",
    "status": "candidate",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "mentions": 1,
+   "last_seen": "2026-12-31",
+   "mentions": 2,
    "sources": [
-    "https://github.com/thisnick/agent-wechat"
+    "https://github.com/thisnick/agent-wechat",
+    "https://github.com/trending"
    ],
    "note": "GitHub Trending +1,875"
+  },
+  {
+   "name": "REVIEW.md（レビュー規則）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/kompiro/articles/agent-verification"
+   ],
+   "note": "規則あり 9/9、なし 0/9"
+  },
+  {
+   "name": "中断したツール実行の報告（HarnessCheck）",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.46686"
+   ],
+   "note": "226場面中144で不備"
+  },
+  {
+   "name": "エージェント変更の逐次判定（単発比較の誤り）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.45641"
+   ],
+   "note": "効果なしの変更の52〜73%を誤判定"
+  },
+  {
+   "name": "説明型のプロンプトインジェクション",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/cruizlab/articles/c9c99b22e92d41"
+   ],
+   "note": "命令 0/30、説明 27/30"
+  },
+  {
+   "name": "要件の未決事項（DClar-Bench）",
+   "kind": "concept",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.46079"
+   ],
+   "note": "前例があると質問を省く"
+  },
+  {
+   "name": "MOBIUS-1 Flash",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://vllm-sr.ai/blog/mobius-1-flash",
+    "https://zenn.dev/shibatamago_dev/articles/mobius-1-flash-hands-on"
+   ],
+   "note": "9B の決定モデル、Apache-2.0"
+  },
+  {
+   "name": "Cloto-dev/CPersona",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/Cloto-dev/CPersona"
+   ],
+   "note": "MCP の長期記憶、SQLite 1ファイル"
+  },
+  {
+   "name": "yushui2022/Moltskin-Browser",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/yushui2022/Moltskin-Browser"
+   ],
+   "note": "GitHub Trending +600"
   }
  ]
 }

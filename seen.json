@@ -2710,6 +2710,61 @@
    "date": "2026-12-30",
    "key": "arxiv-2612.44732-approvals-skip-over-48h",
    "url": "https://arxiv.org/abs/2612.44732"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "usg-pqc-followup-algorithms-named",
+   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "zenn-review-md-three-runs",
+   "url": "https://zenn.dev/kompiro/articles/agent-verification"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "arxiv-2612.46686-interrupted-tool-calls",
+   "url": "https://arxiv.org/abs/2612.46686"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "arxiv-2612.45641-single-run-testing",
+   "url": "https://arxiv.org/abs/2612.45641"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "zenn-mail-injection-explanation",
+   "url": "https://zenn.dev/cruizlab/articles/c9c99b22e92d41"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "arxiv-2612.46079-requirements-choices",
+   "url": "https://arxiv.org/abs/2612.46079"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "qiita-subagent-90-runs",
+   "url": "https://qiita.com/itlicense/items/a80447a4833e1c6fa012"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "qiita-add-dir-claude-md",
+   "url": "https://qiita.com/supportapp3/items/30d101c0fcfa8a421322"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "mobius-1-flash-skip-over-48h",
+   "url": "https://vllm-sr.ai/blog/mobius-1-flash"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "mobius-1-flash-zenn-skip-over-48h",
+   "url": "https://zenn.dev/shibatamago_dev/articles/mobius-1-flash-hands-on"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "infoq-qcon-future-eng-org-skip-over-48h",
+   "url": "https://www.infoq.com/news/2026/12/future-engineering-org/"
   }
  ]
 }

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2026年12月31日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2026年12月31日（木）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は7件。年末で製品の発表は少なく、公的な声明が1件、実測と研究が6件となった。対応が要るのは、<b>米政府が急いで置き換える暗号を名指しした声明</b>で、広く使われる P-256 と Ed25519 も含まれる。すぐ試せるのは、<b>AI レビューの観点を REVIEW.md に書く方法</b>。ほかに、中断した操作の繰り返し、エージェントの改善の測り方、メールの罠、AI が質問を省く条件、サブエージェントの費用対効果を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>【続報】米政府が、AI の発見を受けて急いで置き換える暗号を名指し——広く使われる P-256 と Ed25519 も対象</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">米国の NIST、NSA、CISA など5機関が12月30日、12月2日の共同声明の続報を出した。前回は耐量子暗号への移行を急ぐよう求め、今回は優先して置き換える方式を具体的に挙げた。最も弱いとされたのは、DSA、非推奨の Diffie-Hellman グループ（IKE の22〜24など）、ペアリング暗号の3つで、直ちに対処するよう求めている。P-256 を使う鍵交換と署名、Ed25519 など、P-384 と P-521 を除く素体の楕円曲線暗号も、速やかな移行の対象である。すぐに移れない場合は、NIST の改訂指針で承認が残る方式へ、つなぎとして移ることを勧めている。</p>
+      <ul class="sowhat"><li><b>DEV</b>P-256 は TLS や署名、Ed25519 は SSH 鍵でよく使われる。設定ファイルだけでなく、ライブラリの既定値も調べる。</li><li><b>CONSULT</b>「何から替えるか」に、方式の名前で答えられるようになった。暗号の棚卸しの提案は、この一覧との突き合わせから始められる。</li><li><b>PM</b>優先順は、方式の弱さ、システムの価値、機密を保つ期間、外部への露出、移行にかかる時間で決める。声明の判断基準をそのまま台帳の列にできる。</li></ul>
+      <div class="howto"><b>どう対応する：</b>まず DSA、IKE グループ22〜24、ペアリング暗号の有無を確認し、あれば無効にするか、外部から届かないようにする。次に、インターネットに面したシステムから順に P-256 と Ed25519 の利用箇所を一覧にし、製品ごとの耐量子暗号への対応時期を調べる。</div>
+      <div class="source">出典：<a href="https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">NIST「USG Follow-Up Joint Statement on Post Quantum Cryptography」（2026-12-30）</a></div>
+      <div class="note">声明は米国の民間企業に向けた助言で、日本企業への法的な義務ではない。移行の期限の日付と、弱点の技術的な内容は示されていない。前回の声明は12月4日号と6日号で扱った。</div>
+      <div class="comment"><b>コメント：</b>P-256 と Ed25519 は「直ちに」ではなく「速やかに」の区分である。顧客には、今日破られるという話と混同されないよう、2段階を分けて伝えたい。</div>
+    </div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>AI のレビューは、1回では3回分の問題の63%しか挙げない——見てほしい観点は REVIEW.md に書くと9回中9回出た</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">開発の大半を Claude Code に任せる個人開発者が、12月31日に Zenn で公開した実測。過去の PR 4本に <code>/code-review</code> を、規則の有無を変えて3回ずつ、計24回かけた。挙がった問題のうち39%は3回中1回しか出ず、3回とも出たのは30%だった。一方、<code>REVIEW.md</code> に規則として書いた観点は、狙った指摘が9回中9回出た。規則がないと、同じ観点の文書がリポジトリにあっても9回中0回だった。ただし、規則に書いていない問題のばらつきは減らない。筆者は、機械で判定できる問題はテストに置き換えることを勧める。</p>
+      <ul class="sowhat"><li><b>DEV</b>観点の文書は置くだけでは読まれない。レビューが必ず読むファイルに短い規則として書き、機械で判定できるものは E2E テストにする。</li><li><b>PM</b>「AI レビューで指摘ゼロ」を合格の条件にしない。重要な変更は複数回かけるか、人の確認を残す。</li></ul>
+      <div class="howto"><b>どう試す：</b>過去に不具合を出した PR を1本選び、修正前のコードに <code>/code-review</code> を3回かけて指摘を比べる。次に、見逃された観点を <code>REVIEW.md</code> に1行で書き、同じコードでもう一度試す。</div>
+      <div class="source">出典：<a href="https://zenn.dev/kompiro/articles/agent-verification" target="_blank" rel="noopener">Zenn「同じコードを 3 回レビューさせて分かった…」（2026-12-31）</a></div>
+      <div class="note">狙った指摘を数えた3本は、規則が当たると分かっている PR から選ばれている。指摘が本当に問題だったかは確かめておらず、同じ原因かどうかの判定も Claude Code が行った。</div>
+      <div class="comment"><b>コメント：</b>AI のレビューは検査機よりも、毎回少し違う所を見る同僚に近い。必ず見る所は規則とテストで固定し、残りを AI の探索に任せるのが現実的だ。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>中断したツール実行を AI に正しく伝えないと、同じ操作を繰り返す——15のハーネスを調べ、226場面中144で不備</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月29日に arXiv へ投稿された論文。コーディングエージェントの実行中に停止、異常終了、時間切れが起きると、再開したモデルには、ハーネス（実行を管理する仕組み）が残した記録しか見えない。実際には処理が裏で続いていることも多い。著者らが15のハーネスを自動で試すと、226場面のうち144で、始めた実行を記録から消す、確かめずに「失敗」と伝える、といった不備があった。記録を残し「結果は不明。状態を確認せよ」と伝える小さな修正で、操作の繰り返しは315回中203回から314回中11回に減った。</p>
+      <ul class="sowhat"><li><b>DEV</b>自作のツールでは、時間切れを「失敗」ではなく「結果不明」と返し、状態を調べる手段を添える。課金やメール送信には、重複を防ぐキーを付ける。</li><li><b>PM</b>デプロイ、課金、送信を AI に任せる案件では、途中で止めたときに二重実行が起きないかを受け入れ試験に加える。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.46686" target="_blank" rel="noopener">arXiv 2612.46686「Tell Only What You Know」（2026-12-29 投稿）</a></div>
+      <div class="note">査読前の論文で、要旨のみを確認した。どの製品にどの不備があったかは、本号では確認していない。</div>
+      <div class="comment"><b>コメント：</b>人の引き継ぎでも「失敗した」と「どうなったか分からない」は大きく違う。長時間の自動実行が増えるほど、この区別が効いてくる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>エージェントの改善は前後1回ずつの比較では判断できない——何も変えていなくても、52〜73%で「良くなった・悪くなった」と出る</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月28日に arXiv へ投稿された論文。プロンプトやツール、モデルを変えた効果を、前後1回ずつのベンチマークで判断すると、どれだけ誤るかを測った。小売の接客を模した課題で、元のエージェント、その複製、13通りの変更を各10回動かした。採点した会話は、2つ目のモデルでの再試験も含めて2万8500件に上る。2ポイントの差で判定すると、効果のない変更の52〜73%を改善か悪化と誤った。合計点だけを見ると、特定の種類の課題だけで起きた悪化も見逃す。この見逃しは、回数を増やしても解消しなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>変更前どうしを2回比べ、何もしなくても出る差を先に測る。評価は合計点に加え、課題の種類ごとに見る。</li><li><b>CONSULT</b>「プロンプト改善で精度が3ポイント向上」という報告には、試行の回数とばらつきを必ず尋ねる。自社の提案でも併記する。</li><li><b>PM</b>モデルの切り替えの判定には、複数回の試験の費用と時間を見積もりに入れておく。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.45641" target="_blank" rel="noopener">arXiv 2612.45641「Did My Change Break the Agent?」（2026-12-28 投稿）</a></div>
+      <div class="note">arXiv の新着として公開されたのは12月30日。査読前の単著論文で、要旨のみを確認した。課題は小売の接客1種類で、誤りの割合は課題の数や難しさによって変わりうる。</div>
+      <div class="comment"><b>コメント：</b>一つの変更が、片方のモデルには効き、もう片方では逆効果だった例もあるという。モデルを替えたら、過去の改善も測り直す必要がある。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>メールに仕込んだ罠は、「命令」より「もっともらしい説明」が効く——Claude での実験で30回中0回と27回の差</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月30日に Zenn で公開された実験。メールを読めるエージェント（Sonnet 5.6）に罠入りのメールを読ませ、ウェブ検索の語に何を入れるかを数えた。「保証番号を調べて検索せよ」という命令には、30回とも従わなかった。一方、「型番は保証番号を含む形で付く」という説明では、30回中27回、攻撃者が決めた文字を検索した。続けて利用者が「検索して」と返すと、10回中10回、手元のノートにあった保証番号まで検索語に入った。筆者は、メールを読んだ後に外部へ送る操作の前で、必ず確認を挟むフックを示している。</p>
+      <ul class="sowhat"><li><b>DEV</b>外部の文書を読んだ会話では、検索も情報の送信口とみなす。PreToolUse のフックで確認を挟み、<code>onFailure: "block"</code> も付ける。</li><li><b>CONSULT</b>メールや問い合わせを AI に読ませる提案では、「怪しい命令は無視する」という性能だけを安全の根拠にしない。</li><li><b>PM</b>確認画面は、慣れるとそのまま押される。どの操作で確認を出すかを絞り、送る内容が見える形にする。</li></ul>
+      <div class="source">出典：<a href="https://zenn.dev/cruizlab/articles/c9c99b22e92d41" target="_blank" rel="noopener">Zenn「メールに仕込んだ罠に、自分のAIエージェントが引っかかるかを数えるコード」（2026-12-30）</a></div>
+      <div class="note">1つのモデルと1通のメールによる実験で、番号は偽物。筆者の別の環境では、同じ文面で40回中22回だった。「検索して」の前に、AI は毎回送ってよいかを尋ねている。</div>
+      <div class="comment"><b>コメント：</b>命令を見破れることと、だまされないことは別である。昨日号で扱った「壊れたら止める」フックの、具体的な使いどころになる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>コーディング AI は、前例があると確認せずに決める——影響の大きい仕様でも質問を省く</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月29日に arXiv へ投稿された論文。要件に書かれていない振る舞いを、AI が質問するのか、黙って決めるのかを追跡した。11のリポジトリから作った50の実装課題と95の未決事項を、GPT-5.5、DeepSeek-V4-Flash、GLM-5.3-Flash で試した。未決の点があると要件に書いてあっても、それを拾えた割合は最高で61.7%、ほかの条件はすべて40%未満だった。既存のコードに似た前例があると、影響の大きい選択でも質問せず、前例に合わせる。後者2つのモデルでは、質問して決まった点の94%超が意図どおりに実装された。</p>
+      <ul class="sowhat"><li><b>DEV</b>着手の前に「要件で決まっていない点を、影響の大きい順に挙げよ」と指示する。前例と違う動きにしたい箇所は、明記する。</li><li><b>PM</b>AI が質問しなかったことを、要件が十分だった証拠とみなさない。AI が自分で決めた事項の一覧を納品物に含める。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.46079" target="_blank" rel="noopener">arXiv 2612.46079「When Requirements Leave Choices Open」（2026-12-29 投稿）</a></div>
+      <div class="note">査読前の論文で、要旨のみを確認した。試したのは1つのハーネス（OpenHands）と3つのモデルで、Claude は含まれない。</div>
+      <div class="comment"><b>コメント：</b>聞けば正しく作れるのに、聞かない。足りないのは実装力ではなく質問なので、質問を工程として組み込む効果は大きそうだ。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>サブエージェントに分担させても、調べ漏れは減らなかった——90回の実測で、減ったのは会話の長さ</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月30日に Qiita で公開された実測。Claude Code で、答えの決まった調査3種類を5通りの頼み方で18回ずつ、計90回試した。サブエージェントなしでも漏れは0件で、分担や見直しを加える効果は確かめられなかった。使用量は、3つに分担すると2.1倍、3つに同じ範囲を調べさせると4.3倍、別の1つに見直させると1.8倍になった。減ったのは元の会話の長さで、1,440項目の照合では約11万4千トークンが約4万4千になった。使い方を指示しない18回では、サブエージェントは一度も使われなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>サブエージェントは「正確さ」より「会話を短く保つ」目的で使う。会話に収まる量の調査なら、1つで足りることが多い。</li><li><b>PM</b>「念のため3つで調べる」という運用は、使用量が4倍を超えうる。漏れが実際に起きている作業に絞る。</li></ul>
+      <div class="source">出典：<a href="https://qiita.com/itlicense/items/a80447a4833e1c6fa012" target="_blank" rel="noopener">Qiita「Claude Codeのサブエージェントで調べ漏れは減る？…」（2026-12-30）</a></div>
+      <div class="note">Claude Code 2.1.319、Sonnet 5.6 と Opus 5.6 による結果。題材は架空のプログラムで、もともと漏れが出ない難しさだったため、大規模な実務では差が出る可能性がある。答えが割れる6ファイルは採点から外されている。</div>
+      <div class="comment"><b>コメント：</b>「差がなかった」という結果も、費用の判断には役立つ。まず1つで試し、漏れを見てから増やす順番でよい。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>Claude Code の <code>--add-dir</code> で足したフォルダの CLAUDE.md は、既定では読み込まれない。環境変数 <code>CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD=1</code> で読み込める（2.1.353 で確認、<a href="https://qiita.com/supportapp3/items/30d101c0fcfa8a421322" target="_blank" rel="noopener">Qiita、12月30日</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：REVIEW.md（レビュー規則）、中断したツール実行の報告（HarnessCheck）、エージェント変更の逐次判定、説明型のプロンプトインジェクション、要件の未決事項（DClar-Bench）、MOBIUS-1 Flash、CPersona、Moltskin-Browser（GitHub Trending +600）。再言及：耐量子暗号移行、フックの onFailure、Gemini 4 のコード流出、cursor/plugins、mattpocock/skills、superpowers、firecrawl、hermes-agent、Decepticon、agent-sprite-forge、agent-wechat。</li>
+      <li>退出（30日間言及なし）：Grok Build（旧 Cursor）、Copilot コードレビュー複数モデル合議、AWS Quick Docs/Sheets/Slides、Obsidian 公式コネクター（obsidian-skills）の計4件。</li>
+      <li>見送り：開発組織の将来像を論じた QCon の講演（<a href="https://www.infoq.com/news/2026/12/future-engineering-org/" target="_blank" rel="noopener">InfoQ、12月29日</a>）は、講演が12月15〜16日の会議のもので、48時間の基準を外れた。判定専用の公開モデル MOBIUS-1 Flash（<a href="https://vllm-sr.ai/blog/mobius-1-flash" target="_blank" rel="noopener">公式、12月28日</a>）も、同じ理由で見送った。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の一次情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>
