@@ -2765,6 +2765,76 @@
    "date": "2026-12-31",
    "key": "infoq-qcon-future-eng-org-skip-over-48h",
    "url": "https://www.infoq.com/news/2026/12/future-engineering-org/"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "chatgpt-desktop-turn-diff-upload",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "claude-desktop-sift-chat-titles",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "thoughtworks-open-weight-sprint",
+   "url": "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "aws-jp-human-llm-boundaries",
+   "url": "https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper/"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "arxiv-2612.44328-human-llm-boundaries",
+   "url": "https://arxiv.org/abs/2612.44328"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "arxiv-2612.47438-signoffbench",
+   "url": "https://arxiv.org/abs/2612.47438"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "zenn-ai-review-until-pass-11",
+   "url": "https://zenn.dev/autoenglab/articles/ai-review-until-pass"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "arxiv-2612.48035-shrug-in-log",
+   "url": "https://arxiv.org/abs/2612.48035"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "zenn-hook-replay-false-positives",
+   "url": "https://zenn.dev/yukichi1995/articles/hook-false-positives"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "mooncrack-skip-over-48h",
+   "url": "https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "mooncrack-infoq-skip-over-48h",
+   "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "atif-v2-skip-over-48h",
+   "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "paypal-chargehound-skip-no-primary-date",
+   "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/"
+  },
+  {
+   "date": "2027-01-01",
+   "key": "arxiv-2612.47484-skip-over-48h",
+   "url": "https://arxiv.org/abs/2612.47484"
   }
  ]
 }

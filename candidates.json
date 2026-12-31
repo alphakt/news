@@ -126,8 +126,8 @@
    "kind": "process",
    "status": "watching",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
-   "mentions": 39,
+   "last_seen": "2027-01-01",
+   "mentions": 40,
    "sources": [
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
     "https://zenn.dev/kuu_dqx/books/tests-that-test-nothing",
@@ -167,7 +167,8 @@
     "https://arxiv.org/abs/2612.36207",
     "https://www.infoq.com/news/2026/12/databricks-software-factory/",
     "https://zenn.dev/kensaurus/articles/d9d2201ea93f0e",
-    "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game"
+    "https://zenn.dev/localai_lab/articles/ai-review-chain-browser-game",
+    "https://zenn.dev/autoenglab/articles/ai-review-until-pass"
    ],
    "note": "AI が書き人が審査する体制のレビュー基準・門番・ツール。対照: AI レビューボット、Claude Code Review 等"
   },
@@ -808,14 +809,15 @@
    "kind": "threat",
    "status": "watching",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-23",
-   "mentions": 6,
+   "last_seen": "2027-01-01",
+   "mentions": 7,
    "sources": [
     "https://gmo-cybersecurity.com/blog/20261019/",
     "https://aws.amazon.com/jp/blogs/news/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
     "https://dev.classmethod.jp/articles/cognito-self-signup-agentic-attack/",
     "https://aws.amazon.com/jp/blogs/news/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
-    "https://xtech.nikkei.com/atcl/nxt/column/18/00676/121300242/"
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00676/121300242/",
+    "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/"
    ],
    "note": "国内約20社を標的、8社が漏えい公表。CrowdStrike が韓国金融機関での使用を報道。2026-11-17 TechCrunch が FBI の注意喚起を報道（未検証）"
   },
@@ -1006,15 +1008,16 @@
    "kind": "agent-product",
    "status": "candidate",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-22",
-   "mentions": 6,
+   "last_seen": "2027-01-01",
+   "mentions": 7,
    "sources": [
     "https://claude.com/product/claude-duet",
     "https://1password.com/blog/1password-for-ai-agents",
     "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
     "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
     "https://zenn.dev/hrn_dev_work/articles/claude-duet-proactive-agent-meeting",
-    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://zenn.dev/autoenglab/articles/ai-review-until-pass"
    ],
    "note": "常時稼働の個人エージェント。米国 Pro/Max のウェイトリスト。対照: WorkBuddy 等 / 11/26 日本含む米国外に招待拡大（ITmedia、一次未確認）で再浮上。"
   },
@@ -1593,7 +1596,7 @@
   {
    "name": "Kiro credit pooling",
    "kind": "agent-infra",
-   "status": "watching",
+   "status": "retired",
    "first_seen": "2026-11-06",
    "last_seen": "2026-12-02",
    "mentions": 2,
@@ -1624,7 +1627,7 @@
   {
    "name": "Kiro Crew Bot",
    "kind": "agent-infra",
-   "status": "watching",
+   "status": "retired",
    "first_seen": "2026-11-07",
    "last_seen": "2026-12-02",
    "mentions": 2,
@@ -3156,8 +3159,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
-   "mentions": 7,
+   "last_seen": "2027-01-01",
+   "mentions": 8,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3498,7 +3501,7 @@
   {
    "name": "Kiro Governance Language (KGL)",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3510,7 +3513,7 @@
   {
    "name": "共有 Kiro Crew",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3522,7 +3525,7 @@
   {
    "name": "Strands Factory",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3534,7 +3537,7 @@
   {
    "name": "AWS Project C2",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3546,7 +3549,7 @@
   {
    "name": "AWS Assurance",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3558,7 +3561,7 @@
   {
    "name": "清水建設 Copilot Studio 内製（伴走支援）",
    "kind": "case",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3570,7 +3573,7 @@
   {
    "name": "Vibe-coded プロジェクトのテスト有無（arXiv 2611.38347）",
    "kind": "concept",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3582,7 +3585,7 @@
   {
    "name": "GPT-6 Cyber on Bedrock",
    "kind": "product",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
    "mentions": 1,
@@ -3852,8 +3855,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-31",
-   "mentions": 10,
+   "last_seen": "2027-01-01",
+   "mentions": 11,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -4665,8 +4668,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "mentions": 1,
+   "last_seen": "2027-01-01",
+   "mentions": 2,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5731,10 +5734,11 @@
    "kind": "practice",
    "status": "candidate",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "mentions": 1,
+   "last_seen": "2027-01-01",
+   "mentions": 2,
    "sources": [
-    "https://zenn.dev/kojisumiyoshi/articles/ai-review-loop-when-to-stop"
+    "https://zenn.dev/kojisumiyoshi/articles/ai-review-loop-when-to-stop",
+    "https://zenn.dev/autoenglab/articles/ai-review-until-pass"
    ],
    "note": "3巡で終わらなければ流れを見直す"
   },
@@ -5865,8 +5869,8 @@
    "kind": "dev-tool",
    "status": "candidate",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
-   "mentions": 2,
+   "last_seen": "2027-01-01",
+   "mentions": 3,
    "sources": [
     "https://github.com/0x0funky/agent-sprite-forge",
     "https://github.com/trending"
@@ -5939,10 +5943,11 @@
    "kind": "concept",
    "status": "candidate",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
-   "mentions": 1,
+   "last_seen": "2027-01-01",
+   "mentions": 2,
    "sources": [
-    "https://arxiv.org/abs/2612.46079"
+    "https://arxiv.org/abs/2612.46079",
+    "https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper/"
    ],
    "note": "前例があると質問を省く"
   },
@@ -5982,6 +5987,138 @@
     "https://github.com/yushui2022/Moltskin-Browser"
    ],
    "note": "GitHub Trending +600"
+  },
+  {
+   "name": "ChatGPT Desktop の差分送信（codex_turn_diff_event）",
+   "kind": "incident",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+   ],
+   "note": "OpenAI が不具合と認め停止"
+  },
+  {
+   "name": "Claude Desktop の Sift 送信",
+   "kind": "incident",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+   ],
+   "note": "会話の題名。委託先への提供"
+  },
+  {
+   "name": "公開モデルへの全面切り替え（Thoughtworks）",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://www.thoughtworks.com/insights/articles/open_weight_AI_models_in_software_delivery"
+   ],
+   "note": "利用制限時の代替"
+  },
+  {
+   "name": "技術適合と意図適合の分離（AWS ジャパン）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper/"
+   ],
+   "note": "仕様の未決を何で埋めるか"
+  },
+  {
+   "name": "承認依頼の文面（SignoffBench）",
+   "kind": "method",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.47438"
+   ],
+   "note": "影響・適合・根拠の3欄"
+  },
+  {
+   "name": "ログの一言が与える影響（A Shrug in the Log）",
+   "kind": "research",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.48035"
+   ],
+   "note": "投げやりな言葉で確認省略が増える"
+  },
+  {
+   "name": "フック変更の過去ログ再生",
+   "kind": "practice",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://zenn.dev/yukichi1995/articles/hook-false-positives"
+   ],
+   "note": "判定が変わったものだけ読む"
+  },
+  {
+   "name": "Mooncrack（LiteLLM／MCP 狙い）",
+   "kind": "security",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft"
+   ],
+   "note": "一次は12/17"
+  },
+  {
+   "name": "ATIF v2.0（エージェント実行記録の共通形式）",
+   "kind": "standard",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/"
+   ],
+   "note": "Google×Harbor、発表12/18"
+  },
+  {
+   "name": "opendatalab/MinerU",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/opendatalab/MinerU"
+   ],
+   "note": "GitHub Trending +971"
+  },
+  {
+   "name": "bytedance/deer-flow",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/bytedance/deer-flow"
+   ],
+   "note": "GitHub Trending +403"
   }
  ]
 }
