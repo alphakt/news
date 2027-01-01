@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI最新動向簡報 2027年1月2日</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f4f6f9; color: #1a1f2e; line-height: 1.8; padding: 0 0 60px; font-size: 17px;
+  }
+  .header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #4338ca 60%, #6d28d9 100%);
+    color: #fff; padding: 44px 24px 36px; text-align: center;
+    box-shadow: 0 4px 18px rgba(30,58,138,0.25);
+  }
+  .header h1 { font-size: 28px; letter-spacing: 1px; margin-bottom: 8px; }
+  .header p { font-size: 15px; opacity: 0.92; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px; }
+  .backlink { display: inline-block; margin: 24px 0 6px; font-size: 14px; color: #4338ca; text-decoration: none; font-weight: 700; }
+  .backlink:hover { text-decoration: underline; }
+  .intro {
+    background: #fff; border-radius: 12px; padding: 20px 26px; margin: 16px 0 26px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 5px solid #4338ca; font-size: 15px; color: #374151;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 26px 28px; margin-bottom: 22px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06); border-left: 8px solid #9ca3af;
+  }
+  .card.high { border-left-color: #dc2626; }
+  .card.mid  { border-left-color: #d97706; }
+  .card.low  { border-left-color: #2563a3; }
+  .badge {
+    display: inline-block; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px;
+    margin-bottom: 12px; letter-spacing: 1px;
+  }
+  .badge.high { background: #fee2e2; color: #b91c1c; }
+  .badge.mid  { background: #fef3c7; color: #b45309; }
+  .badge.low  { background: #dbeafe; color: #1d4ed8; }
+  .card h2 { font-size: 20px; line-height: 1.5; margin-bottom: 14px; color: #111827; }
+  .card p.detail { font-size: 16px; color: #374151; margin-bottom: 14px; }
+  .source { font-size: 14px; margin-bottom: 12px; }
+  .source a { color: #4338ca; text-decoration: none; word-break: break-all; }
+  .source a:hover { text-decoration: underline; }
+  .source a + a { margin-left: 10px; }
+  .comment {
+    background: #f3f4f6; border-radius: 10px; padding: 12px 16px; font-size: 15px; color: #1f2937;
+  }
+  .comment b { color: #4338ca; }
+  .tags { margin: 10px 0 12px; }
+  .tag { display:inline-block; font-size:12px; font-weight:800; padding:3px 9px; border-radius:6px; margin-right:6px; letter-spacing:.5px; }
+  .tag.dev { background:#e0f2fe; color:#075985; }
+  .tag.consult { background:#fce7f3; color:#9d174d; }
+  .tag.pm { background:#ecfdf5; color:#065f46; }
+  .sowhat { list-style:none; margin: 0 0 14px; padding: 0; }
+  .sowhat li { font-size:15px; color:#1f2937; padding:6px 0 6px 12px; border-left:3px solid #e5e7eb; margin-bottom:4px; }
+  .sowhat li b { font-weight:800; margin-right:6px; }
+  .howto { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:15px; color:#7c2d12; margin-bottom:12px; }
+  .howto b { color:#9a3412; }
+  .note { font-size:13px; color:#6b7280; margin-top:8px; }
+  .section-title { font-size:18px; font-weight:800; margin: 34px 0 12px; padding-left:12px; border-left:6px solid #4338ca; }
+  .pool, .brief { background:#fff; border-radius:12px; padding:18px 24px; box-shadow:0 2px 10px rgba(0,0,0,0.05); font-size:15px; }
+  .pool ul, .brief ul { margin: 6px 0 0 20px; }
+  .pool li, .brief li { margin-bottom:6px; }
+  .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 40px; padding: 0 18px; }
+  code { background:#f3f4f6; padding:1px 5px; border-radius:4px; font-size:.9em; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>🤖 AI最新動向簡報</h1>
+    <p>2027年1月2日（土）｜alphakt 社内向け｜視点：<span style="font-weight:800">DEV</span> 開発者 / <span style="font-weight:800">CONSULT</span> コンサルタント / <span style="font-weight:800">PM</span> プロジェクト管理者</p>
+  </div>
+  <div class="wrap">
+    <a class="backlink" href="../index.html">← 簡報一覧へ戻る</a>
+    <div class="intro">本日は7件。年始で国内企業と官公庁に目立った発表はなく、年末に出た2つの新モデルと、研究・検証が中心となった。今すぐ試せるのは、<b>他人のリポジトリに入っているスキルを Claude Code に読ませない設定</b>。ほかに、防護策があっても防げなかった事故の分析、機能の取り下げを AI が苦手とする実測、Grok 5 のベータ公開、性能比較の採点の欠陥、検査と実行で値がずれる問題、公開モデル River-1-Base を取り上げる。</div>
+
+    <div class="card high">
+      <span class="badge high">重要度：高</span>
+      <h2>他人のリポジトリのスキルは、Claude Code を起動しただけで説明が読み込まれる——外し方5通りを実測で比較</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">開発者が1月1日に Qiita で公開した検証。Claude Code 2.1.353 の <code>claude -p</code> で、送信内容を模擬サーバーで記録した。リポジトリの <code>.claude/skills/</code> にあるスキルは、名前と説明が最初のリクエストに載った。本文は、呼び出された時に入る。本文に <code>!`コマンド`</code> と書かれていると、その時点でコマンドも動く。読み取りだけの git コマンドは確認なしで実行された。ファイルを作るコマンドは既定では中止されたが、編集を自動で許可する <code>acceptEdits</code> では実行された。<code>disableSkillShellExecution</code> を有効にすると止まった。</p>
+      <ul class="sowhat"><li><b>DEV</b>スキルだけを外すなら <code>--disable-slash-commands</code>。<code>--bare</code> と <code>--setting-sources user</code> は、リポジトリの CLAUDE.md も読まなくなる点が違う。</li><li><b>PM</b>外部のコードを受け取って AI に調べさせる作業では、スキルの確認を手順に入れる。特定のスキルの呼び出しを拒否しても、説明文は一覧に残る。</li></ul>
+      <div class="howto"><b>どう試す：</b>ユーザー設定 <code>~/.claude/settings.json</code> に <code>"disableSkillShellExecution": true</code> を追加する。自作スキルのコマンドも止まるので、使っている人は影響を先に確かめる。初めて開くリポジトリは、記事にある一覧表示のコマンドで中身を見てから起動する。</div>
+      <div class="source">出典：<a href="https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e" target="_blank" rel="noopener">Qiita「Claude Code の Skills の説明は claude -p でも毎回リクエストに載る」（2027-01-01）</a></div>
+      <div class="note">個人による検証で、本号では再現していない。対話画面と、フォルダを信頼するかの確認画面での動作は試されていない。呼び出しは模擬サーバーから返したもので、実際のモデルがどのスキルを選ぶかも確認されていない。</div>
+      <div class="comment"><b>コメント：</b>12月23日に取り上げた skills.sh の偽スキルは、自分で入れるものだった。リポジトリに最初から入っているスキルは、入れた覚えがないまま読まれる。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AI エージェントの防護策は、あっても破られる——防護策があった事故69件のうち51件で、止めきれなかった</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月30日に arXiv へ投稿された論文。実行時にエージェントの危険な操作を止める防護策41種と、公開された事故100件を調べた。41種のうち31種は、ツールごとの説明文や規則に頼っており、19種はその内容を確かめ直していなかった。防護策があった事故は69件で、うち51件は防護策が効かなかった。許可された操作が組み合わさって害になった、監視の外で起きた、防護策そのものが無効にされた、の3つである。承認済みのコマンドの陰に隠した有害なコマンドへの対策は、41種のどれにも書かれていなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>許可リストは、1つずつの操作ではなく組み合わせで点検する。エージェント自身が防護策の設定を書き換えられないようにする。</li><li><b>CONSULT</b>「ガードレールを入れています」という説明には、ツールの説明文が誤っていた時にどうなるかを尋ねる。製品を比べる質問として使える。</li><li><b>PM</b>防護策の導入で対策完了とせず、権限の縮小と、操作を取り消す手順を別に用意する。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.49367" target="_blank" rel="noopener">arXiv 2612.49367「The Limits of AI Agent Guardrails」（2026-12-30 投稿）</a></div>
+      <div class="note">査読前の論文で、要旨のみを確認した。対象は公開された事故なので、防護策が防いだ件数は分からない。51件を69件で割った値は、防護策の失敗率ではない。</div>
+      <div class="comment"><b>コメント：</b>同じ弱点は製品をまたいで繰り返されるのに、後の報告24件のうち以前の例に触れたのは9件だけだった。他社の事故報告を読む価値は大きい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>「やはりこの機能は外して」が AI は苦手——最初の実装に合格した後でも、削除の依頼で21%が失敗</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag pm">PM</span></div>
+      <p class="detail">12月31日に arXiv へ投稿された評価課題「SWE-Unship」。自分が書いたコードから、後で不要になった機能だけを外し、残りを壊さずに保てるかを160課題で調べた。13モデルを Claude Code で動かした結果、2段階の145課題での平均合格率は、削除だけで43.2%、削除と追加を同時に頼むと29.7%だった。最初の依頼に合格していても、次の削除で21.4%、同時の依頼で27.3%が失敗した。首位の Gemini 4 Neon でも、全課題での1回の合格率は48.4%だった。6〜24回の変更が続く15課題は、どのモデルも完了できなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>削除と追加は、別の依頼と別のコミットに分ける。削除する機能のテストは、消すだけでなく「もう動かないこと」を確かめるテストに置き換える。</li><li><b>PM</b>途中の仕様の取り下げは、AI を使っても安い作業ではない。変更の見積もりでは、追加と同じように確認の工数を取る。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.50871" target="_blank" rel="noopener">arXiv 2612.50871「SWE-Unship: When Passing Tests Should Fail」（2026-12-31 投稿）</a></div>
+      <div class="note">査読前の論文で、要旨のみを確認した。合格には、途中の全段階で合格する必要がある。同時に頼む方が難しいという順序は、Codex で動かした場合も13モデルすべてで同じだった。別々に頼む方法の効果を直接測った研究ではない。</div>
+      <div class="comment"><b>コメント：</b>AI の評価は「作れるか」に偏りがちだが、実際の案件では取り下げも多い。変更が重なった画面ほど、人が残骸を探す必要がある。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>Grok 5 がベータ公開——API は期間中半額、自社発表ではコーディング1件の費用が Opus 5.6 の約4分の1</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span><span class="tag pm">PM</span></div>
+      <p class="detail">SpaceX Super Intelligence（旧 xAI）が12月31日に発表した。利用は申請制のベータで、期間中は API 料金が50%引きになる。第三者の総合指標 Artificial Analysis では60点で、Opus 5.6 の65点、GPT-6.3 Astra の61点に次ぎ、前の Grok 4.7 の34点から大きく伸びた。同社が示した1件あたりの費用は、コーディングの CodeBench 4.1 で4.27ドル（Opus 5.6 は15.62ドル）、知識業務の指標で7.93ドル（GPT-6.3 Astra は17.58ドル）。法務と金融の一部の指標では、Opus 5.6 が上回る。</p>
+      <ul class="sowhat"><li><b>DEV</b>試すなら、自分のリポジトリの課題で、1件あたりの費用と手直しの量を測る。公表値は計算量の多い設定での結果なので、普段の設定とは条件が違う。</li><li><b>CONSULT</b>「Grok はどうか」と聞かれたら、まだ申請制のベータだと答える。本番利用の提案は、正式版の料金とデータの扱いが出てからにする。</li><li><b>PM</b>半額は期間限定である。ベータ中の実績で、通年の予算を組まない。</li></ul>
+      <div class="source">出典：<a href="https://x.ai/news/grok-5" target="_blank" rel="noopener">SpaceX Super Intelligence「Introducing Grok 5」（2026-12-31）</a><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" rel="noopener">Simon Willison 氏の解説</a></div>
+      <div class="note">性能と費用の数値は同社の発表による。費用の比較が割引前か後かは、本号で確認した範囲では読み取れなかった。正式版の時期も確認できていない。本簡報の作成には、比較対象の Claude を使っている。</div>
+      <div class="comment"><b>コメント：</b>前の版から総合指標で26点伸びており、比較の候補に戻ってきた。順位より、1件あたりの費用が自社の課題でも再現するかを見たい。</div>
+    </div>
+
+    <div class="card mid">
+      <span class="badge mid">重要度：中</span>
+      <h2>AI の性能比較に使う15の評価課題を監査——どれにも採点の重大な欠陥、課題の17〜96%に</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">12月31日に arXiv へ投稿された論文。AI 各社が新モデルの発表で引用する15の評価課題について、採点の仕組みを監査用の AI で点検した。正しい答えを落とす、誤った答えを通す、といった重大な欠陥が、評価課題によって17%から96%の課題で見つかった。8つの順位表で誤採点とみられる結果を正すと、平均点は5.0点下がるものから9.7点上がるものまであった。一方、3つの順位表で採点をやり直すと、変わったのは0.7〜4.4%にとどまり、その差は裏付けられなかった。欠陥のある課題を除いても、順位の変動は無作為に除いた場合と変わらなかった。</p>
+      <ul class="sowhat"><li><b>DEV</b>自社の評価課題も、正しい別解と、わざと壊した答えの両方を採点させて、採点器を先に検査する。</li><li><b>CONSULT</b>モデル選定の資料で、数点の差を優劣の根拠にしない。顧客の業務から作った小さな課題での結果を並べる。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.50941" target="_blank" rel="noopener">arXiv 2612.50941「Verifying the Verifiers」（2026-12-31 投稿）</a></div>
+      <div class="note">査読前の論文で、要旨のみを確認した。監査自体も AI の判断で、既知の欠陥のうち見つけられたのは70%だった。欠陥の割合は目安として読みたい。</div>
+      <div class="comment"><b>コメント：</b>上の Grok 5 の比較表を読む時にも当てはまる話である。欠陥は多いが、順位が総崩れになるとまでは示されていない。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>検査した値と、ツールが受け取る値が違う——エージェント14構成で、承認の判定がずれる条件を特定</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">12月31日に arXiv へ投稿された論文。AI がツールを呼ぶ時の引数は JSON の文字列で、規則を検査する層とツールを動かす層が、別々に読み取ることがある。同じ項目が2回ある、桁が大きすぎる、といった101種の文字列を14の構成に流した。実際に使われる値が構成によって食い違ったものが24種あり、うち6種では規則の判定も変わった。JavaScript で検査して Python で実行する組み合わせでは、許可していない口座番号への操作が9件通った。大きな整数が、検査側で丸められたためである。</p>
+      <ul class="sowhat"><li><b>DEV</b>口座番号や ID は、数値ではなく文字列で渡す。検査は、型の変換が終わった後の、実際にツールへ渡る値に対して行う。</li><li><b>CONSULT</b>承認や監査の製品を選ぶ時は、「検査する値は、実行される値と同じものか」を確認項目に加える。</li></ul>
+      <div class="source">出典：<a href="https://arxiv.org/abs/2612.50997" target="_blank" rel="noopener">arXiv 2612.50997「Two Parsers, One Tool Call」（2026-12-31 投稿）</a></div>
+      <div class="note">査読前の論文で、要旨のみを確認した。模擬モデルで作った特殊な文字列による試験で、実際の AI がこうした引数を出す頻度は測っていない。著者自身の製品も比較に含まれる。</div>
+      <div class="comment"><b>コメント：</b>起きる条件は限られるが、金額や口座を扱う業務では見過ごせない。受け入れテストに大きな整数を1件入れるだけでも確認できる。</div>
+    </div>
+
+    <div class="card low">
+      <span class="badge low">重要度：低</span>
+      <h2>2.66兆パラメータの公開モデル River-1-Base が登場——商用利用は自由、ただし対話用の調整はまだ</h2>
+      <div class="tags"><span class="tag dev">DEV</span><span class="tag consult">CONSULT</span></div>
+      <p class="detail">新興の River AI が12月31日に公開した。xAI の共同創業者だった Igor Babuschkin 氏の会社である。1回の計算で使うのは528億パラメータで、最大100万トークンの文脈を扱う。4人が約60日で作り、学習費用は約750万ドル相当という。コード修正の試験では59.9%で、DeepSeek V4 Pro の調整前モデルの44.4%を上回ったとしている。利用許諾は規模を問わず商用利用を認め、派生モデルを配る場合は名前に「River」を入れることを求める。指示に従う調整をしていない土台のモデルで、英語以外のウェブ知識は弱いと同社は説明している。</p>
+      <ul class="sowhat"><li><b>DEV</b>そのまま業務の対話やコーディングの補助には使えない。重みは約5TB あり、手元で試すより、調整版や提供サービスを待つのが現実的である。</li><li><b>CONSULT</b>自社専用モデルを検討する顧客には、土台の選択肢が増えたと伝えられる。日本語の性能は、別に確かめる必要がある。</li></ul>
+      <div class="source">出典：<a href="https://river.ai/river-1-base" target="_blank" rel="noopener">River「Introducing River-1-Base」（2026-12-31）</a><a href="https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE" target="_blank" rel="noopener">利用許諾の全文</a></div>
+      <div class="note">性能と費用の数値は同社の発表による。学習費用は、GPU の市場価格の例を使った同社の換算である。</div>
+      <div class="comment"><b>コメント：</b>昨日号で取り上げた、公開モデルへの切り替えの候補にすぐ加わるものではない。調整版が出てから比べたい。</div>
+    </div>
+
+    <div class="section-title">短信</div>
+    <div class="brief"><ul>
+      <li>Basecamp の 37signals が、顧客75,868アカウントの情報を外部の者に読まれた経緯を公表した。公開コードに本番でも使える鍵が残り、検査ツールの警告は「開発専用」という注記で無視していた。今後は自動検査と AI のレビューを強め、注記だけでは警告を消せなくするという。Basecamp や HEY の契約者は、偽の請求メールに注意が要る（<a href="https://37signals.com/notice/2026-12-30/post-mortem" target="_blank" rel="noopener">37signals、1月1日更新</a>）。</li>
+      <li>AI に任せた定期作業の完了を、報告ではなく成果物で判定する運用の整理。公開 URL を開く、ファイルの大きさと更新時刻を見る、できなかったことも台帳に書く、の3点が要になる（<a href="https://zenn.dev/sarary_holiday/articles/8954416f78932b" target="_blank" rel="noopener">Zenn、1月1日</a>）。</li>
+    </ul></div>
+
+    <div class="section-title">候補プールの動き</div>
+    <div class="pool"><ul>
+      <li>新規：disableSkillShellExecution（スキル内コマンドの停止）、防護策の失敗分類（arXiv 2612.49367）、SWE-Unship（機能の取り下げ）、Grok 5、Verifier²（評価課題の監査）、検査と実行の引数のずれ（Two Parsers, One Tool Call）、River-1-Base、hatchet-dev/hatchet。再言及：Agent Skills（SKILL.md）、完了報告の信頼性（arXiv 2612.44815）、Kiro レフェリーシステム（ベンチマーク欠陥検出）、RepoDiet（コード削除ベンチ, arXiv 2612.39207）、ChatGPT Desktop の差分送信（codex_turn_diff_event）、mattpocock/skills、firecrawl/firecrawl、KeygraphHQ/shannon、NVIDIA/SkillEvaluator。</li>
+      <li>退出（30日間言及なし）：Codename MDASH（AI 検出を確認済み修正案に）、Skills over MCP、Claude on AWS AI Factories（オンプレミス）、AWS Continuum for agents、異常系を握りつぶす CI 修正（Green CI, arXiv 2612.02421）、レビュー費と実装費の実測（Issue-to-Merge, arXiv 2612.01448）、ツール間の指示ファイル矛盾（Context Clash, arXiv 2612.00485）の計7件。</li>
+      <li>見送り：skills.sh の偽スキル LeaderboardCoup は1月1日に InfoQ が報じたが、<a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">一次情報</a>は12月21日の公開で、12月23日号に収録済み。Codex Desktop の差分送信の報告は、昨日号で扱った件と重なるため載せていない。</li>
+    </ul></div>
+
+    <div class="footer">本簡報は固定の源池と主題検索から直近48時間の情報を取得して生成しています。数値はいずれも各出典の発表・記述によるものです。</div>
+  </div>
+</body>
+</html>

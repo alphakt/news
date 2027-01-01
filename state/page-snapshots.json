@@ -30,7 +30,7 @@
    "https://code.claude.com/docs/en/output-styles",
    "https://code.claude.com/docs/en/hooks"
   ],
-  "checked": "2026-12-31T23:05:40.773238+00:00"
+  "checked": "2027-01-01T23:05:54.524904+00:00"
  },
  "https://www.anthropic.com/engineering": {
   "links": [
@@ -62,7 +62,7 @@
    "https://www.anthropic.com/research/team/interpretability",
    "https://www.anthropic.com/research/team/societal-impacts"
   ],
-  "checked": "2026-12-31T23:05:40.969833+00:00"
+  "checked": "2027-01-01T23:05:54.737520+00:00"
  },
  "https://docs.anthropic.com/en/release-notes/overview": {
   "links": [
@@ -278,7 +278,7 @@
    "https://docs.anthropic.com/docs/en/about-claude/pricing",
    "https://docs.anthropic.com/docs/en/release-notes/overview.md"
   ],
-  "checked": "2026-12-31T23:05:41.437087+00:00"
+  "checked": "2027-01-01T23:05:55.292367+00:00"
  },
  "https://developers.openai.com/changelog": {
   "links": [
@@ -762,7 +762,7 @@
    "https://developers.openai.com/api/docs/models/dall-e-3",
    "https://developers.openai.com/api/docs/models/text-moderation-latest"
   ],
-  "checked": "2026-12-31T23:05:41.747873+00:00"
+  "checked": "2027-01-01T23:05:55.593853+00:00"
  },
  "https://cursor.com/changelog": {
   "links": [
@@ -783,11 +783,11 @@
    "https://cursor.com/en-US/cookie-policy",
    "https://cursor.com/en-US/security"
   ],
-  "checked": "2026-12-31T23:05:41.981490+00:00"
+  "checked": "2027-01-01T23:05:55.803507+00:00"
  },
  "https://ai.google.dev/gemini-api/docs/changelog": {
   "links": [],
-  "checked": "2026-12-31T23:05:42.446566+00:00"
+  "checked": "2027-01-01T23:05:56.424970+00:00"
  },
  "https://www.ipa.go.jp/digital/ai/": {
   "links": [
@@ -1002,7 +1002,7 @@
    "https://www.ipa.go.jp/siteinfo.html",
    "https://www.ipa.go.jp/accessibility.html"
   ],
-  "checked": "2026-12-31T23:05:42.806119+00:00"
+  "checked": "2027-01-01T23:05:56.703218+00:00"
  },
  "https://www.ppc.go.jp/news/": {
   "links": [
@@ -1093,7 +1093,7 @@
    "https://www.ppc.go.jp/enquete/enquete",
    "https://www.ppc.go.jp/aboutus/commission/access/ppc_relocation?ref=topnews"
   ],
-  "checked": "2026-12-31T23:05:44.335795+00:00"
+  "checked": "2027-01-01T23:05:58.237882+00:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/": {
   "links": [
@@ -1183,7 +1183,7 @@
    "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000309.html",
    "https://www.soumu.go.jp/menu_kyotsuu/policy/shuwa-link.html"
   ],
-  "checked": "2026-12-31T23:05:45.135073+00:00"
+  "checked": "2027-01-01T23:05:59.007350+00:00"
  },
  "https://www.anthropic.com/customers": {
   "links": [
@@ -1247,7 +1247,7 @@
    "https://www.anthropic.com/legal/consumer-terms",
    "https://www.anthropic.com/legal/aup"
   ],
-  "checked": "2026-12-31T23:05:45.775206+00:00"
+  "checked": "2027-01-01T23:05:59.517619+00:00"
  },
  "https://cloud.google.com/customers": {
   "links": [
@@ -1510,7 +1510,7 @@
    "https://cloud.google.com/product-terms",
    "https://cloud.google.com/sustainability"
   ],
-  "checked": "2026-12-31T23:05:46.114958+00:00"
+  "checked": "2027-01-01T23:05:59.853483+00:00"
  },
  "https://www.microsoft.com/en-us/customers/": {
   "links": [
@@ -1584,7 +1584,7 @@
    "https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability",
    "https://www.microsoft.com/customers/locale"
   ],
-  "checked": "2026-12-31T23:05:46.321881+00:00"
+  "checked": "2027-01-01T23:06:00.079750+00:00"
  },
  "https://www.nri.com/jp/news": {
   "links": [
@@ -1598,7 +1598,7 @@
    "https://www.nri.com/jp/privacy.html",
    "https://www.nri.com/jp/security_declare.html"
   ],
-  "checked": "2026-12-31T23:05:47.027643+00:00"
+  "checked": "2027-01-01T23:06:00.757651+00:00"
  },
  "https://www.deloitte.com/jp/ja/about/press-room.html": {
   "links": [
@@ -1690,7 +1690,7 @@
    "https://www.deloitte.com/jp/ja/legal/smap.html?icid=bn_smap",
    "https://www.deloitte.com/jp/ja/about/governance/network-brand-alliances/about-the-network.html"
   ],
-  "checked": "2026-12-31T23:05:47.736613+00:00"
+  "checked": "2027-01-01T23:06:01.216183+00:00"
  },
  "https://www.kpmg.com/jp/ja/home/media/press-releases.html": {
   "links": [
@@ -2249,7 +2249,7 @@
    "https://www.kpmg.com/jp/ja/about.html",
    "https://www.kpmg.com/jp/ja/media.html"
   ],
-  "checked": "2026-12-31T23:05:48.895038+00:00"
+  "checked": "2027-01-01T23:06:02.276516+00:00"
  },
  "https://www.ey.com/ja_jp/newsroom": {
   "links": [
@@ -2357,11 +2357,11 @@
    "https://www.ey.com/ja_jp/people/ey-japan",
    "https://www.ey.com/ja_jp/legal-and-privacy/hotline"
   ],
-  "checked": "2026-12-31T23:05:49.473189+00:00"
+  "checked": "2027-01-01T23:06:02.843466+00:00"
  },
  "https://dora.dev/": {
   "links": [],
-  "checked": "2026-12-31T23:05:49.635251+00:00"
+  "checked": "2027-01-01T23:06:02.991241+00:00"
  },
  "https://www.thoughtworks.com/radar": {
   "links": [
@@ -2441,11 +2441,11 @@
    "https://www.thoughtworks.com/about-us/fraud-advisory-notice",
    "https://www.thoughtworks.com/about-us/compliance"
   ],
-  "checked": "2026-12-31T23:05:49.807783+00:00"
+  "checked": "2027-01-01T23:06:03.189085+00:00"
  },
  "https://newsletter.pragmaticengineer.com/": {
   "links": [],
-  "checked": "2026-12-31T23:05:49.959855+00:00"
+  "checked": "2027-01-01T23:06:03.372186+00:00"
  },
  "https://linear.app/changelog": {
   "links": [
@@ -2480,7 +2480,7 @@
    "https://linear.app/docs",
    "https://linear.app/legal"
   ],
-  "checked": "2026-12-31T23:05:50.219605+00:00"
+  "checked": "2027-01-01T23:06:03.644180+00:00"
  },
  "https://www.atlassian.com/blog": {
   "links": [
@@ -2500,7 +2500,7 @@
    "https://www.atlassian.com/resources",
    "https://www.atlassian.com/legal/privacy-policy"
   ],
-  "checked": "2026-12-31T23:05:50.412588+00:00"
+  "checked": "2027-01-01T23:06:03.843850+00:00"
  },
  "https://digital-strategy.ec.europa.eu/en/news": {
   "links": [
@@ -2526,6 +2526,6 @@
    "https://digital-strategy.ec.europa.eu/en",
    "https://digital-strategy.ec.europa.eu/en/pages/accessibility"
   ],
-  "checked": "2026-12-31T23:05:50.750579+00:00"
+  "checked": "2027-01-01T23:06:04.146331+00:00"
  }
 }

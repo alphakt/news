@@ -971,8 +971,8 @@
    "kind": "standard",
    "status": "watching",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-28",
-   "mentions": 29,
+   "last_seen": "2027-01-02",
+   "mentions": 30,
    "sources": [
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
     "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
@@ -999,7 +999,8 @@
     "https://arxiv.org/abs/2612.36540",
     "https://arxiv.org/abs/2612.38115",
     "https://zenn.dev/mimet/articles/claude-code-token-benchmark",
-    "https://www.air.security/blog-posts/the-naughty-list"
+    "https://www.air.security/blog-posts/the-naughty-list",
+    "https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e"
    ],
    "note": "Skills 標準を Linux Foundation 傘下の AAIF へ。70超のプラットフォーム対応（Anthropic 記述）。2026-11-13 GitHub が実践ガイドで採用（主要ベンダー採用により昇格）"
   },
@@ -2276,10 +2277,10 @@
   {
    "name": "NVIDIA/SkillEvaluator",
    "kind": "skills-evaluation",
-   "status": "retired",
+   "status": "candidate",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-19",
-   "mentions": 3,
+   "last_seen": "2027-01-02",
+   "mentions": 4,
    "sources": [
     "https://github.com/NVIDIA/SkillEvaluator",
     "https://github.com/trending"
@@ -2408,7 +2409,7 @@
   {
    "name": "Codename MDASH（AI 検出を確認済み修正案に）",
    "kind": "security",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-03",
    "mentions": 2,
@@ -3108,7 +3109,7 @@
   {
    "name": "Skills over MCP",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-03",
    "mentions": 2,
@@ -3159,8 +3160,8 @@
    "kind": "agent-infra",
    "status": "candidate",
    "first_seen": "2026-11-26",
-   "last_seen": "2027-01-01",
-   "mentions": 8,
+   "last_seen": "2027-01-02",
+   "mentions": 9,
    "sources": [
     "https://github.com/trending"
    ],
@@ -3597,7 +3598,7 @@
   {
    "name": "Claude on AWS AI Factories（オンプレミス）",
    "kind": "availability",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "mentions": 1,
@@ -3635,7 +3636,7 @@
   {
    "name": "AWS Continuum for agents",
    "kind": "agent-governance",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "mentions": 1,
@@ -3647,7 +3648,7 @@
   {
    "name": "異常系を握りつぶす CI 修正（Green CI, arXiv 2612.02421）",
    "kind": "review",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "mentions": 1,
@@ -3659,7 +3660,7 @@
   {
    "name": "レビュー費と実装費の実測（Issue-to-Merge, arXiv 2612.01448）",
    "kind": "cost",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "mentions": 1,
@@ -3671,7 +3672,7 @@
   {
    "name": "ツール間の指示ファイル矛盾（Context Clash, arXiv 2612.00485）",
    "kind": "context-engineering",
-   "status": "candidate",
+   "status": "retired",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "mentions": 1,
@@ -3855,8 +3856,8 @@
    "kind": "context-eng",
    "status": "candidate",
    "first_seen": "2026-12-05",
-   "last_seen": "2027-01-01",
-   "mentions": 11,
+   "last_seen": "2027-01-02",
+   "mentions": 12,
    "sources": [
     "https://github.com/mattpocock/skills",
     "https://github.com/trending",
@@ -4668,8 +4669,8 @@
    "kind": "repo",
    "status": "candidate",
    "first_seen": "2026-12-15",
-   "last_seen": "2027-01-01",
-   "mentions": 2,
+   "last_seen": "2027-01-02",
+   "mentions": 3,
    "sources": [
     "https://github.com/trending"
    ],
@@ -5040,10 +5041,11 @@
    "kind": "eval",
    "status": "candidate",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "mentions": 1,
+   "last_seen": "2027-01-02",
+   "mentions": 2,
    "sources": [
-    "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/"
+    "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/",
+    "https://arxiv.org/abs/2612.50941"
    ],
    "note": "評価タスクの欠陥を実行前後の2段階で検出。約20万件中24%に重大欠陥"
   },
@@ -5456,10 +5458,11 @@
    "kind": "research",
    "status": "candidate",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "mentions": 1,
+   "last_seen": "2027-01-02",
+   "mentions": 2,
    "sources": [
-    "https://arxiv.org/abs/2612.39207"
+    "https://arxiv.org/abs/2612.39207",
+    "https://arxiv.org/abs/2612.50871"
    ],
    "note": "安全に消せた修正の約82%に余計な削除"
   },
@@ -5833,10 +5836,11 @@
    "kind": "research",
    "status": "candidate",
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "mentions": 1,
+   "last_seen": "2027-01-02",
+   "mentions": 2,
    "sources": [
-    "https://arxiv.org/abs/2612.44815"
+    "https://arxiv.org/abs/2612.44815",
+    "https://zenn.dev/sarary_holiday/articles/8954416f78932b"
    ],
    "note": "適合率 43.5%→54.3%"
   },
@@ -5993,10 +5997,11 @@
    "kind": "incident",
    "status": "candidate",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
-   "mentions": 1,
+   "last_seen": "2027-01-02",
+   "mentions": 2,
    "sources": [
-    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "https://github.com/openai/codex/issues/71902"
    ],
    "note": "OpenAI が不具合と認め停止"
   },
@@ -6119,6 +6124,102 @@
     "https://github.com/bytedance/deer-flow"
    ],
    "note": "GitHub Trending +403"
+  },
+  {
+   "name": "disableSkillShellExecution（スキル内コマンドの停止）",
+   "kind": "agent-infra",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e"
+   ],
+   "note": "外部リポのスキルを外す設定5通りの比較"
+  },
+  {
+   "name": "防護策の失敗分類（arXiv 2612.49367）",
+   "kind": "security",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.49367"
+   ],
+   "note": "防護策41種・事故100件。69件中51件で防げず"
+  },
+  {
+   "name": "SWE-Unship（機能の取り下げ）",
+   "kind": "process",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.50871"
+   ],
+   "note": "削除のみ43.2%、削除+追加29.7%"
+  },
+  {
+   "name": "Grok 5",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://x.ai/news/grok-5"
+   ],
+   "note": "申請制ベータ、API 半額。正式版の料金とデータ条件を追う"
+  },
+  {
+   "name": "Verifier²（評価課題の監査）",
+   "kind": "process",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.50941"
+   ],
+   "note": "15の評価課題で17〜96%に重大欠陥"
+  },
+  {
+   "name": "検査と実行の引数のずれ（Two Parsers, One Tool Call）",
+   "kind": "security",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://arxiv.org/abs/2612.50997"
+   ],
+   "note": "101種の引数を14構成で比較"
+  },
+  {
+   "name": "River-1-Base",
+   "kind": "model",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://river.ai/river-1-base"
+   ],
+   "note": "2.66T/52.8B active の土台モデル。調整版を待つ"
+  },
+  {
+   "name": "hatchet-dev/hatchet",
+   "kind": "dev-tool",
+   "status": "candidate",
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "mentions": 1,
+   "sources": [
+    "https://github.com/trending"
+   ],
+   "note": "GitHub Trending +313。エージェント向け実行基盤"
   }
  ]
 }

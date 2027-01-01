@@ -2835,6 +2835,71 @@
    "date": "2027-01-01",
    "key": "arxiv-2612.47484-skip-over-48h",
    "url": "https://arxiv.org/abs/2612.47484"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "qiita-skills-claude-p-shell-exec",
+   "url": "https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "arxiv-2612.49367-guardrail-limits",
+   "url": "https://arxiv.org/abs/2612.49367"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "arxiv-2612.50871-swe-unship",
+   "url": "https://arxiv.org/abs/2612.50871"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "grok-5-beta",
+   "url": "https://x.ai/news/grok-5"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "grok-5-river-1-simonw",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "arxiv-2612.50941-verifying-verifiers",
+   "url": "https://arxiv.org/abs/2612.50941"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "arxiv-2612.50997-two-parsers",
+   "url": "https://arxiv.org/abs/2612.50997"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "river-1-base",
+   "url": "https://river.ai/river-1-base"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "37signals-billing-key-postmortem",
+   "url": "https://37signals.com/notice/2026-12-30/post-mortem"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "zenn-scheduled-task-artifact-check",
+   "url": "https://zenn.dev/sarary_holiday/articles/8954416f78932b"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "leaderboardcoup-infoq-skip-duplicate",
+   "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "codex-desktop-diff-issue-duplicate",
+   "url": "https://github.com/openai/codex/issues/71902"
+  },
+  {
+   "date": "2027-01-02",
+   "key": "arxiv-2612.51150-skip-not-selected",
+   "url": "https://arxiv.org/abs/2612.51150"
   }
  ]
 }
